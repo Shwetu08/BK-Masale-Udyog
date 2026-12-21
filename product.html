@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en" style="">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Products | BK Masala Udyog - Authentic Indian Spices</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#34302c",
+                        "surface-container-high": "#efe6e2",
+                        "secondary-fixed": "#ffe088",
+                        "on-tertiary-fixed": "#1c1c15",
+                        "inverse-on-surface": "#f8efea",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "error": "#ba1a1a",
+                        "on-surface": "#1e1b18",
+                        "on-surface-variant": "#5a403c",
+                        "surface-tint": "#b52619",
+                        "surface-container": "#f5ece7",
+                        "on-primary-container": "#ff907f",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e9e1dc",
+                        "secondary-container": "#fed65b",
+                        "on-tertiary-container": "#b2afa5",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#e1d8d4",
+                        "on-secondary-container": "#745c00",
+                        "outline-variant": "#e3beb8",
+                        "on-tertiary-fixed-variant": "#48473e",
+                        "surface-variant": "#e9e1dc",
+                        "surface": "#fff8f5",
+                        "on-primary-fixed": "#410000",
+                        "tertiary-fixed": "#e6e2d7",
+                        "secondary-fixed-dim": "#e9c349",
+                        "background": "#fff8f5",
+                        "on-secondary-fixed": "#241a00",
+                        "primary": "#610000",
+                        "outline": "#8e706b",
+                        "on-secondary-fixed-variant": "#574500",
+                        "tertiary-fixed-dim": "#cac6bb",
+                        "primary-container": "#8b0000",
+                        "on-background": "#1e1b18",
+                        "surface-container-low": "#fbf2ed",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffdad4",
+                        "secondary": "#735c00",
+                        "tertiary-container": "#44433b",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#2e2d25",
+                        "on-primary-fixed-variant": "#920703",
+                        "inverse-primary": "#ffb4a8",
+                        "surface-bright": "#fff8f5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Montserrat"],
+                        "label-md": ["Montserrat"],
+                        "headline-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        .spice-glow {
+            box-shadow: 0 10px 30px -10px rgba(139, 0, 0, 0.08);
+        }
+
+        .product-card:hover .add-to-cart-btn {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .parchment-texture {
+            background-color: #fff8f5;
+            background-image: radial-gradient(#efe6e2 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Modal Animations */
+        .modal-overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease-out;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-content {
+            opacity: 0;
+            transform: scale(0.95) translateY(10px);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .modal-overlay.active .modal-content {
+            opacity: 1;
+            transform: scale(1) translateY(0);
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+
+<body class="bg-background text-on-surface font-body-md selection:bg-secondary-container relative">
+    <!-- TopNavBar -->
+    <header
+        class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-40 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+        <div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+            <div class="flex items-center gap-4">
+                <a class="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-all duration-300"
+                    href="home.html">
+                    <img alt="BK Masala Udyog Logo" class="h-14 w-14 object-contain"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q" />
+                    <div class="flex flex-col">
+                        <span class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK Masala
+                            Udyog</span>
+                        <span class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure
+                            &amp; Authentic Indian Spices</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer"
+                    href="home.html">Home</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer"
+                    href="#">About Us</a>
+                <div class="group relative">
+                    <a class="flex items-center gap-1 font-label-md text-label-md text-primary font-bold transition-all duration-300 cursor-pointer"
+                        href="#">
+                        Products <span class="material-symbols-outlined text-[18px]">expand_more</span>
+                    </a>
+                    <div
+                        class="absolute top-full left-0 mt-2 w-48 bg-surface-container-lowest shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-surface-variant/30">
+                        <a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer"
+                            href="#">All Products</a>
+                        <a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer"
+                            href="#">Grounded Spices</a>
+                        <a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer"
+                            href="#">Blended Masalas</a>
+                        <a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer"
+                            href="#">Whole Spices</a>
+                    </div>
+                </div>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer"
+                    href="#">Ingredients</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer"
+                    href="#">Customize</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer"
+                    href="#">Contact Us</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button
+                    class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <button
+                    class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+                <button
+                    class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 relative cursor-pointer">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span
+                        class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+                <button class="md:hidden text-on-surface-variant cursor-pointer">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+    <main class="parchment-texture min-h-screen">
+        <!-- Hero/Header Section -->
+        <header class="pt-20 pb-12 max-w-container-max mx-auto px-margin-desktop text-center">
+            <h1 class="font-headline-xl text-headline-xl text-primary mb-4">Our Spice Collection</h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Discover the soul of Indian cuisine through our handpicked, premium spices. From ancestral blends to
+                pure single-origin powders, we bring the bazaar's finest to your kitchen.
+            </p>
+        </header>
+        <!-- Filters & Layout -->
+        <section class="max-w-container-max mx-auto px-margin-desktop pb-24">
+            <div class="flex flex-col lg:flex-row gap-gutter">
+                <!-- Sidebar Filters -->
+                <aside class="w-full lg:w-64 space-y-8 flex-shrink-0">
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="font-label-md text-label-md uppercase tracking-widest text-primary">Categories
+                            </h3>
+                            <button
+                                class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary underline"
+                                id="clear-filters" style="display:none;">Clear All</button>
+                        </div>
+                        <div class="space-y-3" id="category-filters">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input checked=""
+                                    class="rounded border-outline text-primary focus:ring-primary w-4 h-4 filter-checkbox"
+                                    data-category="All" type="checkbox" />
+                                <span
+                                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">All
+                                    Spices</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="rounded border-outline text-primary focus:ring-primary w-4 h-4 filter-checkbox"
+                                    data-category="Blended Masalas" type="checkbox" />
+                                <span
+                                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Blended
+                                    Masalas</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="rounded border-outline text-primary focus:ring-primary w-4 h-4 filter-checkbox"
+                                    data-category="Pure Spices" type="checkbox" />
+                                <span
+                                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Pure
+                                    Spices</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <input
+                                    class="rounded border-outline text-primary focus:ring-primary w-4 h-4 filter-checkbox"
+                                    data-category="Whole Spices" type="checkbox" />
+                                <span
+                                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">Whole
+                                    Spices</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-outline-variant">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="font-label-md text-label-md uppercase tracking-widest text-primary">Price Range
+                            </h3>
+                            <span class="font-label-sm text-label-sm text-on-surface-variant"
+                                id="price-display">₹1000+</span>
+                        </div>
+                        <input
+                            class="w-full h-1 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary"
+                            id="price-filter" max="1000" min="0" step="50" type="range" value="1000" />
+                        <div class="flex justify-between mt-2 font-label-sm text-label-sm text-on-surface-variant">
+                            <span class="">₹0</span>
+                            <span class="">₹1000+</span>
+                        </div>
+                    </div>
+                    <div class="hidden lg:block relative rounded-xl overflow-hidden aspect-[3/4] group">
+                        <div class="absolute inset-0 bg-primary/20 group-hover:bg-primary/10 transition-colors z-10">
+                        </div>
+                        <img class="absolute inset-0 w-full h-full object-cover"
+                            data-alt="A cinematic, warm-toned close-up of various raw Indian spices like cinnamon sticks, star anise, and cloves scattered artistically on a rustic wooden surface. The lighting is soft and golden, evocative of a traditional spice market at sunset. High-end editorial style for BK Masala Udyog."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZSCXdF7xATo_htUHXZl_llBVAzkfU5MbE2GzkGdqmolAWWxM5ch_Z8hQMKef3d7meiyeJfVEA5q1PL030Kbw4c7duu2SioMQX-ibpx2s1P5pivb9W8S4qVBf2P5YV6qfV4PVBD5I8mZpkHu0FXP6Kjil1v_e6WtPv8aBKxJFwHlWQLGaILKzsL35S_d11GiUV_xs5V2l_1kSwAmMY_22TDZeIQB3XYg9fwYl0NA8akqBPkE1XyV5SdOzm_nlq5rUGF8vVwvuMpH0" />
+                        <div class="absolute bottom-0 p-6 z-20 text-white">
+                            <p class="font-headline-md text-headline-md italic mb-2">Authentic Heritage</p>
+                            <p class="font-label-sm text-label-sm uppercase tracking-tighter opacity-80">Since 1985</p>
+                        </div>
+                    </div>
+                </aside>
+                <!-- Product Grid Area -->
+                <div class="flex-1 min-w-0">
+                    <!-- Top Bar Actions -->
+                    <div
+                        class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-8 pb-4 border-b border-outline-variant gap-4">
+                        <p class="font-label-sm text-label-sm text-on-surface-variant" id="product-count">Showing 0
+                            Products</p>
+                        <div class="flex items-center gap-4">
+                            <span class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">Sort
+                                by:</span>
+                            <select
+                                class="bg-transparent border-none font-label-md text-label-md text-primary focus:ring-0 cursor-pointer"
+                                id="sort-select">
+                                <option value="newest">Newest First</option>
+                                <option value="price-asc">Price: Low to High</option>
+                                <option value="price-desc">Price: High to Low</option>
+                                <option value="name-asc">Name: A-Z</option>
+                            </select>
+                            <div class="flex gap-2 ml-2">
+                                <button
+                                    class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors"
+                                    id="slider-prev">
+                                    <span class="material-symbols-outlined text-sm">arrow_back</span>
+                                </button>
+                                <button
+                                    class="w-8 h-8 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors"
+                                    id="slider-next">
+                                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Loading State -->
+                    <div class="hidden" id="loading-state">
+                        <div class="flex gap-gutter overflow-x-auto hide-scrollbar pb-8">
+                            <div
+                                class="w-72 flex-shrink-0 animate-pulse bg-surface-container-high rounded-lg aspect-[3/4]">
+                            </div>
+                            <div
+                                class="w-72 flex-shrink-0 animate-pulse bg-surface-container-high rounded-lg aspect-[3/4]">
+                            </div>
+                            <div
+                                class="w-72 flex-shrink-0 animate-pulse bg-surface-container-high rounded-lg aspect-[3/4]">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Empty State -->
+                    <div class="hidden py-16 text-center" id="empty-state">
+                        <span
+                            class="material-symbols-outlined text-6xl text-on-surface-variant/30 mb-4">search_off</span>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">No Spices Found</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-6">Try adjusting your filters or
+                            price range to find what you're looking for.</p>
+                        <button
+                            class="px-6 py-2 bg-primary text-white rounded font-label-md hover:bg-primary-container transition-colors"
+                            onclick="document.getElementById('clear-filters').click()">Clear Filters</button>
+                    </div>
+                    <!-- Product Slider Container -->
+                    <div class="relative group">
+                        <div class="flex gap-gutter overflow-x-auto snap-x snap-mandatory hide-scrollbar pb-8 cursor-grab active:cursor-grabbing"
+                            id="product-slider">
+                            <!-- Products will be injected here by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Newsletter Section -->
+        <section class="bg-primary py-16">
+            <div
+                class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-gutter">
+                <div class="max-w-xl text-center md:text-left">
+                    <h2 class="font-headline-lg text-headline-lg text-on-primary mb-4">The Spice Journal</h2>
+                    <p class="font-body-md text-body-md text-white/80">Subscribe for exclusive recipes, spice history,
+                        and first access to our seasonal blends.</p>
+                </div>
+                <div class="w-full max-w-md flex flex-col sm:flex-row gap-4">
+                    <input
+                        class="flex-1 px-6 py-4 bg-white/10 border border-white/20 rounded-lg text-white placeholder:text-white/40 focus:outline-none focus:ring-1 focus:ring-secondary-fixed"
+                        placeholder="Your email address" type="email" />
+                    <button
+                        class="px-8 py-4 bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md rounded-lg hover:bg-secondary-container transition-colors">Subscribe</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full mt-auto bg-surface-container-lowest border-t border-outline-variant opacity-90 hover:opacity-100 transition-opacity">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-desktop py-12">
+            <div class="space-y-4">
+                <div class="font-headline-md text-headline-md text-primary font-bold">BK Masala Udyog</div>
+                <p class="font-body-md text-body-md text-on-surface-variant">Bringing the authentic taste of tradition
+                    to modern kitchens since 1985.</p>
+                <div class="flex space-x-4">
+                    <a class="text-primary hover:scale-110 transition-transform" href="#">
+                        <span class="material-symbols-outlined">qr_code_2</span>
+                    </a>
+                    <a class="text-primary hover:scale-110 transition-transform" href="#">
+                        <span class="material-symbols-outlined">photo_camera</span>
+                    </a>
+                </div>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Shop</h4>
+                <ul class="space-y-2">
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Blended Masalas</a></li>
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Pure Spices</a></li>
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Whole Spices</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Information</h4>
+                <ul class="space-y-2">
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Privacy Policy</a></li>
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Terms of Service</a></li>
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Shipping Info</a></li>
+                    <li class=""><a
+                            class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary hover:underline decoration-primary underline-offset-4 transition-all"
+                            href="#">Wholesale</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="font-label-md text-label-md uppercase tracking-widest text-primary">Contact</h4>
+                <p class="font-body-md text-body-md text-on-surface-variant">
+                    123 Spice Market, Heritage Lane<br />
+                    Jodhpur, Rajasthan, India<br />
+                    Email: info@bkmasala.com
+                </p>
+            </div>
+        </div>
+        <div class="border-t border-outline-variant py-8 text-center">
+            <p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 BK Masala Udyog. Crafted for Culinary
+                Excellence.</p>
+        </div>
+    </footer>
+    <!-- Product Detail Modal -->
+    <div class="modal-overlay fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-sm"
+        id="product-modal">
+        <div
+            class="modal-content relative w-full max-w-4xl bg-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row max-h-[90vh]">
+            <button
+                class="absolute top-4 right-4 z-20 w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high/50 hover:bg-surface-container-high text-on-surface transition-colors cursor-pointer"
+                id="close-modal">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <!-- Image Section -->
+            <div class="w-full md:w-1/2 bg-surface-container relative">
+                <img alt="Product Image" class="w-full h-64 md:h-full object-cover" id="modal-image" src="" />
+                <div class="absolute top-6 left-6 z-10" id="modal-badge-container"></div>
+            </div>
+            <!-- Content Section -->
+            <div class="w-full md:w-1/2 p-8 md:p-12 overflow-y-auto hide-scrollbar flex flex-col">
+                <p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2"
+                    id="modal-category"></p>
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-2 font-bold text-primary"
+                    id="modal-title"></h2>
+                <div class="mb-6 pb-6 border-b border-outline-variant" id="modal-price-container"></div>
+                <div class="space-y-6 flex-1">
+                    <div>
+                        <h4
+                            class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-[18px]">location_on</span> Origin
+                        </h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant" id="modal-origin"></p>
+                    </div>
+                    <div>
+                        <h4
+                            class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-[18px]">psychology</span> Flavor Profile
+                        </h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant" id="modal-flavor"></p>
+                    </div>
+                    <div>
+                        <h4
+                            class="font-label-md text-label-md uppercase tracking-widest text-primary mb-2 flex items-center gap-2">
+                            <span class="material-symbols-outlined text-[18px]">restaurant</span> Culinary Uses
+                        </h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant" id="modal-uses"></p>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant italic mt-4" id="modal-description"></p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-outline-variant flex gap-4">
+                    <div class="flex items-center border border-outline-variant rounded-lg bg-surface-container-lowest">
+                        <button
+                            class="px-4 py-3 text-on-surface-variant hover:text-primary transition-colors cursor-pointer"
+                            id="modal-qty-minus"><span class="material-symbols-outlined text-sm">remove</span></button>
+                        <span class="font-label-md text-label-md text-on-surface w-8 text-center"
+                            id="modal-qty-val">1</span>
+                        <button
+                            class="px-4 py-3 text-on-surface-variant hover:text-primary transition-colors cursor-pointer"
+                            id="modal-qty-plus"><span class="material-symbols-outlined text-sm">add</span></button>
+                    </div>
+                    <button
+                        class="flex-1 bg-primary text-white py-3 rounded-lg font-label-md text-label-md shadow-lg hover:bg-primary-container transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                        id="modal-add-to-cart-btn">
+                        <span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                    </button>
+                    <button
+                        class="border border-outline-variant px-3 rounded-lg hover:bg-surface-container transition-colors"
+                        id="modal-go-to-details-btn" title="View Full Details">
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+                    </button>
+                </div>
+                <div id="modal-cart-success"
+                    class="hidden mt-4 text-green-700 font-bold bg-green-100 p-3 rounded-lg text-sm text-center">✓ Added
+                    to cart!</div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script>
+        // --- Product Service Layer (API Ready) ---
+        const productService = {
+            mockData: [
+                { id: 1, name: "Biryani Masala", category: "Blended Masalas", price: 125, originalPrice: 150, image: "https://lh3.googleusercontent.com/aida/AP1WRLvTWNPDogiOXngVvHg7j02CHBZVw9K2QSHuO1PAvpeWGjkxzHjiWfpxh2Eap362w7piXPwugAIJr7VgvF44qDXBeIesfMZr7COm4QWftceOlPZfURTrfOfQNdN7I3BLppodFHC2Qyl-S0RbPP3Mw_r4aOY9GiSHhzd-b7Qft-wL2CzCVaOt8ZfwIgqo-1EnATjbtu0MMupG_Ulyq2MOyv46221anzFh0nPu2R4jPPXYZlrmllfVhcnpqGg", badge: "Bestseller", date: "2024-01-10", origin: "Lucknow, Uttar Pradesh", flavor: "Aromatic, Complex & Mildly Spicy", uses: "Perfect for authentic Awadhi and Hyderabadi style biryanis.", description: "A royal blend of 15 premium whole spices roasted and ground to perfection." },
+                { id: 2, name: "Red Chilli Powder", category: "Pure Spices", price: 85, image: "https://lh3.googleusercontent.com/aida/AP1WRLs6JGB3v8STy92l5HOwFdqwZb6LeQ0Y0VuHBtmhgMs-jfBOlT98mQ3VwbyHJ-rFfuj4M15ZZheaDiAwSD7gXw9GNMDsNphIKFAWmJGHFluY3c9NP2t32_Halc67o4vcKnqlMJs2e-N7N3n_Ac5nztN5WRUbINNzDDhKG2Yqzv2szGSzDUU7U_fYywQMgbqvnxQvh3C_nrmUMyKBs0aBlc7T7zCotjKI4Ezm4AQkM2n0JbBbkdF_vDSrCGg", date: "2024-01-15", origin: "Guntur, Andhra Pradesh", flavor: "Fiery Hot & Vibrantly Colored", uses: "Adds heat and a rich red color to curries, marinades, and chutneys.", description: "Made from sun-dried, premium Guntur chillies for an authentic kick." },
+                { id: 3, name: "Garam Masala", category: "Blended Masalas", price: 110, image: "https://lh3.googleusercontent.com/aida/AP1WRLt-BxbuDdAOmcWSTUIPuSh-jOnohFHPo85FeJbQuu7AIUksrrdq1d_anQv3nW9MioYVcJDzBn0yUr9PFPQ7yoU1aBP0H0d_hoVzHqFmXLGyGC_V9Q4g-PAncefqhmkOjRmrEpLRpOEUzGVqnTBnx5oHWKFhzze-iPrWd5VMf8ZVeI4SWzEDv-Dy9cd8vjvmVD6tJ31DW6dSioCzZ0Mmeu5fSKHi8AgjX0Bt9PR-bAVmvl6qDt0Um8AJtM8", date: "2024-01-05", origin: "Punjab, India", flavor: "Warm, Earthy & Pungent", uses: "A finishing spice added towards the end of cooking to curries and lentil dishes.", description: "Our heritage recipe passed down through generations." },
+                { id: 4, name: "Turmeric Powder", category: "Pure Spices", price: 75, image: "https://lh3.googleusercontent.com/aida/AP1WRLtJq-dhYzI1NopvqSJ3HyGJZjd_QTLW0V3u1QJb9wGmz3Z43qg5OUCmXXermPla34aFKYQKKeVa1nxPKT3hgkkevNdqbtt3XR470T0zT3RsIAmcQR2QaC16IS0vNTr0pYqcy6EZr5QuYKEonVRoJFgaAy8pV583tvoZSVoz1n4XwHX6NOV7m59fYr0sDWjY5nT30HEOTA4WoeVW466eaKVWGtg4LyjYkE5eZMUd1VD1GAdJ7ydUFnBhAwg", badge: "Organic", date: "2023-12-20", origin: "Erode, Tamil Nadu", flavor: "Earthy, Slightly Bitter & Musky", uses: "Essential base for most Indian curries; great in warm milk (Haldi Doodh).", description: "High curcumin content sourced from organic farms." },
+                { id: 5, name: "Coriander Powder", category: "Pure Spices", price: 65, image: "https://lh3.googleusercontent.com/aida/AP1WRLvxciYfzjEPthhIJXlTLkW2jzXUQd_0Uf2amu7qGue01doc3VASdV-vebYAbLrYN8PpJQeluacf68dTG9PMWF_kCubiiKK804P7cr4h9dmfi0RGJr3PtwqB36KI39S2svz52ARF8e4XLB1YnKnIGbCME4pR7dqfE_5nvVz33S1ksS-YiczZxofgSdsG84AJ4QOqYHwwnusiKMopgY9v7N3b2kV_cg0F9Lv9t1_CKnAL-LYOZTVaxGAORw", date: "2024-02-01", origin: "Rajasthan, India", flavor: "Citrusy, Sweet & Mild", uses: "Thickens gravies and provides a cooling counterbalance to hot spices.", description: "Ground from plump, aromatic coriander seeds." },
+                { id: 6, name: "Cumin Powder", category: "Pure Spices", price: 95, image: "https://lh3.googleusercontent.com/aida/AP1WRLv0HDlF7rB5eot_8DCeENa330AI-_akUlTgMS7XH2j0EkJgXUXz49WrvEZdanxtVZbYDcDiczKVXxwS1tzY0XjK9y3spt9BghGhA1apjua5g4cJLBjwXU5dph8YdyTqVbW3b6EluCRvjNmBAthDM0Bk2Q_DCZvtqXbhu-Rw8SjBJzywYq_wNQ4Tz56hMd2Hqo4polTTsiLNtWnNsp2cvJtWWK0iEQOeYmaIK6-pjTCjTMZHbYQeqMW9uHU", date: "2023-11-15", origin: "Gujarat, India", flavor: "Nutty, Smoky & Earthy", uses: "Excellent in raitas, chaats, and roasted vegetable dishes.", description: "Roasted before grinding to unlock maximum aroma." },
+                { id: 7, name: "Meat Masala", category: "Blended Masalas", price: 140, image: "https://lh3.googleusercontent.com/aida/AP1WRLt9_Ga96WeqotJAzjb0XDynlLMqgXuw4HD4DMIuVDc1tHjSx7_5ayMMonNDWrcacY6ETWhCLPzxWE-ERZ2ZToOYK29Zpkq_Frsyx6mAHTi0cv2zmRZIjNWPWRox03WLfZxJ-qeb5anskDqIBrZ6ZhwuQxp1lIQ9Wq2-8haaiOUiMz6vzerbZue4ox6B0s_DgvVQWg37KcDv2JPwAsikjPpWx2qH2nysvT3VnVGie6DWC9_jTWoPlWFEdQ", date: "2024-02-10", origin: "Delhi, India", flavor: "Robust, Spicy & Deep", uses: "Ideal for mutton, chicken, and rich meat-based gravies.", description: "A powerful blend designed to tenderize and flavor hearty meats." },
+                { id: 8, name: "Whole Cumin Seeds", category: "Whole Spices", price: 90, image: "https://lh3.googleusercontent.com/aida/AP1WRLtoeF-cFkElWsmQ-uhEf5diPkzTcuCGEth7-aOQTo8tuVSajk3OLzSBTKMusTrPD5OkpNAOQ8JLOd20FINZUgagtaytFuHebuEj2jHovnjPSERiOO8_uuW1Y9eJM6M_b5qKvU-lxRvfgDjV1MWnbLYZiv0Kg3BWfZuXFrRv33nea5EJw5eliE3WIIwTJzatxuGRZ2II4p8xNkGQ2eQgWmzgYisV63us87W5S-DZ6Y07evGDMU2shnfdEA", date: "2024-01-20", origin: "Gujarat, India", flavor: "Warm & Earthy", uses: "Essential for 'tadka' (tempering) in dals and vegetable preparations.", description: "Carefully sorted premium quality cumin seeds." },
+                { id: 9, name: "Cinnamon Sticks", category: "Whole Spices", price: 210, image: "https://lh3.googleusercontent.com/aida/AP1WRLvxFnBcKwwdIkWGyUgk8SFMazW3y3AK9yrEYm9O_VeGfd63B8wHpfIMlaq8M_7nGVKnGWU3SaFWmpRf5oYpjlH88lrSzUvQGJpnbhgEafQdZ3cvydEkXgtrvYTLNVt71Od5KQUhkctAxuWIG0g2G35VC5gS88wGxO8-qu8MhEjVQH9MPwIj5HtLZ4TOk0HmgWsbRXCwNyqtmF9W7gKLtL_HaZoc65tKtFF4Ucj0agnnBYl5gS0XuxLSC7s", date: "2023-12-05", origin: "Kerala, India", flavor: "Sweet, Woody & Warm", uses: "Used whole in pulaos, biryanis, and traditional sweets.", description: "True Cassia bark, rich in essential oils." },
+                { id: 10, name: "Pav Bhaji Masala", category: "Blended Masalas", price: 105, image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDInzr2jAnyuE1wsh8LfKFtq1PB5lSE57cUvog1uIX2RZyorXXAMb79R5JWxOXCCL1sXTHW1r7Q2gJwDv7rIAgmIHddHfkpqQrAmKoI5XW1DsDscMUoTWdISEAZ5_7Rj09Vpt7zv2NB5mkRjpAw20zG2s8I2iX61OlcEMh4_-T-UDIHa7-H0PpeXwVfYuqnkiuGOJVMeWZ6qJ7Wm4PVwRSdZCtKHJrdbaSVPG53gEN5TPBGzW-OL0PLyNQYY2_wiZknHnVxb-FM7tU", date: "2024-02-15", origin: "Mumbai, Maharashtra", flavor: "Tangy, Spicy & Buttery Notes", uses: "The signature spice blend for authentic Mumbai street-style Pav Bhaji.", description: "Brings the flavor of Mumbai's street food to your home." },
+                { id: 11, name: "Black Pepper Whole", category: "Whole Spices", price: 180, image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCUqveapemzDn7V-gpc_tZyb7F6Cb8fz4IJZz-RtNFJdC2l7Z1csIo4fkMH8QkdGvCAdJJAT8KMbSKRPqp56NYSwqHH2nb_Fbq9mRtg0bytnEmwKd8jbY0wvTzTSi32qs792qWkbVLu23_Mpd7U4v2HqiY1xUATvn5muTFoJ6wEE5FQZX4oVsWCMVJhF6A6A75cUljhEvvxfPdl9HdNCebZYZqP0D612Hws7OoUDwjqiWxJr_3cb2bU-Qubhfw2eb6L4EERAHmMdt8", badge: "Premium", date: "2024-01-25", origin: "Malabar Coast, Kerala", flavor: "Sharp, Pungent & Piney", uses: "Freshly ground over eggs, salads, and heavy meat dishes.", description: "Large, bold peppercorns from the famed Malabar coast." }
+            ],
+
+            getProducts: function (filters = {}, sort = 'newest') {
+                return new Promise((resolve) => {
+                    // Simulate network delay
+                    setTimeout(() => {
+                        let result = [...this.mockData];
+
+                        // Apply Category Filters
+                        if (filters.categories && filters.categories.length > 0 && !filters.categories.includes('All')) {
+                            result = result.filter(p => filters.categories.includes(p.category));
+                        }
+
+                        // Apply Price Filter
+                        if (filters.maxPrice) {
+                            result = result.filter(p => p.price <= filters.maxPrice);
+                        }
+
+                        // Apply Sorting
+                        switch (sort) {
+                            case 'price-asc':
+                                result.sort((a, b) => a.price - b.price);
+                                break;
+                            case 'price-desc':
+                                result.sort((a, b) => b.price - a.price);
+                                break;
+                            case 'name-asc':
+                                result.sort((a, b) => a.name.localeCompare(b.name));
+                                break;
+                            case 'newest':
+                            default:
+                                result.sort((a, b) => new Date(b.date) - new Date(a.date));
+                                break;
+                        }
+
+                        resolve(result);
+                    }, 300); // 300ms delay for realism
+                });
+            }
+        };
+
+        // --- Modal Controller ---
+        const modalController = {
+            init: function () {
+                this.modal = document.getElementById('product-modal');
+                this.closeBtn = document.getElementById('close-modal');
+
+                this.bindEvents();
+            },
+
+            bindEvents: function () {
+                this.closeBtn.addEventListener('click', () => this.close());
+
+                // Close on overlay click
+                this.modal.addEventListener('click', (e) => {
+                    if (e.target === this.modal) {
+                        this.close();
+                    }
+                });
+
+                // Close on Escape key
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && this.modal.classList.contains('active')) {
+                        this.close();
+                    }
+                });
+            },
+
+            open: function (productId) {
+                const product = productService.mockData.find(p => p.id === parseInt(productId));
+                if (!product) return;
+
+                // Populate Modal Data
+                document.getElementById('modal-image').src = product.image;
+                document.getElementById('modal-image').alt = product.name;
+                document.getElementById('modal-category').textContent = product.category;
+                document.getElementById('modal-title').textContent = product.name;
+
+                // Badge
+                const badgeContainer = document.getElementById('modal-badge-container');
+                if (product.badge) {
+                    badgeContainer.innerHTML = `<span class="bg-secondary-container text-on-secondary-container font-label-sm px-3 py-1.5 rounded-full uppercase tracking-widest shadow-md">${product.badge}</span>`;
+                } else {
+                    badgeContainer.innerHTML = '';
+                }
+
+                // Price
+                const priceContainer = document.getElementById('modal-price-container');
+                if (product.originalPrice) {
+                    priceContainer.innerHTML = `<p class="text-primary font-bold text-2xl">₹${product.price}.00 <span class="text-on-surface-variant font-normal text-lg line-through ml-3">₹${product.originalPrice}</span></p>`;
+                } else {
+                    priceContainer.innerHTML = `<p class="text-primary font-bold text-2xl">₹${product.price}.00</p>`;
+                }
+
+                // Details (with fallback for items missing specific details in mock data)
+                document.getElementById('modal-origin').textContent = product.origin || "Selected regions of India";
+                document.getElementById('modal-flavor').textContent = product.flavor || "Authentic & aromatic";
+                document.getElementById('modal-uses').textContent = product.uses || "Traditional Indian culinary applications";
+                document.getElementById('modal-description').textContent = product.description || "A staple in every Indian kitchen, carefully sourced for premium quality.";
+
+                // Prevent background scrolling
+                document.body.style.overflow = 'hidden';
+
+                // Show modal
+                this.modal.classList.add('active');
+            },
+
+            close: function () {
+                this.modal.classList.remove('active');
+
+                // Restore background scrolling
+                setTimeout(() => {
+                    document.body.style.overflow = '';
+                }, 300); // match transition duration
+            }
+        };
+
+        // --- UI Controller ---
+        const uiController = {
+            init: function () {
+                this.cacheDOM();
+                this.bindEvents();
+                this.loadData();
+                this.setupSlider();
+                modalController.init();
+            },
+
+            cacheDOM: function () {
+                this.sliderContainer = document.getElementById('product-slider');
+                this.checkboxes = document.querySelectorAll('.filter-checkbox');
+                this.priceSlider = document.getElementById('price-filter');
+                this.priceDisplay = document.getElementById('price-display');
+                this.sortSelect = document.getElementById('sort-select');
+                this.productCount = document.getElementById('product-count');
+                this.emptyState = document.getElementById('empty-state');
+                this.loadingState = document.getElementById('loading-state');
+                this.clearFiltersBtn = document.getElementById('clear-filters');
+                this.prevBtn = document.getElementById('slider-prev');
+                this.nextBtn = document.getElementById('slider-next');
+            },
+
+            bindEvents: function () {
+                this.checkboxes.forEach(cb => {
+                    cb.addEventListener('change', (e) => {
+                        this.handleCategoryChange(e.target);
+                        this.loadData();
+                    });
+                });
+
+                this.priceSlider.addEventListener('input', (e) => {
+                    this.priceDisplay.textContent = `₹${e.target.value}${e.target.value == 1000 ? '+' : ''}`;
+                });
+
+                this.priceSlider.addEventListener('change', () => this.loadData());
+                this.sortSelect.addEventListener('change', () => this.loadData());
+                this.clearFiltersBtn.addEventListener('click', () => this.resetFilters());
+
+                // Slider navigation
+                this.prevBtn.addEventListener('click', () => {
+                    this.sliderContainer.scrollBy({ left: -300, behavior: 'smooth' });
+                });
+                this.nextBtn.addEventListener('click', () => {
+                    this.sliderContainer.scrollBy({ left: 300, behavior: 'smooth' });
+                });
+
+                // Event delegation for dynamically created "View Details" buttons
+                this.sliderContainer.addEventListener('click', (e) => {
+                    const viewDetailsBtn = e.target.closest('.view-details-btn');
+                    if (viewDetailsBtn) {
+                        const productId = viewDetailsBtn.dataset.id;
+                        modalController.open(productId);
+                    }
+                });
+            },
+
+            handleCategoryChange: function (changedCheckbox) {
+                const isAllCheckbox = changedCheckbox.dataset.category === 'All';
+
+                if (isAllCheckbox && changedCheckbox.checked) {
+                    // If 'All' is checked, uncheck everything else
+                    this.checkboxes.forEach(cb => {
+                        if (cb !== changedCheckbox) cb.checked = false;
+                        this.updateCheckboxStyle(cb);
+                    });
+                } else if (changedCheckbox.checked) {
+                    // If anything else is checked, uncheck 'All'
+                    const allCheckbox = document.querySelector('[data-category="All"]');
+                    allCheckbox.checked = false;
+                    this.updateCheckboxStyle(allCheckbox);
+                }
+
+                // If nothing is checked, fallback to 'All'
+                const anyChecked = Array.from(this.checkboxes).some(cb => cb.checked);
+                if (!anyChecked) {
+                    const allCheckbox = document.querySelector('[data-category="All"]');
+                    allCheckbox.checked = true;
+                    this.updateCheckboxStyle(allCheckbox);
+                }
+
+                this.checkboxes.forEach(cb => this.updateCheckboxStyle(cb));
+            },
+
+            updateCheckboxStyle: function (checkbox) {
+                if (checkbox.checked) {
+                    checkbox.parentElement.classList.add('text-primary');
+                } else {
+                    checkbox.parentElement.classList.remove('text-primary');
+                }
+            },
+
+            resetFilters: function () {
+                this.checkboxes.forEach(cb => {
+                    cb.checked = cb.dataset.category === 'All';
+                    this.updateCheckboxStyle(cb);
+                });
+                this.priceSlider.value = 1000;
+                this.priceDisplay.textContent = '₹1000+';
+                this.sortSelect.value = 'newest';
+                this.loadData();
+            },
+
+            getFilters: function () {
+                const selectedCategories = Array.from(this.checkboxes)
+                    .filter(cb => cb.checked)
+                    .map(cb => cb.dataset.category);
+
+                const maxPrice = this.priceSlider.value == 1000 ? null : parseInt(this.priceSlider.value);
+                const sort = this.sortSelect.value;
+
+                // Show clear filters button if any filter is active
+                const hasFilters = !selectedCategories.includes('All') || maxPrice !== null || sort !== 'newest';
+                this.clearFiltersBtn.style.display = hasFilters ? 'block' : 'none';
+
+                return { categories: selectedCategories, maxPrice, sort };
+            },
+
+            loadData: async function () {
+                this.sliderContainer.style.display = 'none';
+                this.emptyState.classList.add('hidden');
+                this.loadingState.classList.remove('hidden');
+
+                const { categories, maxPrice, sort } = this.getFilters();
+                const products = await productService.getProducts({ categories, maxPrice }, sort);
+
+                this.renderProducts(products);
+            },
+
+            renderProducts: function (products) {
+                this.loadingState.classList.add('hidden');
+                this.sliderContainer.innerHTML = '';
+
+                this.productCount.textContent = `Showing ${products.length} Products`;
+
+                if (products.length === 0) {
+                    this.emptyState.classList.remove('hidden');
+                    return;
+                }
+
+                this.sliderContainer.style.display = 'flex';
+
+                products.forEach(product => {
+                    const badgeHtml = product.badge ?
+                        `<div class="absolute top-4 left-4 z-20">
+                            <span class="bg-secondary-container text-on-secondary-container font-label-sm text-[10px] px-2 py-1 rounded-full uppercase tracking-widest shadow-sm">${product.badge}</span>
+                        </div>` : '';
+
+                    const priceHtml = product.originalPrice ?
+                        `<p class="text-primary font-bold text-lg">₹${product.price}.00 <span class="text-on-surface-variant font-normal text-sm line-through ml-2">₹${product.originalPrice}</span></p>` :
+                        `<p class="text-primary font-bold text-lg">₹${product.price}.00</p>`;
+
+                    const cardHtml = `
+                        <div class="product-card group w-72 flex-shrink-0 snap-start bg-surface rounded-lg overflow-hidden spice-glow border border-surface-container-high transition-transform duration-500 hover:-translate-y-2 flex flex-col">
+                            <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+                                <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                                ${badgeHtml}
+                                <div class="absolute inset-x-0 bottom-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300 z-20">
+                                    <button class="w-full bg-primary text-white py-3 rounded font-label-md text-label-md shadow-lg hover:bg-primary-container transition-colors flex items-center justify-center gap-2 mb-2">
+                                        <span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col">
+                                <p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-1">${product.category}</p>
+                                <h3 class="font-headline-md text-headline-md text-on-surface mb-2 truncate" title="${product.name}">${product.name}</h3>
+                                <div class="mt-auto flex items-center justify-between">
+                                    ${priceHtml}
+                                </div>
+                                <button data-id="${product.id}" class="view-details-btn mt-4 w-full border border-primary text-primary py-2 rounded font-label-md hover:bg-primary/5 transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                                    <span class="material-symbols-outlined text-[18px]">visibility</span> View Details
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                    this.sliderContainer.insertAdjacentHTML('beforeend', cardHtml);
+                });
+            },
+
+            setupSlider: function () {
+                const slider = this.sliderContainer;
+                let isDown = false;
+                let startX;
+                let scrollLeft;
+
+                slider.addEventListener('mousedown', (e) => {
+                    isDown = true;
+                    slider.classList.add('active');
+                    startX = e.pageX - slider.offsetLeft;
+                    scrollLeft = slider.scrollLeft;
+                });
+                slider.addEventListener('mouseleave', () => {
+                    isDown = false;
+                    slider.classList.remove('active');
+                });
+                slider.addEventListener('mouseup', () => {
+                    isDown = false;
+                    slider.classList.remove('active');
+                });
+                slider.addEventListener('mousemove', (e) => {
+                    if (!isDown) return;
+                    e.preventDefault();
+                    const x = e.pageX - slider.offsetLeft;
+                    const walk = (x - startX) * 2; // scroll-fast
+                    slider.scrollLeft = scrollLeft - walk;
+                });
+            }
+        };
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', () => {
+            uiController.init();
+
+            // Hover effect for TopNavBar shadow on scroll
+            window.addEventListener('scroll', () => {
+                const header = document.querySelector('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('shadow-md');
+                } else {
+                    header.classList.remove('shadow-md');
+                }
+            });
+
+            // ── Cart integration ──────────────────────────────────────────
+            let currentModalProduct = null;
+            let modalQty = 1;
+
+            // Patch modalController to track current product
+            const origOpen = modalController.open.bind(modalController);
+            modalController.open = function (productId) {
+                origOpen(productId);
+                currentModalProduct = productService.mockData.find(p => p.id === parseInt(productId));
+                modalQty = 1;
+                document.getElementById('modal-qty-val').textContent = 1;
+                document.getElementById('modal-cart-success').classList.add('hidden');
+            };
+
+            document.getElementById('modal-qty-minus')?.addEventListener('click', () => {
+                if (modalQty > 1) { modalQty--; document.getElementById('modal-qty-val').textContent = modalQty; }
+            });
+            document.getElementById('modal-qty-plus')?.addEventListener('click', () => {
+                modalQty++; document.getElementById('modal-qty-val').textContent = modalQty;
+            });
+
+            document.getElementById('modal-add-to-cart-btn')?.addEventListener('click', () => {
+                if (!currentModalProduct || !window.bkCart) return;
+                window.bkCart.addItem({
+                    id: 'p' + currentModalProduct.id,
+                    name: currentModalProduct.name,
+                    price: currentModalProduct.price,
+                    image: currentModalProduct.image,
+                    quantity: modalQty,
+                    type: 'product'
+                });
+                const succ = document.getElementById('modal-cart-success');
+                succ.classList.remove('hidden');
+                // Update cart badge
+                const count = window.bkCart.items.reduce((s, i) => s + i.quantity, 0);
+                document.querySelectorAll('.absolute.-top-1, .absolute.-top-2').forEach(b => b.textContent = count);
+            });
+
+            document.getElementById('modal-go-to-details-btn')?.addEventListener('click', () => {
+                if (currentModalProduct) {
+                    window.location.href = `Product Details.html?id=p${currentModalProduct.id}`;
+                }
+            });
+
+            // Add to Cart on product cards (quick-add from hover overlay)
+            document.getElementById('product-slider')?.addEventListener('click', (e) => {
+                const addBtn = e.target.closest('button');
+                if (!addBtn) return;
+                const icon = addBtn.querySelector('.material-symbols-outlined');
+                if (icon && icon.textContent.trim() === 'shopping_cart') {
+                    const card = addBtn.closest('.product-card');
+                    if (card) {
+                        const viewBtn = card.querySelector('.view-details-btn');
+                        if (viewBtn) {
+                            const productId = viewBtn.dataset.id;
+                            const product = productService.mockData.find(p => 'p' + p.id === productId || p.id === parseInt(productId));
+                            if (product && window.bkCart) {
+                                window.bkCart.addItem({
+                                    id: 'p' + product.id,
+                                    name: product.name,
+                                    price: product.price,
+                                    image: product.image,
+                                    quantity: 1,
+                                    type: 'product'
+                                });
+                                addBtn.textContent = '✓ Added!';
+                                setTimeout(() => { addBtn.innerHTML = '<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart'; }, 2000);
+                                const count = window.bkCart.items.reduce((s, i) => s + i.quantity, 0);
+                                document.querySelectorAll('.absolute.-top-1, .absolute.-top-2').forEach(b => b.textContent = count);
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

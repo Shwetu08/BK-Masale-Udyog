@@ -1,0 +1,420 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Our Story | BK Masala Udyog</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#574500",
+                        "surface-container-low": "#fbf2ed",
+                        "primary-fixed": "#ffdad4",
+                        "primary": "#610000",
+                        "surface-container-high": "#efe6e2",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#fed65b",
+                        "outline": "#8e706b",
+                        "on-surface-variant": "#5a403c",
+                        "on-surface": "#1e1b18",
+                        "background": "#fff8f5",
+                        "on-tertiary-fixed-variant": "#48473e",
+                        "on-secondary-fixed": "#241a00",
+                        "on-primary-container": "#ff907f",
+                        "on-background": "#1e1b18",
+                        "inverse-on-surface": "#f8efea",
+                        "surface-variant": "#e9e1dc",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "on-tertiary-fixed": "#1c1c15",
+                        "tertiary-fixed-dim": "#cac6bb",
+                        "surface-dim": "#e1d8d4",
+                        "surface-container-highest": "#e9e1dc",
+                        "surface": "#fff8f5",
+                        "surface-container": "#f5ece7",
+                        "secondary-fixed": "#ffe088",
+                        "inverse-surface": "#34302c",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#735c00",
+                        "on-secondary-container": "#745c00",
+                        "surface-tint": "#b52619",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#8b0000",
+                        "on-primary-fixed-variant": "#920703",
+                        "inverse-primary": "#ffb4a8",
+                        "surface-bright": "#fff8f5",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed": "#e6e2d7",
+                        "outline-variant": "#e3beb8",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#44433b",
+                        "on-primary-fixed": "#410000",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#2e2d25",
+                        "on-tertiary-container": "#b2afa5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "label-sm": ["Montserrat"],
+                        "label-md": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .spice-gradient {
+            background: linear-gradient(to bottom, rgba(30, 27, 24, 0.4), rgba(30, 27, 24, 0.8));
+        }
+        .animate-scroll-reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .animate-scroll-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+<a href="home.html" class="flex items-center gap-4 hover:opacity-90 transition-opacity">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q" class="h-14 w-14 object-contain" alt="BK Masala Udyog Logo">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK Masala Udyog</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure &amp; Authentic Indian Spices</span>
+</div>
+</a>
+<nav class="hidden md:flex items-center space-x-8"><a href="home.html" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Home</a>
+<a href="Ingredients.html" class="font-label-md text-label-md transition-all duration-300 hover:text-primary text-primary">About Us</a>
+<div class="group relative">
+<button class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">
+                        Products <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<div class="absolute top-full left-0 mt-2 w-48 bg-surface-container-lowest shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-surface-variant/30">
+<a href="product.html" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">All Products</a>
+<a href="product.html" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Grounded Spices</a>
+<a href="product.html" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Blended Masalas</a>
+<a href="product.html" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Whole Spices</a>
+</div>
+</div>
+<a href="contact us.html" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Ingredients</a>
+<a href="Customize.html" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Customize</a>
+<a href="contact us.html" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Contact Us</a></nav>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+</button>
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center scale-105 transform hover:scale-100 transition-transform duration-[10s]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJzU4suRJb-WNp1H74TdkQTe351zAKSYc6E0a6UiX2i9A3z42TCQ1gB0wNbeEmQRFotjRB70B8FaPM6S5N6k0JK3iiRFLnJdIjp38wEEMqAs5C4OIS6SrwRYyj-TtT31SbUnvB622KenkVjssse8kcebdIOmte4oQrYMxtao1fcouX4wlZAk1YLFQ6Q6FbhmxOqcqvgI_Sy548rPrFpjPBDACEsdohLgClewMgtltSimfv5qnuBUdQ8JUX7n3nRQgoSZBzY2tKoCM')"></div>
+<div class="absolute inset-0 spice-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile max-w-3xl">
+<h1 class="font-headline-xl text-headline-xl text-surface mb-6 drop-shadow-lg">Our Heritage of Purity</h1>
+<p class="font-body-lg text-body-lg text-surface-variant opacity-90 leading-relaxed">
+                    Crafting excellence in every grain since 1984. BK Masala Udyog is a testament to the timeless tradition of Indian spice-making, where quality is our heritage and purity is our promise.
+                </p>
+<div class="mt-12 flex justify-center gap-4">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label-md hover:bg-primary-container transition-all shadow-lg active:scale-95">Explore Our Spices</button>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 md:py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="animate-scroll-reveal active">
+<span class="text-secondary font-label-md tracking-widest uppercase mb-4 block">Since 1984</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">From a Small Kitchen to a National Legacy</h2>
+<div class="space-y-6 text-on-surface-variant font-body-md leading-relaxed">
+<p class="">What started as a modest family endeavor in the heart of India has blossomed into one of the nation's most respected names in authentic spices. For over four decades, BK Masala Udyog has remained steadfast in its commitment to providing the same purity that home-ground spices once offered.</p>
+<p class="">Our journey is paved with a passion for flavor and a deep respect for the agrarian roots of our ingredients. We don't just sell spices; we curate experiences that bring families together over the warmth of a home-cooked meal.</p>
+<div class="pt-4 border-l-4 border-secondary-fixed pl-6 italic">
+                            "Purity is not a checkbox for us; it's the very soul of our business." — Our Founder
+                        </div>
+</div>
+</div>
+<div class="relative animate-scroll-reveal active" style="transition-delay: 200ms;">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-end editorial shot of traditional Indian spice preparation. Two artisans are carefully hand-grinding golden turmeric roots and vibrant red chillies in massive stone mortars within an ancient, sun-drenched courtyard. Warm, dust-mote filled light streams through arched doorways, illuminating the fine spice powders and textures. The aesthetic is premium, moody, and deeply rooted in heritage, utilizing a palette of rich ochre, deep crimson, and earthy stone tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDALK3TV9alBnl2v42cRt2LiZ8Ootc6TUnb5aGxGqH5w9KUf2s6lprB3p21NCnlwW6dDBqsWXthiCu2uKAca1I6kF_Ssae-XPAqe-G_oOd80jAIz1dJtzdeBehDrX4yJi3ygzT7zH8CxL-f_Hq0ohNL4fYzmjEWlqrIoljg7XPQKDp6aK71gyWu5dQVXJqb1GNh8gS9NeNdBzeNfGmX8ie_9rU9fxmnvyzAKHurtFmdEF3QniXQhiQnMGPKeipmhyiSdAxD9_roWS0">
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-high p-8 rounded-lg shadow-xl hidden md:block max-w-[200px] border border-outline-variant">
+<p class="font-headline-md text-primary mb-1">40+</p>
+<p class="font-label-sm text-on-surface-variant">Years of Culinary Excellence</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision -->
+<section class="bg-surface-container-low py-24 px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary">Purpose Behind the Purity</h2>
+</div>
+<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-8">
+<div class="bg-white p-12 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 flex flex-col items-center text-center group">
+<div class="w-16 h-16 bg-secondary-fixed rounded-full flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant text-3xl" data-icon="restaurant">restaurant</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Our Mission</h3>
+<p class="text-on-surface-variant leading-relaxed">To bring the vibrant, authentic flavors of traditional Indian kitchens to every household globally, ensuring that every meal is enriched with health, aroma, and the finest quality ingredients.</p>
+</div>
+<div class="bg-white p-12 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-outline-variant/30 flex flex-col items-center text-center group">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-primary-fixed-variant text-3xl" data-icon="public">public</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Our Vision</h3>
+<p class="text-on-surface-variant leading-relaxed">To be the global benchmark for excellence in the spice industry, recognized for our unwavering commitment to traditional processing methods and sustainable sourcing practices.</p>
+</div>
+</div>
+</section>
+<!-- Our Process -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="text-center mb-20">
+<span class="text-secondary font-label-md tracking-widest uppercase mb-4 block">The BK Standard</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">A Journey of Quality</h2>
+</div>
+<div class="relative">
+<!-- Desktop Timeline Line -->
+<div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-outline-variant/30 -translate-y-1/2 z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-12 md:gap-4 relative z-10">
+<!-- Step 1 -->
+<div class="flex flex-col items-center group">
+<div class="w-12 h-12 bg-surface border-2 border-primary rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="agriculture" style="font-variation-settings: &quot;FILL&quot; 0;">agriculture</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Sourcing</h4>
+<p class="text-label-sm text-on-surface-variant text-center px-4">Direct from organic-certified farms</p>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center group">
+<div class="w-12 h-12 bg-surface border-2 border-primary rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="cleaning_services" style="font-variation-settings: &quot;FILL&quot; 0;">cleaning_services</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Cleaning</h4>
+<p class="text-label-sm text-on-surface-variant text-center px-4">3-stage intensive purification</p>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center group">
+<div class="w-12 h-12 bg-surface border-2 border-primary rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="precision_manufacturing" style="font-variation-settings: &quot;FILL&quot; 0;">precision_manufacturing</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Grinding</h4>
+<p class="text-label-sm text-on-surface-variant text-center px-4">Slow-milled cold grinding</p>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center group">
+<div class="w-12 h-12 bg-surface border-2 border-primary rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="verified" style="font-variation-settings: &quot;FILL&quot; 0;">verified</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Quality Check</h4>
+<p class="text-label-sm text-on-surface-variant text-center px-4">Rigorous lab testing protocols</p>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col items-center group">
+<div class="w-12 h-12 bg-surface border-2 border-primary rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="inventory_2" style="font-variation-settings: &quot;FILL&quot; 0;">inventory_2</span>
+</div>
+<h4 class="font-label-md text-primary mb-2">Packaging</h4>
+<p class="text-label-sm text-on-surface-variant text-center px-4">Triple-sealed aroma preservation</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Quality Commitment -->
+<section class="mb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="bg-primary text-on-primary rounded-2xl p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative z-10 md:w-2/3">
+<h2 class="font-headline-lg text-headline-lg mb-6">Uncompromising Quality</h2>
+<p class="font-body-lg text-body-lg opacity-90 mb-8">We believe that nature needs no enhancement. Every BK Masala Udyog packet is guaranteed to be 100% natural, containing no artificial colors, no MSG, and no fillers. Just pure, unadulterated spice as nature intended.</p>
+<div class="flex flex-wrap gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="workspace_premium">workspace_premium</span>
+<span class="font-label-md">ISO 22000 Certified</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="spa">spa</span>
+<span class="font-label-md">FSSAI Approved</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="eco">eco</span>
+<span class="font-label-md">100% Organic</span>
+</div>
+</div>
+</div>
+<div class="md:w-1/3 flex justify-center">
+<div class="w-48 h-48 border-4 border-secondary-fixed/30 rounded-full flex items-center justify-center p-4">
+<div class="w-full h-full bg-secondary-fixed text-primary rounded-full flex flex-col items-center justify-center text-center p-4 shadow-xl">
+<span class="font-headline-md leading-tight">100%</span>
+<span class="font-label-sm font-bold uppercase tracking-tighter">Purity Seal</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-surface-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-desktop py-20 max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity" href="home.html">
+<img alt="Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+<span class="font-headline-md text-headline-md font-bold text-primary">BK Masala Udyog</span>
+</a>
+</div>
+<p class="font-body-md text-on-surface-variant">Crafting traditions since generations. We are committed to bringing the finest, unadulterated spices from the soil of Rajasthan to your dining table.</p>
+<div class="space-y-3"><p class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-widest">Visit us on</p><div class="flex gap-4"><a aria-label="Facebook" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><svg class="w-6 h-6 fill-primary group-hover:fill-on-primary-fixed-variant transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a><a aria-label="Instagram" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><svg class="w-6 h-6 fill-primary group-hover:fill-on-primary-fixed-variant transition-colors" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a aria-label="Share" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><span class="material-symbols-outlined text-primary text-[20px]">share</span></a></div></div>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Quick Links</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="Ingredients.html">Our Story</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Wholesale Inquiries</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Shipping Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Refund Policy</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Categories</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Grounded Masalas</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Whole Spices</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Specialty Blends</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Organic Range</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Contact Details</h5>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                        +91 9975351649</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">mail</span>bk.masaleofficial@gmail.com</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">location_on</span>&nbsp;Zanzane Saswad, Maharashtra 415528, India</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<a class="flex items-center gap-2 hover:text-primary transition-colors cursor-pointer" href="contact us.html"><span class="material-symbols-outlined text-[20px]">contact_support</span>Contact Us Page</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-surface-variant/30 py-8">
+<div class="px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 BK Masala Udyog. Handcrafted Traditions.</p>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary cursor-pointer" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal interaction
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-scroll-reveal').forEach(el => observer.observe(el));
+
+        // Micro-interaction for process icons
+        document.querySelectorAll('.group').forEach(group => {
+            group.addEventListener('mouseenter', () => {
+                const icon = group.querySelector('.material-symbols-outlined');
+                if(icon) icon.style.fontVariationSettings = "'FILL' 1";
+            });
+            group.addEventListener('mouseleave', () => {
+                const icon = group.querySelector('.material-symbols-outlined');
+                if(icon) icon.style.fontVariationSettings = "'FILL' 0";
+            });
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>

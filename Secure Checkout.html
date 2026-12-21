@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - BK Masala Udyog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#ffb4a8",
+                      "surface": "#fff8f5",
+                      "on-tertiary-fixed": "#1c1c15",
+                      "inverse-surface": "#34302c",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "secondary-container": "#fed65b",
+                      "primary": "#610000",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-surface-variant": "#5a403c",
+                      "surface-bright": "#fff8f5",
+                      "outline": "#8e706b",
+                      "inverse-on-surface": "#f8efea",
+                      "on-background": "#1e1b18",
+                      "tertiary": "#2e2d25",
+                      "error-container": "#ffdad6",
+                      "background": "#fff8f5",
+                      "surface-tint": "#b52619",
+                      "tertiary-fixed": "#e6e2d7",
+                      "outline-variant": "#e3beb8",
+                      "surface-variant": "#e9e1dc",
+                      "on-secondary-fixed": "#241a00",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-fixed-variant": "#920703",
+                      "on-surface": "#1e1b18",
+                      "on-error": "#ffffff",
+                      "on-tertiary": "#ffffff",
+                      "secondary": "#735c00",
+                      "on-primary-container": "#ff907f",
+                      "surface-container-high": "#efe6e2",
+                      "primary-container": "#8b0000",
+                      "tertiary-container": "#44433b",
+                      "on-tertiary-container": "#b2afa5",
+                      "on-primary-fixed": "#410000",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-fixed-variant": "#48473e",
+                      "primary-fixed": "#ffdad4",
+                      "surface-dim": "#e1d8d4",
+                      "surface-container": "#f5ece7",
+                      "surface-container-low": "#fbf2ed",
+                      "tertiary-fixed-dim": "#cac6bb",
+                      "on-secondary-container": "#745c00",
+                      "surface-container-highest": "#e9e1dc",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "20px",
+                      "base": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Montserrat"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-md": [
+                              "Montserrat"
+                      ],
+                      "body-md": [
+                              "Montserrat"
+                      ],
+                      "label-sm": [
+                              "Montserrat"
+                      ],
+                      "headline-xl": [
+                              "Playfair Display"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .spice-shadow {
+            box-shadow: 0 10px 25px -5px rgba(139, 0, 0, 0.05), 0 8px 10px -6px rgba(139, 0, 0, 0.02);
+        }
+        .input-gold-focus:focus {
+            border-color: #D4AF37;
+            box-shadow: 0 0 0 1px #D4AF37;
+            outline: none;
+        }
+        input[type="radio"]:checked {
+            background-color: #8B0000;
+            border-color: #8B0000;
+        }
+        input[type="checkbox"]:checked {
+            background-color: #8B0000;
+            border-color: #8B0000;
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar: Suppressed per shell visibility rules for Transactional/Checkout page -->
+<header class="w-full bg-surface/95 backdrop-blur-sm border-b border-outline-variant/30 py-6 px-margin-mobile md:px-margin-desktop text-center">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-primary tracking-tight">BK Masala Udyog</h1>
+<p class="font-label-sm text-on-surface-variant flex items-center justify-center gap-2 mt-2">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+            Secure Checkout
+        </p>
+</header>
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-20">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter">
+<!-- Left Column: Delivery & Payment -->
+<div class="lg:col-span-7 space-y-10">
+<!-- Contact Information -->
+<section class="bg-surface-container-lowest p-6 md:p-8 rounded-lg spice-shadow border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md mb-6 border-b border-outline-variant/30 pb-4">Contact Information</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block font-label-md text-on-surface-variant" for="email">Email Address</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="email" placeholder="you@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-on-surface-variant" for="mobile">Mobile Number</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="mobile" placeholder="+91 98765 43210" type="tel"/>
+</div>
+</div>
+</section>
+<!-- Delivery Information -->
+<section class="bg-surface-container-lowest p-6 md:p-8 rounded-lg spice-shadow border border-outline-variant/30">
+<div class="flex justify-between items-end mb-6 border-b border-outline-variant/30 pb-4">
+<h2 class="font-headline-md text-headline-md">Delivery Address</h2>
+<label class="flex items-center gap-2 cursor-pointer font-label-sm text-primary">
+<input class="rounded border-outline/50 text-primary-container focus:ring-secondary-fixed" type="checkbox"/>
+                            Use Saved Address
+                        </label>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="block font-label-md text-on-surface-variant" for="fullName">Full Name</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="fullName" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-on-surface-variant" for="address1">House/Flat No., Building Name</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="address1" placeholder="Flat 401, Spice Residency" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-md text-on-surface-variant" for="address2">Street/Area</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="address2" placeholder="Market Road" type="text"/>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+<div class="space-y-2 md:col-span-1">
+<label class="block font-label-md text-on-surface-variant" for="city">City</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="city" placeholder="Mumbai" type="text"/>
+</div>
+<div class="space-y-2 md:col-span-1">
+<label class="block font-label-md text-on-surface-variant" for="state">State</label>
+<select class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus appearance-none" id="state">
+<option>Maharashtra</option>
+<option>Delhi</option>
+<option>Karnataka</option>
+</select>
+</div>
+<div class="space-y-2 col-span-2 md:col-span-1">
+<label class="block font-label-md text-on-surface-variant" for="pincode">PIN Code</label>
+<input class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus" id="pincode" placeholder="400001" type="text"/>
+</div>
+</div>
+<div class="space-y-2 pt-4">
+<label class="block font-label-md text-on-surface-variant" for="instructions">Delivery Instructions (Optional)</label>
+<textarea class="w-full bg-transparent border border-outline/50 rounded p-3 font-body-md input-gold-focus resize-none" id="instructions" placeholder="E.g., Leave with security guard" rows="3"></textarea>
+</div>
+</div>
+</section>
+<!-- Payment Method -->
+<section class="bg-surface-container-lowest p-6 md:p-8 rounded-lg spice-shadow border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md mb-6 border-b border-outline-variant/30 pb-4">Payment Method</h2>
+<div class="space-y-4">
+<label class="flex items-center gap-4 p-4 border border-outline/30 rounded-lg cursor-pointer hover:bg-surface transition-colors">
+<input checked="" class="text-primary-container focus:ring-secondary-fixed w-5 h-5" name="payment" type="radio"/>
+<span class="flex-grow font-label-md text-on-surface">UPI (GPay, PhonePe, Paytm)</span>
+<span class="material-symbols-outlined text-outline">qr_code_scanner</span>
+</label>
+<label class="flex items-center gap-4 p-4 border border-outline/30 rounded-lg cursor-pointer hover:bg-surface transition-colors">
+<input class="text-primary-container focus:ring-secondary-fixed w-5 h-5" name="payment" type="radio"/>
+<span class="flex-grow font-label-md text-on-surface">Credit / Debit Card</span>
+<span class="material-symbols-outlined text-outline">credit_card</span>
+</label>
+<label class="flex items-center gap-4 p-4 border border-outline/30 rounded-lg cursor-pointer hover:bg-surface transition-colors">
+<input class="text-primary-container focus:ring-secondary-fixed w-5 h-5" name="payment" type="radio"/>
+<span class="flex-grow font-label-md text-on-surface">Net Banking</span>
+<span class="material-symbols-outlined text-outline">account_balance</span>
+</label>
+<label class="flex items-center gap-4 p-4 border border-outline/30 rounded-lg cursor-pointer hover:bg-surface transition-colors">
+<input class="text-primary-container focus:ring-secondary-fixed w-5 h-5" name="payment" type="radio"/>
+<span class="flex-grow font-label-md text-on-surface">Cash on Delivery</span>
+<span class="material-symbols-outlined text-outline">payments</span>
+</label>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary (Sticky) -->
+<div class="lg:col-span-5">
+<div class="sticky top-8 bg-surface-container-lowest p-6 md:p-8 rounded-lg spice-shadow border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md mb-6 border-b border-outline-variant/30 pb-4">Order Summary</h2>
+<!-- Line Items -->
+<div class="space-y-4 mb-8 max-h-[40vh] overflow-y-auto pr-2" id="checkout-items">
+<div class="text-center py-4 text-on-surface-variant hidden" id="checkout-empty">Your cart is empty. <a href="product.html" class="text-primary underline">Shop now</a></div>
+</div>
+<!-- Totals -->
+<div class="space-y-3 border-t border-outline-variant/30 pt-6 mb-8 font-body-md text-on-surface-variant">
+<div class="flex justify-between"><span>Subtotal</span><span class="text-on-surface" id="co-subtotal">₹0</span></div>
+<div class="flex justify-between"><span>Tax (5%)</span><span class="text-on-surface" id="co-tax">₹0</span></div>
+<div class="flex justify-between"><span>Delivery</span><span class="text-on-surface" id="co-delivery">₹0</span></div>
+<div class="flex justify-between items-center border-t border-outline-variant/30 pt-4 mt-2">
+<span class="font-headline-md text-headline-md text-on-surface">Grand Total</span>
+<span class="font-headline-md text-headline-md text-primary" id="co-total">₹0</span>
+</div>
+</div>
+<!-- CTA -->
+<div id="checkout-error" class="hidden mb-4 p-3 bg-error-container text-on-error-container rounded-lg text-sm"></div>
+<button class="w-full bg-primary-container text-on-primary py-4 rounded-lg font-label-md text-[16px] uppercase tracking-wider hover:bg-primary transition-colors shadow-sm flex justify-center items-center gap-2" id="place-order-btn">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+<span id="place-order-text">Place Order Securely</span>
+<span class="material-symbols-outlined animate-spin hidden" id="place-order-spinner">progress_activity</span>
+</button>
+<p class="text-center font-label-sm text-on-surface-variant mt-4">By placing your order, you agree to our Terms &amp; Conditions.</p>
+</div>
+</div>
+</div>
+</main>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Redirect if not logged in
+    if (window.bkAuth && !window.bkAuth.isLoggedIn()) {
+        window.location.href = 'login.html?redirect=Secure Checkout.html';
+        return;
+    }
+
+    // Redirect if cart is empty
+    if (window.bkCart && window.bkCart.items.length === 0) {
+        window.location.href = 'Cart.html';
+        return;
+    }
+
+    // Render cart items
+    const container = document.getElementById('checkout-items');
+    const items = window.bkCart ? window.bkCart.items : [];
+    const totals = window.bkCart ? window.bkCart.getTotals() : { subtotal: 0, tax: 0, delivery: 0, total: 0 };
+
+    if (items.length > 0) {
+        container.innerHTML = items.map(item => `
+            <div class="flex gap-3 items-center">
+                <div class="w-16 h-16 bg-surface-container rounded overflow-hidden border border-outline-variant/20 flex-shrink-0">
+                    <img src="${item.image || ''}" alt="${item.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-grow">
+                    <h3 class="font-label-md text-on-surface text-sm">${item.name}</h3>
+                    <p class="font-label-sm text-on-surface-variant">Qty: ${item.quantity}</p>
+                </div>
+                <div class="font-label-md text-on-surface">₹${item.price * item.quantity}</div>
+            </div>
+        `).join('');
+    } else {
+        document.getElementById('checkout-empty').classList.remove('hidden');
+    }
+
+    document.getElementById('co-subtotal').textContent = '₹' + totals.subtotal;
+    document.getElementById('co-tax').textContent = '₹' + totals.tax;
+    document.getElementById('co-delivery').textContent = totals.delivery === 0 ? 'Free' : '₹' + totals.delivery;
+    document.getElementById('co-total').textContent = '₹' + totals.total;
+
+    // Place Order
+    document.getElementById('place-order-btn').addEventListener('click', async () => {
+        const form = document.getElementById('checkout-form');
+        if (form && !form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+
+        const payment = document.querySelector('input[name="payment"]:checked');
+        const errorEl = document.getElementById('checkout-error');
+        const btn = document.getElementById('place-order-btn');
+        const btnText = document.getElementById('place-order-text');
+        const spinner = document.getElementById('place-order-spinner');
+
+        errorEl.classList.add('hidden');
+        btn.disabled = true;
+        btnText.textContent = 'Processing...';
+        spinner.classList.remove('hidden');
+
+        try {
+            const result = await window.bkOrders.createOrder({
+                address: {
+                    fullName: document.getElementById('fullName')?.value || 'Guest',
+                    address: (document.getElementById('address1')?.value || '') + ' ' + (document.getElementById('address2')?.value || ''),
+                    city: document.getElementById('city')?.value || '',
+                    state: document.getElementById('state')?.value || '',
+                    pincode: document.getElementById('pinCode')?.value || ''
+                },
+                paymentMethod: payment ? payment.nextElementSibling.textContent.trim() : 'UPI'
+            });
+
+            if (result.success) {
+                window.location.href = `Order Confirmation.html?orderId=${result.orderId}`;
+            } else {
+                errorEl.textContent = result.message || 'Order failed. Please try again.';
+                errorEl.classList.remove('hidden');
+                btn.disabled = false;
+                btnText.textContent = 'Place Order Securely';
+                spinner.classList.add('hidden');
+            }
+        } catch(e) {
+            errorEl.textContent = 'Something went wrong. Please try again.';
+            errorEl.classList.remove('hidden');
+            btn.disabled = false;
+            btnText.textContent = 'Place Order Securely';
+            spinner.classList.add('hidden');
+        }
+    });
+});
+</script>
+</body></html>

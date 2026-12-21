@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Shopping Cart - BK Masala Udyog</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#efe6e2", "outline": "#8e706b", "error": "#ba1a1a", "surface-container-low": "#fbf2ed", "surface": "#fff8f5", "surface-variant": "#e9e1dc", "surface-tint": "#b52619", "on-background": "#1e1b18", "surface-container": "#f5ece7", "outline-variant": "#e3beb8", "tertiary-container": "#44433b", "surface-bright": "#fff8f5", "on-tertiary": "#ffffff", "surface-dim": "#e1d8d4", "on-error-container": "#93000a", "inverse-primary": "#ffb4a8", "on-secondary-container": "#745c00", "on-primary-fixed-variant": "#920703", "primary": "#610000", "on-tertiary-fixed": "#1c1c15", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "inverse-surface": "#34302c", "tertiary": "#2e2d25", "on-primary-fixed": "#410000", "tertiary-fixed-dim": "#cac6bb", "on-secondary": "#ffffff", "tertiary-fixed": "#e6e2d7", "on-primary-container": "#ff907f", "surface-container-highest": "#e9e1dc", "primary-fixed-dim": "#ffb4a8", "secondary": "#735c00", "on-secondary-fixed": "#241a00", "background": "#fff8f5", "on-tertiary-fixed-variant": "#48473e", "secondary-fixed-dim": "#e9c349", "on-surface-variant": "#5a403c", "secondary-container": "#fed65b", "on-error": "#ffffff", "inverse-on-surface": "#f8efea", "secondary-fixed": "#ffe088", "on-tertiary-container": "#b2afa5", "error-container": "#ffdad6", "on-surface": "#1e1b18", "primary-container": "#8b0000", "on-secondary-fixed-variant": "#574500", "primary-fixed": "#ffdad4"
+                    },
+                    "fontFamily": { "label-sm": ["Montserrat"], "body-lg": ["Montserrat"], "headline-xl": ["Playfair Display"], "label-md": ["Montserrat"], "headline-lg-mobile": ["Playfair Display"], "body-md": ["Montserrat"], "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"] }
+                }
+            }
+        }
+    </script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md">
+    <!-- Header -->
+    <header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+        <div class="flex justify-between items-center w-full px-4 md:px-16 max-w-7xl mx-auto h-full">
+            <div class="flex items-center gap-4">
+                <a class="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-all duration-300" href="home.html">
+                    <img alt="BK Masala Udyog Logo" class="h-14 w-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+                    <div class="flex flex-col">
+                        <span class="font-headline-md text-xl md:text-2xl font-bold text-primary leading-tight">BK Masala Udyog</span>
+                        <span class="text-xs text-on-surface-variant italic tracking-wide">Pure & Authentic Indian Spices</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="home.html">Home</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="about us.html">About Us</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="product.html">Products</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="Ingredients.html">Ingredients</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="Customize.html">Customize</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="contact us.html">Contact Us</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button class="text-on-surface-variant hover:text-primary transition-all duration-300 auth-btn">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+                <button class="text-on-surface-variant hover:text-primary transition-all duration-300 relative cursor-pointer" onclick="window.location.href='Cart.html'">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="cart-count absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow p-4 md:p-16 max-w-7xl mx-auto w-full">
+        <h1 class="text-4xl font-headline-md text-primary mb-8">Your Cart</h1>
+        
+        <div class="flex flex-col lg:flex-row gap-8">
+            <div class="flex-1">
+                <div id="cartItemsContainer" class="space-y-4">
+                    <!-- Cart items injected here -->
+                </div>
+                <div id="emptyCartMessage" class="hidden text-center py-16">
+                    <span class="material-symbols-outlined text-6xl text-on-surface-variant/30 mb-4">remove_shopping_cart</span>
+                    <h3 class="text-2xl text-on-surface mb-2 font-headline-md">Your cart is empty</h3>
+                    <p class="text-on-surface-variant mb-6">Looks like you haven't added any spices yet.</p>
+                    <a href="product.html" class="px-6 py-2 bg-primary text-white rounded hover:bg-primary-container">Shop Spices</a>
+                </div>
+            </div>
+            
+            <div class="w-full lg:w-96">
+                <div class="bg-surface-container-low p-6 rounded-lg border border-surface-variant">
+                    <h3 class="text-xl font-headline-md text-primary mb-4">Order Summary</h3>
+                    <div class="space-y-3 mb-6">
+                        <div class="flex justify-between text-on-surface-variant">
+                            <span>Subtotal</span>
+                            <span id="cartSubtotal">₹0</span>
+                        </div>
+                        <div class="flex justify-between text-on-surface-variant">
+                            <span>Tax (5%)</span>
+                            <span id="cartTax">₹0</span>
+                        </div>
+                        <div class="flex justify-between text-on-surface-variant">
+                            <span>Delivery</span>
+                            <span id="cartDelivery">₹0</span>
+                        </div>
+                        <div class="border-t border-surface-variant pt-3 flex justify-between font-bold text-lg text-primary">
+                            <span>Total</span>
+                            <span id="cartTotal">₹0</span>
+                        </div>
+                    </div>
+                    <button id="checkoutBtn" class="w-full py-3 bg-primary text-white rounded hover:bg-primary-container transition-colors disabled:opacity-50 disabled:cursor-not-allowed">
+                        Proceed to Checkout
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-surface-variant/30">
+        <div class="px-4 md:px-16 py-8 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <img alt="Logo" class="h-8 w-8 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+                <span class="font-headline-md text-[20px] font-bold text-primary">BK Masala Udyog</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('cartItemsContainer');
+            const emptyMessage = document.getElementById('emptyCartMessage');
+            
+            function renderCart() {
+                const items = window.bkCart.items;
+                const totals = window.bkCart.getTotals();
+                
+                document.getElementById('cartSubtotal').textContent = '₹' + totals.subtotal;
+                document.getElementById('cartTax').textContent = '₹' + totals.tax;
+                document.getElementById('cartDelivery').textContent = totals.delivery === 0 ? 'Free' : '₹' + totals.delivery;
+                document.getElementById('cartTotal').textContent = '₹' + totals.total;
+                
+                const checkoutBtn = document.getElementById('checkoutBtn');
+                if (items.length === 0) {
+                    container.innerHTML = '';
+                    emptyMessage.classList.remove('hidden');
+                    checkoutBtn.disabled = true;
+                    return;
+                }
+                
+                emptyMessage.classList.add('hidden');
+                checkoutBtn.disabled = false;
+                
+                container.innerHTML = items.map(item => `
+                    <div class="flex gap-4 p-4 border border-surface-variant rounded-lg bg-surface-container-lowest">
+                        <img src="${item.image || 'https://via.placeholder.com/100?text=Spice'}" class="w-24 h-24 object-cover rounded">
+                        <div class="flex-1">
+                            <h4 class="font-bold text-primary">${item.name}</h4>
+                            <p class="text-sm text-on-surface-variant">Price: ₹${item.price}</p>
+                            ${item.type === 'blend' ? '<span class="text-xs bg-secondary-container text-on-secondary-container px-2 py-1 rounded mt-1 inline-block">Custom Blend</span>' : ''}
+                            
+                            <div class="flex items-center gap-4 mt-4">
+                                <div class="flex items-center border border-outline-variant rounded">
+                                    <button class="px-2 py-1 hover:bg-surface-container" onclick="updateQty('${item.id}', '${item.type}', ${item.quantity - 1})">-</button>
+                                    <span class="px-4 py-1 border-x border-outline-variant">${item.quantity}</span>
+                                    <button class="px-2 py-1 hover:bg-surface-container" onclick="updateQty('${item.id}', '${item.type}', ${item.quantity + 1})">+</button>
+                                </div>
+                                <button class="text-error hover:underline text-sm flex items-center gap-1" onclick="removeItem('${item.id}', '${item.type}')">
+                                    <span class="material-symbols-outlined text-[16px]">delete</span> Remove
+                                </button>
+                            </div>
+                        </div>
+                        <div class="font-bold text-lg">
+                            ₹${item.price * item.quantity}
+                        </div>
+                    </div>
+                `).join('');
+            }
+            
+            window.updateQty = (id, type, qty) => {
+                if(qty < 1) return;
+                window.bkCart.updateQuantity(id, type, qty);
+                renderCart();
+            };
+            
+            window.removeItem = (id, type) => {
+                window.bkCart.removeItem(id, type);
+                renderCart();
+            };
+            
+            document.getElementById('checkoutBtn').addEventListener('click', () => {
+                window.location.href = window.bkAuth.isLoggedIn() ? 'Secure Checkout.html' : 'login.html?redirect=Secure Checkout.html';
+            });
+            
+            renderCart();
+        });
+    </script>
+</body>
+</html>

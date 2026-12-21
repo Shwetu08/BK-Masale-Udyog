@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BK Masala Udyog – Project Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --maroon:       #610000;
+      --maroon-dark:  #3d0000;
+      --maroon-light: #8b0000;
+      --gold:         #c9a227;
+      --gold-light:   #f0c040;
+      --cream:        #fff8f5;
+      --warm-gray:    #5a403c;
+      --white:        #ffffff;
+    }
+
+    body {
+      background: #1a0505;
+      font-family: 'Montserrat', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    #topbar {
+      width: 100%;
+      max-width: 1280px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0 16px;
+      color: rgba(255,255,255,0.55);
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+    }
+    #topbar span { color: #f0c040; font-weight: 700; }
+
+    #slideshow {
+      width: 100%;
+      max-width: 1280px;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(201,162,39,0.25);
+    }
+
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.55s ease, transform 0.55s ease;
+      transform: translateX(60px);
+      display: flex;
+    }
+
+    .slide.active {
+      opacity: 1;
+      pointer-events: all;
+      transform: translateX(0);
+    }
+
+    .slide.exit-left {
+      opacity: 0;
+      transform: translateX(-60px);
+    }
+
+    #controls {
+      width: 100%;
+      max-width: 1280px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 18px 0 10px;
+    }
+
+    .ctrl-btn {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(201,162,39,0.3);
+      color: #f0c040;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .ctrl-btn:hover { background: #c9a227; color: #1a0505; border-color: #c9a227; }
+    .ctrl-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+    #slide-counter {
+      color: rgba(255,255,255,0.5);
+      font-size: 13px;
+      font-weight: 500;
+      min-width: 80px;
+      text-align: center;
+    }
+
+    #dots {
+      width: 100%;
+      max-width: 1280px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding-bottom: 10px;
+    }
+    .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .dot.active {
+      background: #f0c040;
+      width: 24px;
+      border-radius: 4px;
+    }
+
+    #fullscreen-hint {
+      color: rgba(255,255,255,0.3);
+      font-size: 11px;
+      padding: 6px 0 20px;
+      letter-spacing: 0.05em;
+    }
+
+    .slide-bg-pattern {
+      position: absolute;
+      inset: 0;
+      opacity: 0.04;
+      background-image: repeating-linear-gradient(45deg,
+        rgba(255,255,255,0.5) 0, rgba(255,255,255,0.5) 1px,
+        transparent 0, transparent 50%);
+      background-size: 20px 20px;
+    }
+
+    .gold-line {
+      width: 60px; height: 3px;
+      background: linear-gradient(90deg, #c9a227, #f0c040);
+      border-radius: 2px;
+    }
+
+    .tag-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(201,162,39,0.15);
+      border: 1px solid rgba(201,162,39,0.4);
+      color: #f0c040;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 5px 14px;
+      border-radius: 50px;
+    }
+
+    .slide-header {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #610000, #c9a227, #610000);
+    }
+
+    .slide-num {
+      position: absolute;
+      bottom: 14px;
+      right: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      opacity: 0.35;
+    }
+
+    /* ===== SLIDE 1 ===== */
+    #slide-1 { background: linear-gradient(135deg, #1a0505 0%, #3d0000 50%, #610000 100%); }
+
+    #slide-1 .left-panel {
+      width: 55%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 50px;
+      gap: 28px;
+      position: relative;
+      z-index: 2;
+    }
+
+    #slide-1 h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 54px;
+      line-height: 1.1;
+      color: #ffffff;
+      font-weight: 800;
+    }
+    #slide-1 h1 span { color: #f0c040; }
+
+    #slide-1 .subtitle {
+      font-size: 15px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.7;
+      max-width: 420px;
+    }
+
+    .info-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .info-chip {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: rgba(255,255,255,0.7);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      padding: 6px 14px;
+      border-radius: 4px;
+    }
+
+    #slide-1 .right-panel {
+      width: 45%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    #slide-1 .hero-circle {
+      width: 380px; height: 380px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 40% 40%, rgba(201,162,39,0.3), rgba(97,0,0,0.8));
+      border: 2px solid rgba(201,162,39,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 130px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-18px); }
+    }
+
+    /* ===== SLIDE 2 ===== */
+    #slide-2 { background: #fff8f5; }
+
+    #slide-2 .left-accent {
+      width: 6px;
+      background: linear-gradient(180deg, #610000, #c9a227);
+      flex-shrink: 0;
+    }
+
+    #slide-2 .content {
+      flex: 1;
+      display: grid;
+      grid-template-rows: auto 1fr;
+      padding: 50px 60px;
+      gap: 30px;
+    }
+
+    #slide-2 h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px;
+      color: #610000;
+      font-weight: 700;
+    }
+
+    #slide-2 .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .overview-card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      border-left: 4px solid #610000;
+      box-shadow: 0 4px 20px rgba(97,0,0,0.07);
+    }
+    .overview-card .icon { font-size: 32px; margin-bottom: 12px; }
+    .overview-card h3 { font-family: 'Playfair Display', serif; font-size: 17px; color: #610000; margin-bottom: 8px; }
+    .overview-card p { font-size: 13px; color: #5a403c; line-height: 1.6; }
+
+    .desc-box {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 26px;
+      box-shadow: 0 4px 20px rgba(97,0,0,0.07);
+      font-size: 14px;
+      color: #5a403c;
+      line-height: 1.8;
+      border-top: 3px solid #c9a227;
+    }
+
+    /* ===== SLIDE 3 ===== */
+    #slide-3 { background: linear-gradient(160deg, #1a0505 0%, #2e0808 100%); }
+
+    #slide-3 .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 44px 60px;
+      gap: 24px;
+    }
+
+    #slide-3 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: white; font-weight: 700; }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      flex: 1;
+    }
+
+    .feature-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      padding: 20px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .feature-card .f-icon { font-size: 28px; }
+    .feature-card .f-title { font-size: 13px; font-weight: 700; color: #f0c040; letter-spacing: 0.04em; }
+    .feature-card .f-desc { font-size: 11.5px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+    /* ===== SLIDE 4 ===== */
+    #slide-4 { background: #fff8f5; }
+
+    #slide-4 .left-panel {
+      width: 42%;
+      background: linear-gradient(160deg, #3d0000, #610000);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 50px 44px;
+      gap: 20px;
+    }
+    #slide-4 .left-panel h2 { font-family: 'Playfair Display', serif; font-size: 38px; color: white; font-weight: 700; line-height: 1.2; }
+    #slide-4 .left-panel p { font-size: 13.5px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+    .arch-badge {
+      background: rgba(201,162,39,0.15);
+      border: 1px solid #c9a227;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+      color: #f0c040;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+    }
+
+    #slide-4 .right-panel {
+      flex: 1;
+      padding: 40px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .tech-row { display: flex; gap: 12px; }
+
+    .tech-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: white;
+      border: 1px solid rgba(97,0,0,0.12);
+      border-radius: 10px;
+      padding: 12px 16px;
+      flex: 1;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    .tech-chip .t-icon { font-size: 26px; }
+    .tech-chip .t-name { font-size: 13px; font-weight: 700; color: #610000; }
+    .tech-chip .t-role { font-size: 11px; color: #5a403c; }
+    .tech-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; color: #610000; text-transform: uppercase; margin-top: 4px; }
+
+    /* ===== SLIDE 5 ===== */
+    #slide-5 { background: linear-gradient(150deg, #1a0505 0%, #3d0000 100%); }
+
+    #slide-5 .content {
+      flex: 1;
+      padding: 44px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    #slide-5 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: white; font-weight: 700; }
+
+    .db-tables {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      flex: 1;
+    }
+
+    .db-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,162,39,0.2);
+      border-radius: 10px;
+      overflow: hidden;
+      font-size: 11.5px;
+    }
+    .db-card .db-header {
+      background: linear-gradient(135deg, rgba(201,162,39,0.3), rgba(97,0,0,0.6));
+      padding: 10px 12px;
+      font-weight: 700;
+      color: #f0c040;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid rgba(201,162,39,0.2);
+      font-size: 12px;
+    }
+    .db-card .db-fields { padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; }
+    .db-field { color: rgba(255,255,255,0.6); font-size: 11px; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; gap: 4px; }
+    .db-field.pk { color: #f0c040; font-weight: 600; }
+    .fk-badge { font-size: 9px; background: rgba(201,162,39,0.2); color: #f0c040; border-radius: 3px; padding: 1px 5px; flex-shrink: 0; }
+
+    /* ===== SLIDE 6 ===== */
+    #slide-6 { background: #fff8f5; }
+
+    #slide-6 .content {
+      flex: 1;
+      padding: 44px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+    #slide-6 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: #610000; font-weight: 700; }
+
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .feat-item {
+      background: white;
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      border-left: 4px solid transparent;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .feat-item:hover { border-left-color: #c9a227; }
+    .f-num {
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #610000, #8b0000);
+      color: white;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 700; flex-shrink: 0;
+    }
+    .f-name { font-size: 13px; font-weight: 700; color: #610000; margin-bottom: 4px; }
+    .f-text { font-size: 11.5px; color: #5a403c; line-height: 1.6; }
+
+    /* ===== SLIDE 7 ===== */
+    #slide-7 { background: linear-gradient(150deg, #1a0505 0%, #3d0000 100%); }
+
+    #slide-7 .content {
+      flex: 1;
+      padding: 44px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    #slide-7 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: white; font-weight: 700; }
+
+    .api-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    .api-table thead tr { background: rgba(201,162,39,0.2); }
+    .api-table th { text-align: left; padding: 10px 14px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #f0c040; border-bottom: 1px solid rgba(201,162,39,0.3); }
+    .api-table td { padding: 8px 14px; color: rgba(255,255,255,0.7); border-bottom: 1px solid rgba(255,255,255,0.06); vertical-align: middle; }
+    .api-table tr:hover td { background: rgba(255,255,255,0.03); }
+
+    .method-badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-weight: 700; font-size: 10px; letter-spacing: 0.05em; }
+    .method-GET    { background: rgba(34,197,94,0.2);  color: #4ade80; }
+    .method-POST   { background: rgba(59,130,246,0.2); color: #60a5fa; }
+    .method-PUT    { background: rgba(234,179,8,0.2);  color: #fbbf24; }
+    .route-code    { font-family: 'Courier New', monospace; color: rgba(255,255,255,0.85); font-size: 12px; }
+
+    /* ===== SLIDE 8 ===== */
+    #slide-8 { background: #fff8f5; }
+
+    #slide-8 .content {
+      flex: 1;
+      padding: 44px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    #slide-8 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: #610000; font-weight: 700; }
+
+    .arch-diagram { flex: 1; display: flex; align-items: center; justify-content: center; }
+
+    .arch-layer { display: flex; flex-direction: column; gap: 10px; align-items: center; }
+    .arch-layer-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #5a403c; margin-bottom: 4px; }
+
+    .arch-box {
+      background: white;
+      border: 2px solid #610000;
+      border-radius: 10px;
+      padding: 14px 20px;
+      text-align: center;
+      min-width: 130px;
+      box-shadow: 0 4px 14px rgba(97,0,0,0.1);
+    }
+    .arch-box .ab-icon { font-size: 24px; margin-bottom: 6px; }
+    .arch-box .ab-name { font-size: 12px; font-weight: 700; color: #610000; }
+    .arch-box .ab-sub  { font-size: 10.5px; color: #5a403c; margin-top: 2px; }
+
+    .arch-arrow { display: flex; align-items: center; padding: 0 16px; }
+    .arch-arrow svg { width: 60px; height: 20px; }
+
+    .step-boxes { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin-top: 4px; }
+    .step-box { background: white; border-radius: 10px; padding: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); font-size: 12px; }
+    .step-box strong { color: #610000; }
+    .step-box span { color: #5a403c; }
+
+    /* ===== SLIDE 9 ===== */
+    #slide-9 { background: linear-gradient(150deg, #1a0505 0%, #3d0000 100%); }
+
+    #slide-9 .content { flex: 1; padding: 44px 60px; display: flex; flex-direction: column; gap: 20px; }
+    #slide-9 h2 { font-family: 'Playfair Display', serif; font-size: 36px; color: white; font-weight: 700; }
+
+    .challenges-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: 1; }
+
+    .challenge-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      gap: 14px;
+    }
+    .ch-num {
+      width: 30px; height: 30px;
+      border-radius: 50%;
+      border: 2px solid #c9a227;
+      color: #f0c040;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 13px; flex-shrink: 0;
+    }
+    .ch-title { font-size: 13px; font-weight: 700; color: #f0c040; margin-bottom: 6px; }
+    .ch-text  { font-size: 11.5px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+
+    /* ===== SLIDE 10 ===== */
+    #slide-10 { background: #fff8f5; }
+
+    #slide-10 .left-panel {
+      width: 42%;
+      background: linear-gradient(160deg, #3d0000, #610000);
+      padding: 50px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      justify-content: center;
+    }
+    #slide-10 .left-panel h2 { font-family: 'Playfair Display', serif; font-size: 38px; color: white; font-weight: 700; line-height: 1.2; }
+    #slide-10 .left-panel p { font-size: 13px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+
+    .future-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .future-list li { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.75); font-size: 12.5px; }
+    .future-list li::before { content: '→'; color: #f0c040; font-weight: 700; flex-shrink: 0; }
+
+    #slide-10 .right-panel {
+      flex: 1;
+      padding: 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .scope-item {
+      background: white;
+      border-radius: 10px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      border-right: 4px solid #610000;
+    }
+    .scope-item .s-icon { font-size: 22px; }
+    .scope-item .s-title { font-size: 13px; font-weight: 700; color: #610000; }
+    .scope-item .s-desc  { font-size: 11px; color: #5a403c; margin-top: 2px; }
+
+    /* ===== SLIDE 11 ===== */
+    #slide-11 {
+      background: linear-gradient(135deg, #1a0505 0%, #3d0000 50%, #610000 100%);
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 24px;
+      text-align: center;
+      padding: 60px;
+    }
+
+    #slide-11 .thank-big {
+      font-family: 'Playfair Display', serif;
+      font-size: 72px;
+      font-weight: 800;
+      color: white;
+      line-height: 1;
+    }
+    #slide-11 .thank-big span { color: #f0c040; }
+    #slide-11 .thank-sub { font-size: 16px; color: rgba(255,255,255,0.6); letter-spacing: 0.1em; }
+    #slide-11 .gold-divider { width: 100px; height: 2px; background: linear-gradient(90deg, transparent, #c9a227, transparent); }
+
+    .badge-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .badge {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,162,39,0.3);
+      border-radius: 8px;
+      padding: 14px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+    .badge .b-val { font-size: 22px; font-weight: 700; color: #f0c040; }
+    .badge .b-lbl { font-size: 10px; letter-spacing: 0.1em; color: rgba(255,255,255,0.45); text-transform: uppercase; }
+
+    .project-tag { font-size: 11px; color: rgba(255,255,255,0.3); letter-spacing: 0.1em; }
+  </style>
+</head>
+<body>
+
+  <div id="topbar">
+    <div>BK Masala Udyog &mdash; Web Application Project</div>
+    <div>Academic Presentation &nbsp;|&nbsp; <span id="year">2025-26</span></div>
+  </div>
+
+  <div id="slideshow">
+
+    <!-- SLIDE 1: TITLE -->
+    <div class="slide active" id="slide-1">
+      <div class="slide-bg-pattern"></div>
+      <div class="slide-header"></div>
+
+      <div class="left-panel">
+        <div class="tag-pill">🌶️ &nbsp; ACADEMIC PROJECT PRESENTATION</div>
+        <h1>BK Masala<br /><span>Udyog</span></h1>
+        <p class="subtitle">A full-stack e-commerce web application for an authentic Indian spice manufacturer — featuring product catalogues, custom masala blending, cart, orders, wishlist, wholesale inquiries, and a Node.js/MySQL backend.</p>
+        <div class="info-row">
+          <div class="info-chip">📄 18 HTML Pages</div>
+          <div class="info-chip">⚙️ Node.js + Express</div>
+          <div class="info-chip">🗄️ MySQL Database</div>
+          <div class="info-chip">🎨 TailwindCSS UI</div>
+          <div class="info-chip">🔐 JWT Auth</div>
+        </div>
+        <div class="gold-line"></div>
+        <p style="font-size:12px;color:rgba(255,255,255,0.4);letter-spacing:0.08em;">SUBMITTED IN PARTIAL FULFILLMENT OF ACADEMIC REQUIREMENTS</p>
+      </div>
+
+      <div class="right-panel">
+        <div class="hero-circle">🌶️</div>
+        <div style="position:absolute;width:440px;height:440px;border-radius:50%;border:1px solid rgba(201,162,39,0.15);pointer-events:none;"></div>
+        <div style="position:absolute;width:500px;height:500px;border-radius:50%;border:1px solid rgba(201,162,39,0.07);pointer-events:none;"></div>
+      </div>
+
+      <div class="slide-num" style="color:rgba(255,255,255,0.35);">1 / 11</div>
+    </div>
+
+    <!-- SLIDE 2: OVERVIEW -->
+    <div class="slide" id="slide-2">
+      <div class="slide-header"></div>
+      <div class="left-accent"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="background:rgba(97,0,0,0.08);border-color:rgba(97,0,0,0.25);color:#610000;margin-bottom:10px;">PROJECT OVERVIEW</div>
+          <h2>What is BK Masala Udyog?</h2>
+          <div class="gold-line" style="margin-top:10px;"></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+          <div class="desc-box">
+            <strong style="color:#610000;">BK Masala Udyog</strong> is a full-stack e-commerce platform designed for a traditional Indian spice manufacturer from Rajasthan. The platform brings authentic flavours online — allowing customers to browse products, explore raw ingredients, create <em>custom masala blends</em>, manage their cart, track orders, and submit wholesale inquiries. The system is backed by a RESTful Node.js/Express API connected to a structured MySQL database.
+          </div>
+          <div class="cards-grid">
+            <div class="overview-card">
+              <div class="icon">🏪</div>
+              <h3>E-Commerce Platform</h3>
+              <p>Full online store with products, cart, checkout, wishlist and order tracking for end consumers.</p>
+            </div>
+            <div class="overview-card">
+              <div class="icon">🧂</div>
+              <h3>Custom Masala Blender</h3>
+              <p>Unique feature allowing users to create personalised spice blends by selecting ingredients and quantities.</p>
+            </div>
+            <div class="overview-card">
+              <div class="icon">🤝</div>
+              <h3>Wholesale Portal</h3>
+              <p>Dedicated B2B inquiry section for bulk buyers and distributors to submit business inquiries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:#610000;">2 / 11</div>
+    </div>
+
+    <!-- SLIDE 3: PAGES -->
+    <div class="slide" id="slide-3">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="margin-bottom:10px;">📄 APPLICATION PAGES</div>
+          <h2>18 Fully Designed HTML Pages</h2>
+          <div class="gold-line" style="background:linear-gradient(90deg,#c9a227,transparent);margin-top:10px;"></div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card"><div class="f-icon">🏠</div><div class="f-title">Home</div><div class="f-desc">Hero, popular products, brand story, testimonials, trust signals</div></div>
+          <div class="feature-card"><div class="f-icon">🛒</div><div class="f-title">Products</div><div class="f-desc">Filterable catalogue — Grounded Spices, Blended Masalas, Whole Spices</div></div>
+          <div class="feature-card"><div class="f-icon">📋</div><div class="f-title">Product Details</div><div class="f-desc">Detailed view with reviews, ingredients, and add-to-cart</div></div>
+          <div class="feature-card"><div class="f-icon">🧪</div><div class="f-title">Ingredients</div><div class="f-desc">Raw ingredient catalogue with origin, nutritional info, filters</div></div>
+          <div class="feature-card"><div class="f-icon">🎨</div><div class="f-title">Customize</div><div class="f-desc">Interactive masala builder — mix by gram, real-time pricing</div></div>
+          <div class="feature-card"><div class="f-icon">🛍️</div><div class="f-title">Cart & Checkout</div><div class="f-desc">Cart management, secure checkout with address and payment</div></div>
+          <div class="feature-card"><div class="f-icon">❤️</div><div class="f-title">Wishlist</div><div class="f-desc">Save favourite products, move to cart easily</div></div>
+          <div class="feature-card"><div class="f-icon">📦</div><div class="f-title">Order Tracking</div><div class="f-desc">Real-time order status with tracking number and delivery updates</div></div>
+          <div class="feature-card"><div class="f-icon">👤</div><div class="f-title">Auth Pages</div><div class="f-desc">Login, Register, Forgot Password with JWT authentication</div></div>
+          <div class="feature-card"><div class="f-icon">⚙️</div><div class="f-title">Profile</div><div class="f-desc">User profile management with address and personal info editing</div></div>
+          <div class="feature-card"><div class="f-icon">🏭</div><div class="f-title">Wholesale</div><div class="f-desc">B2B inquiry form for bulk orders and business partnerships</div></div>
+          <div class="feature-card"><div class="f-icon">📞</div><div class="f-title">Contact & Info</div><div class="f-desc">Contact form, About Us, Policies & Information Hub</div></div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:rgba(255,255,255,0.35);">3 / 11</div>
+    </div>
+
+    <!-- SLIDE 4: TECH STACK -->
+    <div class="slide" id="slide-4">
+      <div class="slide-header"></div>
+      <div class="left-panel">
+        <div class="tag-pill" style="background:rgba(201,162,39,0.12);border-color:#c9a227;color:#f0c040;">⚡ TECH STACK</div>
+        <h2>Technology<br/>Used</h2>
+        <p>A modern stack balancing simplicity, performance, and industry-standard tools suitable for a production-grade project.</p>
+        <div class="arch-badge">Frontend ↔ REST API ↔ MySQL</div>
+      </div>
+      <div class="right-panel">
+        <div class="tech-label">FRONTEND</div>
+        <div class="tech-row">
+          <div class="tech-chip"><div class="t-icon">🌐</div><div><div class="t-name">HTML5 / CSS3</div><div class="t-role">Structure & Styling</div></div></div>
+          <div class="tech-chip"><div class="t-icon">💨</div><div><div class="t-name">TailwindCSS (CDN)</div><div class="t-role">Utility-first UI framework</div></div></div>
+          <div class="tech-chip"><div class="t-icon">⚡</div><div><div class="t-name">Vanilla JavaScript</div><div class="t-role">Logic, API calls, DOM</div></div></div>
+        </div>
+        <div class="tech-label" style="margin-top:6px;">BACKEND</div>
+        <div class="tech-row">
+          <div class="tech-chip"><div class="t-icon">🟢</div><div><div class="t-name">Node.js</div><div class="t-role">Runtime Environment</div></div></div>
+          <div class="tech-chip"><div class="t-icon">🚂</div><div><div class="t-name">Express.js</div><div class="t-role">Web & API Framework</div></div></div>
+          <div class="tech-chip"><div class="t-icon">🗄️</div><div><div class="t-name">MySQL (XAMPP)</div><div class="t-role">Relational Database</div></div></div>
+        </div>
+        <div class="tech-label" style="margin-top:6px;">SECURITY & TOOLS</div>
+        <div class="tech-row">
+          <div class="tech-chip"><div class="t-icon">🔐</div><div><div class="t-name">JWT</div><div class="t-role">Authentication Tokens</div></div></div>
+          <div class="tech-chip"><div class="t-icon">🔒</div><div><div class="t-name">bcryptjs</div><div class="t-role">Password Hashing</div></div></div>
+          <div class="tech-chip"><div class="t-icon">🔁</div><div><div class="t-name">Nodemon / dotenv</div><div class="t-role">Dev tools & Config</div></div></div>
+        </div>
+        <div class="tech-row" style="margin-top:6px;">
+          <div class="tech-chip"><div class="t-icon">🎨</div><div><div class="t-name">Google Fonts</div><div class="t-role">Playfair Display + Montserrat</div></div></div>
+          <div class="tech-chip"><div class="t-icon">🖼️</div><div><div class="t-name">Material Symbols</div><div class="t-role">Icon System</div></div></div>
+          <div class="tech-chip"><div class="t-icon">📦</div><div><div class="t-name">mysql2 / cors</div><div class="t-role">DB Driver & CORS</div></div></div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:#610000;">4 / 11</div>
+    </div>
+
+    <!-- SLIDE 5: DATABASE -->
+    <div class="slide" id="slide-5">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="margin-bottom:10px;">🗄️ DATABASE DESIGN</div>
+          <h2>MySQL Schema — bk_masala_db</h2>
+          <div class="gold-line" style="background:linear-gradient(90deg,#c9a227,transparent);margin-top:10px;"></div>
+        </div>
+        <div class="db-tables">
+          <div class="db-card">
+            <div class="db-header">👤 users</div>
+            <div class="db-fields">
+              <div class="db-field pk">🔑 id (PK)</div>
+              <div class="db-field">first_name, last_name</div>
+              <div class="db-field">email (UNIQUE)</div>
+              <div class="db-field">password_hash</div>
+              <div class="db-field">phone</div>
+              <div class="db-field">address, city</div>
+              <div class="db-field">state, zip_code</div>
+              <div class="db-field">created_at</div>
+            </div>
+          </div>
+          <div class="db-card">
+            <div class="db-header">🌶️ products</div>
+            <div class="db-fields">
+              <div class="db-field pk">🔑 id (PK)</div>
+              <div class="db-field">name</div>
+              <div class="db-field">description</div>
+              <div class="db-field">price</div>
+              <div class="db-field">weight_gram</div>
+              <div class="db-field">stock_quantity</div>
+              <div class="db-field">category</div>
+              <div class="db-field">image_url, is_active</div>
+            </div>
+          </div>
+          <div class="db-card">
+            <div class="db-header">🧪 ingredients</div>
+            <div class="db-fields">
+              <div class="db-field pk">🔑 id (PK)</div>
+              <div class="db-field">name</div>
+              <div class="db-field">description</div>
+              <div class="db-field">price_per_gram</div>
+              <div class="db-field">in_stock</div>
+              <div class="db-field">category</div>
+            </div>
+          </div>
+          <div class="db-card">
+            <div class="db-header">📦 orders</div>
+            <div class="db-fields">
+              <div class="db-field pk">🔑 id (PK)</div>
+              <div class="db-field">user_id <span class="fk-badge">FK</span></div>
+              <div class="db-field">total_amount</div>
+              <div class="db-field">status (ENUM)</div>
+              <div class="db-field">shipping_address</div>
+              <div class="db-field">payment_method</div>
+              <div class="db-field">payment_status</div>
+              <div class="db-field">tracking_number</div>
+            </div>
+          </div>
+          <div class="db-card">
+            <div class="db-header">🎨 custom_masala</div>
+            <div class="db-fields">
+              <div class="db-field pk">🔑 id (PK)</div>
+              <div class="db-field">user_id <span class="fk-badge">FK</span></div>
+              <div class="db-field">name</div>
+              <div class="db-field">total_weight_gram</div>
+              <div class="db-field">total_price</div>
+              <div class="db-field" style="border-top:1px solid rgba(201,162,39,0.2);margin-top:3px;padding-top:5px;color:#f0c040;font-size:10px;">custom_masala_items</div>
+              <div class="db-field">ingredient_id <span class="fk-badge">FK</span></div>
+              <div class="db-field">weight_gram</div>
+            </div>
+          </div>
+        </div>
+        <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(201,162,39,0.15);border-radius:8px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <span style="font-size:11px;font-weight:700;color:#f0c040;letter-spacing:0.08em;margin-right:6px;">OTHER TABLES:</span>
+          <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 10px;font-size:11px;color:rgba(255,255,255,0.6);">🛒 cart</span>
+          <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 10px;font-size:11px;color:rgba(255,255,255,0.6);">❤️ wishlist</span>
+          <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 10px;font-size:11px;color:rgba(255,255,255,0.6);">📋 order_items</span>
+          <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 10px;font-size:11px;color:rgba(255,255,255,0.6);">🏭 wholesale_inquiries</span>
+          <span style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:6px;padding:4px 10px;font-size:11px;color:rgba(255,255,255,0.6);">📧 contact_messages</span>
+          <span style="font-size:11px;color:rgba(255,255,255,0.3);margin-left:4px;">— 10 tables total with FK constraints &amp; relational integrity</span>
+        </div>
+      </div>
+      <div class="slide-num" style="color:rgba(255,255,255,0.35);">5 / 11</div>
+    </div>
+
+    <!-- SLIDE 6: KEY FEATURES -->
+    <div class="slide" id="slide-6">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="background:rgba(97,0,0,0.08);border-color:rgba(97,0,0,0.25);color:#610000;margin-bottom:10px;">✨ KEY FEATURES</div>
+          <h2>Core Functionalities</h2>
+          <div class="gold-line" style="margin-top:10px;"></div>
+        </div>
+        <div class="features-list">
+          <div class="feat-item"><div class="f-num">1</div><div><div class="f-name">🔐 JWT Authentication System</div><div class="f-text">Secure login/registration with bcrypt password hashing and JSON Web Token-based session management. Token stored in localStorage and sent with every API call via Authorization header.</div></div></div>
+          <div class="feat-item"><div class="f-num">2</div><div><div class="f-name">🎨 Custom Masala Blender</div><div class="f-text">Unique feature: users pick raw ingredients by gram, see real-time price calculation, name their blend, and save it — creating a truly personalised product.</div></div></div>
+          <div class="feat-item"><div class="f-num">3</div><div><div class="f-name">🛒 Full Cart & Checkout Flow</div><div class="f-text">Add to cart, update quantities, fill shipping details, choose payment method, and receive an order confirmation with tracking ID.</div></div></div>
+          <div class="feat-item"><div class="f-num">4</div><div><div class="f-name">📦 Order Tracking System</div><div class="f-text">Customers track order status (Pending → Processing → Shipped → Delivered) with assigned tracking numbers and estimated delivery info.</div></div></div>
+          <div class="feat-item"><div class="f-num">5</div><div><div class="f-name">❤️ Wishlist Management</div><div class="f-text">Save products to wishlist, move items to cart, and manage favourites across sessions with persistent database-backed storage.</div></div></div>
+          <div class="feat-item"><div class="f-num">6</div><div><div class="f-name">🏭 Wholesale Inquiry Portal</div><div class="f-text">B2B section for bulk buyers to submit company details and requirements. Inquiry statuses tracked (New → Contacted → Closed).</div></div></div>
+          <div class="feat-item"><div class="f-num">7</div><div><div class="f-name">📱 Fully Responsive Design</div><div class="f-text">Mobile-responsive with adaptive navigation, collapsible menus, and fluid layouts across desktop, tablet, and mobile screens.</div></div></div>
+          <div class="feat-item"><div class="f-num">8</div><div><div class="f-name">🎨 Premium UI Design</div><div class="f-text">Playfair Display + Montserrat typography, Material Symbols icons, smooth hover animations, and a cohesive maroon-gold brand palette throughout all 18 pages.</div></div></div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:#610000;">6 / 11</div>
+    </div>
+
+    <!-- SLIDE 7: API ENDPOINTS -->
+    <div class="slide" id="slide-7">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="margin-bottom:10px;">🔌 REST API DESIGN</div>
+          <h2>Backend API Endpoints (Node.js / Express)</h2>
+          <div class="gold-line" style="background:linear-gradient(90deg,#c9a227,transparent);margin-top:10px;"></div>
+        </div>
+        <table class="api-table">
+          <thead>
+            <tr><th>Method</th><th>Route</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/auth/register</td><td>Register new user with bcrypt-hashed password</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/auth/login</td><td>Authenticate user, return JWT token</td></tr>
+            <tr><td><span class="method-badge method-GET">GET</span></td><td class="route-code">/api/products</td><td>Fetch all active products with category filter support</td></tr>
+            <tr><td><span class="method-badge method-GET">GET</span></td><td class="route-code">/api/ingredients</td><td>Fetch all available spice ingredients</td></tr>
+            <tr><td><span class="method-badge method-GET">GET</span></td><td class="route-code">/api/cart</td><td>Get authenticated user's cart items</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/cart/add</td><td>Add product to cart (JWT protected)</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/orders</td><td>Place new order, clears cart on success</td></tr>
+            <tr><td><span class="method-badge method-GET">GET</span></td><td class="route-code">/api/orders/track/:id</td><td>Track order status and delivery info</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/custom-masala</td><td>Save custom masala blend with ingredient list</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/wishlist/add</td><td>Add product to wishlist (unique constraint enforced)</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/wholesale</td><td>Submit B2B/bulk inquiry form</td></tr>
+            <tr><td><span class="method-badge method-GET">GET</span></td><td class="route-code">/api/profile</td><td>Get user profile and address info</td></tr>
+            <tr><td><span class="method-badge method-PUT">PUT</span></td><td class="route-code">/api/profile</td><td>Update user profile details</td></tr>
+            <tr><td><span class="method-badge method-POST">POST</span></td><td class="route-code">/api/contact</td><td>Submit contact message to database</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="slide-num" style="color:rgba(255,255,255,0.35);">7 / 11</div>
+    </div>
+
+    <!-- SLIDE 8: ARCHITECTURE -->
+    <div class="slide" id="slide-8">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="background:rgba(97,0,0,0.08);border-color:rgba(97,0,0,0.25);color:#610000;margin-bottom:10px;">🏛️ SYSTEM ARCHITECTURE</div>
+          <h2>How the System Works Together</h2>
+          <div class="gold-line" style="margin-top:10px;"></div>
+        </div>
+        <div class="arch-diagram">
+          <div class="arch-layer">
+            <div class="arch-layer-label">Frontend</div>
+            <div class="arch-box"><div class="ab-icon">🌐</div><div class="ab-name">HTML Pages</div><div class="ab-sub">18 Pages</div></div>
+            <div class="arch-box"><div class="ab-icon">⚡</div><div class="ab-name">JavaScript</div><div class="ab-sub">api.js + modules</div></div>
+            <div class="arch-box"><div class="ab-icon">💨</div><div class="ab-name">TailwindCSS</div><div class="ab-sub">Responsive UI</div></div>
+          </div>
+          <div class="arch-arrow">
+            <svg viewBox="0 0 60 20" fill="none"><line x1="0" y1="10" x2="50" y2="10" stroke="#610000" stroke-width="2"/><polygon points="50,5 60,10 50,15" fill="#610000"/></svg>
+          </div>
+          <div class="arch-layer">
+            <div class="arch-layer-label">Backend (Node.js)</div>
+            <div class="arch-box"><div class="ab-icon">🚂</div><div class="ab-name">Express.js</div><div class="ab-sub">REST API :5000</div></div>
+            <div class="arch-box" style="border-color:#c9a227;"><div class="ab-icon">🔐</div><div class="ab-name">Auth Middleware</div><div class="ab-sub">JWT Verification</div></div>
+            <div class="arch-box"><div class="ab-icon">📁</div><div class="ab-name">Controllers</div><div class="ab-sub">Business Logic</div></div>
+          </div>
+          <div class="arch-arrow">
+            <svg viewBox="0 0 60 20" fill="none"><line x1="0" y1="10" x2="50" y2="10" stroke="#610000" stroke-width="2"/><polygon points="50,5 60,10 50,15" fill="#610000"/></svg>
+          </div>
+          <div class="arch-layer">
+            <div class="arch-layer-label">Database</div>
+            <div class="arch-box"><div class="ab-icon">🗄️</div><div class="ab-name">MySQL</div><div class="ab-sub">bk_masala_db</div></div>
+            <div class="arch-box"><div class="ab-icon">📊</div><div class="ab-name">10 Tables</div><div class="ab-sub">Relational Schema</div></div>
+            <div class="arch-box"><div class="ab-icon">🔗</div><div class="ab-name">mysql2 Driver</div><div class="ab-sub">Connection Pool</div></div>
+          </div>
+        </div>
+        <div class="step-boxes">
+          <div class="step-box" style="border-top:3px solid #610000;"><strong>Step 1</strong><br /><span>User interacts → JS calls api.js fetch()</span></div>
+          <div class="step-box" style="border-top:3px solid #c9a227;"><strong>Step 2</strong><br /><span>HTTP request sent to Express server on port 5000</span></div>
+          <div class="step-box" style="border-top:3px solid #610000;"><strong>Step 3</strong><br /><span>JWT verified → Route handler → Controller logic</span></div>
+          <div class="step-box" style="border-top:3px solid #c9a227;"><strong>Step 4</strong><br /><span>MySQL query executed → JSON response → UI updated</span></div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:#610000;">8 / 11</div>
+    </div>
+
+    <!-- SLIDE 9: CHALLENGES -->
+    <div class="slide" id="slide-9">
+      <div class="slide-header"></div>
+      <div class="content">
+        <div>
+          <div class="tag-pill" style="margin-bottom:10px;">⚠️ CHALLENGES &amp; SOLUTIONS</div>
+          <h2>Key Challenges Overcome</h2>
+          <div class="gold-line" style="background:linear-gradient(90deg,#c9a227,transparent);margin-top:10px;"></div>
+        </div>
+        <div class="challenges-grid">
+          <div class="challenge-card"><div class="ch-num">1</div><div><div class="ch-title">JWT Auth Across 18 Pages</div><div class="ch-text">Managing auth state without a framework. Solved via a shared auth.js module reading tokens from localStorage and attaching them to all API requests as Authorization headers.</div></div></div>
+          <div class="challenge-card"><div class="ch-num">2</div><div><div class="ch-title">Real-Time Masala Pricing</div><div class="ch-text">Calculating total price as users add/remove ingredients dynamically. Solved using JavaScript event listeners with live DOM updates and per-gram price multiplication.</div></div></div>
+          <div class="challenge-card"><div class="ch-num">3</div><div><div class="ch-title">Database Relational Integrity</div><div class="ch-text">Ensuring cascading deletes across 10 related tables. Solved with InnoDB engine and proper ON DELETE CASCADE / SET NULL foreign key constraints.</div></div></div>
+          <div class="challenge-card"><div class="ch-num">4</div><div><div class="ch-title">CORS During Local Development</div><div class="ch-text">Browser CORS policy blocked frontend API requests. Solved by enabling CORS in Express with the cors npm package and using .env for API base URL configuration.</div></div></div>
+          <div class="challenge-card"><div class="ch-num">5</div><div><div class="ch-title">Responsive Design (18 Pages)</div><div class="ch-text">Building fully responsive layouts using only TailwindCSS utilities. Used mobile-first breakpoints and JS-driven navigation menus for small screens.</div></div></div>
+          <div class="challenge-card"><div class="ch-num">6</div><div><div class="ch-title">Order Status State Machine</div><div class="ch-text">Implementing a clean status flow (Pending → Processing → Shipped → Delivered) using MySQL ENUM type with server-side validation to prevent invalid transitions.</div></div></div>
+        </div>
+      </div>
+      <div class="slide-num" style="color:rgba(255,255,255,0.35);">9 / 11</div>
+    </div>
+
+    <!-- SLIDE 10: FUTURE SCOPE -->
+    <div class="slide" id="slide-10">
+      <div class="slide-header"></div>
+      <div class="left-panel">
+        <div class="tag-pill" style="background:rgba(201,162,39,0.12);border-color:#c9a227;color:#f0c040;">🚀 FUTURE SCOPE</div>
+        <h2>What's<br/>Next?</h2>
+        <p>The current version is a solid foundation. Several enhancements can transform this into a production-grade, deployable platform.</p>
+        <ul class="future-list">
+          <li>Payment gateway (Razorpay)</li>
+          <li>Admin dashboard for inventory</li>
+          <li>Email notifications (Nodemailer)</li>
+          <li>Cloud deployment (Railway/Render)</li>
+          <li>AI-powered spice recommendations</li>
+          <li>Progressive Web App (PWA)</li>
+        </ul>
+      </div>
+      <div class="right-panel">
+        <div class="scope-item"><div class="s-icon">💳</div><div><div class="s-title">Payment Gateway Integration</div><div class="s-desc">Integrate Razorpay / Stripe for real online payments instead of COD</div></div></div>
+        <div class="scope-item"><div class="s-icon">🖥️</div><div><div class="s-title">Admin Dashboard</div><div class="s-desc">Manage products, orders, inventory, and wholesale inquiries from one panel</div></div></div>
+        <div class="scope-item"><div class="s-icon">📧</div><div><div class="s-title">Email Notification System</div><div class="s-desc">Automated order confirmations, shipping updates, and OTP verification</div></div></div>
+        <div class="scope-item"><div class="s-icon">☁️</div><div><div class="s-title">Cloud Deployment</div><div class="s-desc">Deploy on Vercel/Netlify (frontend) + Railway/Render (backend) with managed MySQL</div></div></div>
+        <div class="scope-item"><div class="s-icon">🤖</div><div><div class="s-title">AI Spice Recommendations</div><div class="s-desc">ML-powered suggestions for custom masala blends based on taste preferences</div></div></div>
+        <div class="scope-item"><div class="s-icon">📱</div><div><div class="s-title">Progressive Web App (PWA)</div><div class="s-desc">Service workers for offline access, push notifications, app-like experience</div></div></div>
+      </div>
+      <div class="slide-num" style="color:#610000;">10 / 11</div>
+    </div>
+
+    <!-- SLIDE 11: THANK YOU -->
+    <div class="slide" id="slide-11">
+      <div class="slide-header"></div>
+      <div class="slide-bg-pattern"></div>
+      <div class="thank-big">Thank<br/><span>You</span></div>
+      <div class="gold-divider"></div>
+      <div class="thank-sub">BK MASALA UDYOG — FULL STACK WEB PROJECT</div>
+      <div class="badge-row">
+        <div class="badge"><div class="b-val">18</div><div class="b-lbl">HTML Pages</div></div>
+        <div class="badge"><div class="b-val">10</div><div class="b-lbl">DB Tables</div></div>
+        <div class="badge"><div class="b-val">14+</div><div class="b-lbl">API Routes</div></div>
+        <div class="badge"><div class="b-val">12</div><div class="b-lbl">JS Modules</div></div>
+        <div class="badge"><div class="b-val">11</div><div class="b-lbl">API Groups</div></div>
+      </div>
+      <div class="project-tag">NODE.js · EXPRESS · MYSQL · HTML5 · TAILWINDCSS · JWT · BCRYPTJS · MATERIAL SYMBOLS</div>
+      <div class="slide-num" style="color:rgba(255,255,255,0.3);">11 / 11</div>
+    </div>
+
+  </div><!-- end slideshow -->
+
+  <div id="controls">
+    <button class="ctrl-btn" id="btn-prev" onclick="changeSlide(-1)" disabled>◀ PREV</button>
+    <span id="slide-counter">1 / 11</span>
+    <button class="ctrl-btn" id="btn-next" onclick="changeSlide(1)">NEXT ▶</button>
+  </div>
+
+  <div id="dots"></div>
+  <div id="fullscreen-hint">Press F11 for fullscreen &nbsp;·&nbsp; Use ← → arrow keys to navigate</div>
+
+  <script>
+    const TOTAL = 11;
+    let current = 1;
+
+    const dotsEl = document.getElementById('dots');
+    for (let i = 1; i <= TOTAL; i++) {
+      const d = document.createElement('div');
+      d.className = 'dot' + (i === 1 ? ' active' : '');
+      d.onclick = () => goTo(i);
+      dotsEl.appendChild(d);
+    }
+
+    function goTo(n) {
+      const prev = document.getElementById('slide-' + current);
+      prev.classList.remove('active');
+      prev.classList.add('exit-left');
+      setTimeout(() => prev.classList.remove('exit-left'), 600);
+
+      current = n;
+      document.getElementById('slide-' + current).classList.add('active');
+      document.getElementById('slide-counter').textContent = current + ' / ' + TOTAL;
+      document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i + 1 === current));
+      document.getElementById('btn-prev').disabled = current === 1;
+      document.getElementById('btn-next').disabled = current === TOTAL;
+    }
+
+    function changeSlide(dir) {
+      const n = current + dir;
+      if (n >= 1 && n <= TOTAL) goTo(n);
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') changeSlide(1);
+      if (e.key === 'ArrowLeft'  || e.key === 'ArrowUp')   changeSlide(-1);
+    });
+
+    const y = new Date().getFullYear();
+    document.getElementById('year').textContent = (y - 1) + '-' + String(y).slice(2);
+  </script>
+</body>
+</html>

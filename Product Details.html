@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Product Details - BK Masala Udyog</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#efe6e2", "outline": "#8e706b", "error": "#ba1a1a", "surface-container-low": "#fbf2ed", "surface": "#fff8f5", "surface-variant": "#e9e1dc", "surface-tint": "#b52619", "on-background": "#1e1b18", "surface-container": "#f5ece7", "outline-variant": "#e3beb8", "tertiary-container": "#44433b", "surface-bright": "#fff8f5", "on-tertiary": "#ffffff", "surface-dim": "#e1d8d4", "on-error-container": "#93000a", "inverse-primary": "#ffb4a8", "on-secondary-container": "#745c00", "on-primary-fixed-variant": "#920703", "primary": "#610000", "on-tertiary-fixed": "#1c1c15", "surface-container-lowest": "#ffffff", "on-primary": "#ffffff", "inverse-surface": "#34302c", "tertiary": "#2e2d25", "on-primary-fixed": "#410000", "tertiary-fixed-dim": "#cac6bb", "on-secondary": "#ffffff", "tertiary-fixed": "#e6e2d7", "on-primary-container": "#ff907f", "surface-container-highest": "#e9e1dc", "primary-fixed-dim": "#ffb4a8", "secondary": "#735c00", "on-secondary-fixed": "#241a00", "background": "#fff8f5", "on-tertiary-fixed-variant": "#48473e", "secondary-fixed-dim": "#e9c349", "on-surface-variant": "#5a403c", "secondary-container": "#fed65b", "on-error": "#ffffff", "inverse-on-surface": "#f8efea", "secondary-fixed": "#ffe088", "on-tertiary-container": "#b2afa5", "error-container": "#ffdad6", "on-surface": "#1e1b18", "primary-container": "#8b0000", "on-secondary-fixed-variant": "#574500", "primary-fixed": "#ffdad4"
+                    },
+                    "fontFamily": { "label-sm": ["Montserrat"], "body-lg": ["Montserrat"], "headline-xl": ["Playfair Display"], "label-md": ["Montserrat"], "headline-lg-mobile": ["Playfair Display"], "body-md": ["Montserrat"], "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"] }
+                }
+            }
+        }
+    </script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col font-body-md">
+    <header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+        <div class="flex justify-between items-center w-full px-4 md:px-16 max-w-7xl mx-auto h-full">
+            <div class="flex items-center gap-4">
+                <a class="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-all duration-300" href="home.html">
+                    <img alt="BK Masala Udyog Logo" class="h-14 w-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+                    <div class="flex flex-col">
+                        <span class="font-headline-md text-xl md:text-2xl font-bold text-primary leading-tight">BK Masala Udyog</span>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="home.html">Home</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="product.html">Products</a>
+                <a class="text-sm font-semibold text-on-surface-variant hover:text-primary transition-all duration-300" href="Cart.html">Cart</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button class="text-on-surface-variant hover:text-primary transition-all duration-300 auth-btn">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+                <button class="text-on-surface-variant hover:text-primary transition-all duration-300 relative cursor-pointer" onclick="window.location.href='Cart.html'">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="cart-count absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow p-4 md:p-16 max-w-7xl mx-auto w-full">
+        <a href="product.html" class="flex items-center gap-2 text-primary hover:underline mb-8">
+            <span class="material-symbols-outlined">arrow_back</span> Back to Products
+        </a>
+        
+        <div id="loading" class="flex justify-center py-20">
+            <span class="material-symbols-outlined animate-spin text-4xl text-primary">progress_activity</span>
+        </div>
+
+        <div id="productContent" class="hidden grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <img id="prodImage" src="" alt="Product" class="w-full h-auto rounded-lg shadow-lg aspect-square object-cover">
+            </div>
+            <div class="space-y-6">
+                <div class="inline-block px-3 py-1 bg-secondary-container text-on-secondary-container text-xs font-bold rounded-full" id="prodCategory"></div>
+                <h1 id="prodName" class="text-4xl font-headline-md text-primary"></h1>
+                <div class="flex items-center gap-2 text-secondary">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    <span id="prodRating" class="font-bold"></span>
+                </div>
+                
+                <div class="flex items-baseline gap-4">
+                    <span id="prodPrice" class="text-3xl font-bold text-primary"></span>
+                    <span id="prodOldPrice" class="text-lg line-through text-on-surface-variant hidden"></span>
+                </div>
+                
+                <p id="prodDesc" class="text-on-surface-variant text-lg leading-relaxed"></p>
+                
+                <div>
+                    <label class="block text-sm font-bold mb-2">Select Pack Size:</label>
+                    <div id="packSizes" class="flex gap-2"></div>
+                </div>
+                
+                <div class="flex items-center gap-6 pt-4 border-t border-surface-variant">
+                    <div class="flex items-center border border-outline rounded">
+                        <button class="px-4 py-2 hover:bg-surface-container" id="qtyMinus">-</button>
+                        <span class="px-6 py-2 border-x border-outline font-bold" id="qtyVal">1</span>
+                        <button class="px-4 py-2 hover:bg-surface-container" id="qtyPlus">+</button>
+                    </div>
+                    <button id="addToCartBtn" class="flex-1 py-3 bg-primary text-white rounded hover:bg-primary-container transition-colors flex items-center justify-center gap-2 text-lg font-bold">
+                        <span class="material-symbols-outlined">add_shopping_cart</span> Add to Cart
+                    </button>
+                    <button id="wishlistBtn" class="p-3 border border-outline rounded text-primary hover:bg-surface-container transition-colors" title="Add to Wishlist">
+                        <span class="material-symbols-outlined" id="wishlistIcon">favorite_border</span>
+                    </button>
+                </div>
+                <div id="successMsg" class="hidden text-green-700 font-bold bg-green-100 p-3 rounded">
+                    Added to cart successfully!
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-surface-variant/30">
+        <div class="px-4 md:px-16 py-8 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-3">
+                <span class="font-headline-md text-[20px] font-bold text-primary">BK Masala Udyog</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const params = new URLSearchParams(window.location.search);
+            const productId = params.get('id');
+            
+            if (!productId) {
+                window.location.href = 'product.html';
+                return;
+            }
+
+            const product = await window.bkProducts.getProductById(productId);
+            document.getElementById('loading').classList.add('hidden');
+            
+            if (!product) {
+                document.getElementById('productContent').innerHTML = '<h2 class="text-2xl text-error text-center">Product not found.</h2>';
+                document.getElementById('productContent').classList.remove('hidden');
+                return;
+            }
+
+            let qty = 1;
+
+            // Populate data
+            document.getElementById('prodName').textContent = product.name;
+            document.getElementById('prodCategory').textContent = product.category;
+            document.getElementById('prodDesc').textContent = product.description;
+            document.getElementById('prodRating').textContent = product.rating;
+            document.getElementById('prodImage').src = product.images[0];
+            
+            const priceEl = document.getElementById('prodPrice');
+            const oldPriceEl = document.getElementById('prodOldPrice');
+            
+            if (product.discountPrice) {
+                priceEl.textContent = '₹' + product.discountPrice;
+                oldPriceEl.textContent = '₹' + product.price;
+                oldPriceEl.classList.remove('hidden');
+            } else {
+                priceEl.textContent = '₹' + product.price;
+            }
+            
+            // Pack sizes
+            const packContainer = document.getElementById('packSizes');
+            product.packSizes.forEach((size, idx) => {
+                const btn = document.createElement('button');
+                btn.textContent = size;
+                btn.className = `px-4 py-2 border rounded ${idx === 0 ? 'border-primary text-primary bg-primary/10' : 'border-outline text-on-surface-variant hover:border-primary hover:text-primary'}`;
+                packContainer.appendChild(btn);
+            });
+
+            // Qty
+            document.getElementById('qtyMinus').onclick = () => { if(qty > 1) { qty--; document.getElementById('qtyVal').textContent = qty; } };
+            document.getElementById('qtyPlus').onclick = () => { qty++; document.getElementById('qtyVal').textContent = qty; };
+
+            // Wishlist
+            const wBtn = document.getElementById('wishlistBtn');
+            const wIcon = document.getElementById('wishlistIcon');
+            const updateWIcon = () => {
+                wIcon.textContent = window.bkWishlist.has(product.id) ? 'favorite' : 'favorite_border';
+            };
+            updateWIcon();
+            wBtn.onclick = () => {
+                window.bkWishlist.toggle(product.id);
+                updateWIcon();
+            };
+
+            // Add to Cart
+            document.getElementById('addToCartBtn').onclick = () => {
+                window.bkCart.addItem({
+                    id: product.id,
+                    name: product.name,
+                    price: product.discountPrice || product.price,
+                    image: product.images[0],
+                    quantity: qty,
+                    type: 'product'
+                });
+                const msg = document.getElementById('successMsg');
+                msg.classList.remove('hidden');
+                setTimeout(() => msg.classList.add('hidden'), 3000);
+            };
+
+            document.getElementById('productContent').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>

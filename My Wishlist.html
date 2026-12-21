@@ -1,0 +1,456 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>My Wishlist | BK Masala Udyog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#f5ece7",
+                        "on-tertiary-fixed": "#1c1c15",
+                        "surface-container-highest": "#e9e1dc",
+                        "on-surface": "#1e1b18",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#cac6bb",
+                        "tertiary": "#2e2d25",
+                        "on-secondary-container": "#745c00",
+                        "outline-variant": "#e3beb8",
+                        "on-tertiary-container": "#b2afa5",
+                        "surface-dim": "#e1d8d4",
+                        "background": "#fff8f5",
+                        "on-tertiary-fixed-variant": "#48473e",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#e9c349",
+                        "secondary-fixed": "#ffe088",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e9e1dc",
+                        "on-background": "#1e1b18",
+                        "primary": "#610000",
+                        "outline": "#8e706b",
+                        "on-primary-container": "#ff907f",
+                        "surface-bright": "#fff8f5",
+                        "inverse-primary": "#ffb4a8",
+                        "secondary-container": "#fed65b",
+                        "surface-tint": "#b52619",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#efe6e2",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-secondary-fixed-variant": "#574500",
+                        "error": "#ba1a1a",
+                        "secondary": "#735c00",
+                        "inverse-on-surface": "#f8efea",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "on-primary-fixed": "#410000",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed": "#e6e2d7",
+                        "primary-fixed": "#ffdad4",
+                        "primary-container": "#8b0000",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-container-low": "#fbf2ed",
+                        "on-surface-variant": "#5a403c",
+                        "tertiary-container": "#44433b",
+                        "surface": "#fff8f5",
+                        "inverse-surface": "#34302c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "label-md": ["Montserrat"],
+                        "label-sm": ["Montserrat"],
+                        "headline-xl": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "body-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["36px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .wishlist-item {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        .wishlist-item.removing {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+        /* Custom scrollbar for horizontal tabs if needed on mobile */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-background w-full top-0 sticky border-b border-outline-variant shadow-sm z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-4">
+<img alt="BK Masala Udyog Logo" class="h-12 w-12 object-contain border border-outline-variant hover:scale-105 transition-transform duration-300 cursor-pointer aspect-square" src="https://lh3.googleusercontent.com/aida/AP1WRLtbLoebSwjJppKMSblJEejtEv58Ap6IS7VNrwwadOAhAKKwAQXDACQTGmn2eszUfbsnWRS_6sYE2L4xGxfyRyJ22zjllfOBx_mNoY_dLxrXwNXdtPgdak1_orVRR-w2TDSjTjbvFFEL3C4uBOIk2lClDSs8t3yS_CK8Ipqc79CtfSGHHDW00uxRsAKaXav70ySHSZ8eW9Fa9TSYINmNm_dLbGd5ezS5r2GZEOYG_0Aewy37Qo79oxn_cvY">
+<span class="font-headline-md text-headline-md font-bold text-primary hidden md:block" style="color: #8b0000;">BK Masala Udyog</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Products</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Customize</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-5">
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-weight="regular">search</span>
+</button>
+<button aria-label="Wishlist" class="text-primary font-bold transition-transform active:scale-95 relative hover:text-secondary">
+<span class="material-symbols-outlined" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="absolute -top-1 -right-1 bg-secondary text-on-secondary text-[10px] rounded-full w-4 h-4 flex items-center justify-center">5</span>
+</button>
+<button aria-label="Cart" class="text-on-surface-variant hover:text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-weight="regular">shopping_bag</span>
+</button>
+<button aria-label="Profile" class="text-on-surface-variant hover:text-primary transition-transform active:scale-95">
+<span class="material-symbols-outlined" data-weight="regular">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-20">
+<!-- Header Section -->
+<div class="mb-12 text-center md:text-left">
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-primary mb-4">My Wishlist</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Save your favorite flavors and come back to them anytime.</p>
+</div>
+<!-- Filters & Sorting -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-10 border-b border-outline-variant pb-6">
+<!-- Tabs -->
+<div class="flex gap-4 overflow-x-auto w-full md:w-auto hide-scrollbar">
+<button class="px-4 py-2 font-label-md text-label-md text-primary font-bold border-b-2 border-primary whitespace-nowrap" data-filter="all">All Items</button>
+<button class="px-4 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-filter="products">Products</button>
+<button class="px-4 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-filter="ingredients">Ingredients</button>
+<button class="px-4 py-2 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors whitespace-nowrap" data-filter="blends">Custom Blends</button>
+</div>
+<!-- Sort -->
+<div class="flex items-center gap-3 w-full md:w-auto">
+<label class="font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap" for="sort">Sort by:</label>
+<div class="relative w-full md:w-48">
+<select class="w-full appearance-none bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md py-2 pl-4 pr-10 rounded focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary cursor-pointer" id="sort">
+<option value="recent">Recently Added</option>
+<option value="popular">Popular</option>
+<option value="price-low">Price (Low to High)</option>
+<option value="price-high">Price (High to Low)</option>
+<option value="name">Name (A-Z)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Wishlist Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter" id="wishlist-grid">
+<!-- Product Card 1 -->
+<div class="wishlist-item bg-surface-container-lowest rounded-lg border border-surface-variant shadow-[0_4px_20px_rgba(139,0,0,0.05)] overflow-hidden flex flex-col group relative" data-category="products">
+<button aria-label="Remove item" class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm rounded-full text-primary hover:bg-error-container hover:text-error transition-colors remove-btn">
+<span class="material-symbols-outlined text-[20px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden p-4 flex items-center justify-center">
+<img alt="Turmeric Powder Product" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLtJq-dhYzI1NopvqSJ3HyGJZjd_QTLW0V3u1QJb9wGmz3Z43qg5OUCmXXermPla34aFKYQKKeVa1nxPKT3hgkkevNdqbtt3XR470T0zT3RsIAmcQR2QaC16IS0vNTr0pYqcy6EZr5QuYKEonVRoJFgaAy8pV583tvoZSVoz1n4XwHX6NOV7m59fYr0sDWjY5nT30HEOTA4WoeVW466eaKVWGtg4LyjYkE5eZMUd1VD1GAdJ7ydUFnBhAwg">
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[18px] text-on-surface font-semibold leading-tight line-clamp-2">Premium Turmeric Powder</h3>
+</div>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4.9 (128)</span>
+</div>
+<div class="mt-auto">
+<p class="font-label-md text-label-md font-bold text-on-surface mb-4">₹ 145.00</p>
+<button class="w-full py-2 bg-primary-container text-on-primary font-label-md text-label-md rounded hover:bg-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="wishlist-item bg-surface-container-lowest rounded-lg border border-surface-variant shadow-[0_4px_20px_rgba(139,0,0,0.05)] overflow-hidden flex flex-col group relative" data-category="products">
+<button aria-label="Remove item" class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm rounded-full text-primary hover:bg-error-container hover:text-error transition-colors remove-btn">
+<span class="material-symbols-outlined text-[20px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden p-4 flex items-center justify-center">
+<img alt="Coriander Powder Product" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvxciYfzjEPthhIJXlTLkW2jzXUQd_0Uf2amu7qGue01doc3VASdV-vebYAbLrYN8PpJQeluacf68dTG9PMWF_kCubiiKK804P7cr4h9dmfi0RGJr3PtwqB36KI39S2svz52ARF8e4XLB1YnKnIGbCME4pR7dqfE_5nvVz33S1ksS-YiczZxofgSdsG84AJ4QOqYHwwnusiKMopgY9v7N3b2kV_cg0F9Lv9t1_CKnAL-LYOZTVaxGAORw">
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[18px] text-on-surface font-semibold leading-tight line-clamp-2">Authentic Coriander Powder</h3>
+</div>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4.7 (95)</span>
+</div>
+<div class="mt-auto">
+<p class="font-label-md text-label-md font-bold text-on-surface mb-4">₹ 120.00</p>
+<button class="w-full py-2 bg-primary-container text-on-primary font-label-md text-label-md rounded hover:bg-primary transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+<!-- Ingredient Card 1 -->
+<div class="wishlist-item bg-surface-container-lowest rounded-lg border border-surface-variant shadow-[0_4px_20px_rgba(139,0,0,0.05)] overflow-hidden flex flex-col group relative" data-category="ingredients">
+<button aria-label="Remove item" class="absolute top-3 right-3 z-10 w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm rounded-full text-primary hover:bg-error-container hover:text-error transition-colors remove-btn">
+<span class="material-symbols-outlined text-[20px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden">
+<img alt="Green Cardamom Pods" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLsyIly2do8z02MUrqUhEDB4XKwt68OX2S0zCwj6MXziheFqDyGHKW2PPR3CaN8VlkoKnBzjGthmEXjsOit0WHRxNk1tpfHDMX4T7wQ2e7v7r5dCi8zmWs5YogOyqWqJl286cb3pvg3oSLdQq4Bi52vT6Kjf63p5bgCH3zdAsBXvLjfoE1Jepx8HHE8hEgDuiLkM6J5GcnAXnivz7eK-ZAwva9nm39I3uJBRxipEe4WK03jwIqzEMPEzVA">
+</div>
+<div class="p-5 flex flex-col flex-grow">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-[18px] text-on-surface font-semibold leading-tight">Green Cardamom (Whole)</h3>
+</div>
+<div class="flex items-center gap-1 mb-3">
+<span class="material-symbols-outlined text-secondary text-[16px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5.0 (42)</span>
+</div>
+<div class="mt-auto">
+<p class="font-label-md text-label-md font-bold text-on-surface mb-4">₹ 850.00 <span class="font-body-md text-[12px] text-on-surface-variant font-normal">/ 100g</span></p>
+<button class="w-full py-2 bg-surface-container-lowest text-primary border border-primary font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+                            Add to Cart
+                        </button>
+</div>
+</div>
+</div>
+<!-- Custom Blend Card -->
+<div class="wishlist-item bg-surface-container-lowest rounded-lg border-2 border-outline-variant shadow-[0_4px_20px_rgba(139,0,0,0.05)] overflow-hidden flex flex-col group relative" data-category="blends">
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary"></div>
+<button aria-label="Remove item" class="absolute top-4 right-3 z-10 w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur-sm rounded-full text-primary hover:bg-error-container hover:text-error transition-colors remove-btn">
+<span class="material-symbols-outlined text-[20px]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">science</span>
+<span class="font-label-sm text-[10px] uppercase tracking-widest text-secondary font-bold">Custom Blend</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-primary font-bold leading-tight mb-4">My Sunday Curry Mix</h3>
+<div class="bg-surface-container-low rounded p-3 mb-4 flex-grow">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant font-semibold mb-2">Ingredients:</h4>
+<ul class="font-body-md text-[14px] text-on-surface space-y-1">
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rotate-45 bg-secondary block"></span>
+                                Turmeric (30%)
+                            </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rotate-45 bg-secondary block"></span>
+                                Coriander (40%)
+                            </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rotate-45 bg-secondary block"></span>
+                                Cumin (20%)
+                            </li>
+<li class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rotate-45 bg-secondary block"></span>
+                                Red Chilli (10%)
+                            </li>
+</ul>
+</div>
+<div class="mt-auto">
+<p class="font-label-md text-label-md font-bold text-on-surface mb-4">₹ 320.00 <span class="font-body-md text-[12px] text-on-surface-variant font-normal">/ 250g</span></p>
+<div class="flex gap-2">
+<button class="flex-1 py-2 bg-primary-container text-on-primary font-label-md text-label-md rounded hover:bg-primary transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[18px]">replay</span>
+                                Reorder
+                            </button>
+<button class="flex-1 py-2 bg-surface-container-lowest text-primary border border-primary font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+                                Edit
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State (Hidden by default, shown via JS if needed) -->
+<div class="hidden flex-col items-center justify-center py-20 text-center" id="empty-state">
+<div class="w-64 h-48 mb-8 rounded-lg overflow-hidden border border-outline-variant shadow-sm">
+<img alt="Vibrant Indian spices collection" class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida/AP1WRLuRLimpMHbuS75NCx1vlHrovKTtQj5HnnBd21QpJtLSJIgQRqJ9nOij--TQDf6qQzgYEb5MdOcKvdExbxFXhuuvlgwFh02tEf31kq0vsEYXALp2HDqxUPERT9oilpQNUu25Zdxe9k0iiL3g5rPcclM9px1m6oIhfjocLxPgQengN9P7KTT-gpJJc5RFD0MS-N7prpk6t2-1GnOqdyOyT8SJBVCEUGFA4NDUx-fmCAX8m00a78DxvntW8jY">
+</div>
+<h2 class="font-headline-lg text-[28px] text-primary mb-3">Your wishlist is empty</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mb-8">Discover our authentic spices and start building your perfect flavor collection.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-6 py-3 bg-primary-container text-on-primary font-label-md text-label-md rounded hover:bg-primary transition-colors shadow-sm">
+                    Explore Products
+                </button>
+<button class="px-6 py-3 bg-surface-container-lowest text-primary border border-primary font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors">
+                    Create Your Own Masala
+                </button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-12 md:py-20 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="h-12 w-12 mb-4 aspect-square flex items-center justify-center border border-outline-variant overflow-hidden"><img alt="BK Masala Udyog Logo" class="h-full w-full object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtbLoebSwjJppKMSblJEejtEv58Ap6IS7VNrwwadOAhAKKwAQXDACQTGmn2eszUfbsnWRS_6sYE2L4xGxfyRyJ22zjllfOBx_mNoY_dLxrXwNXdtPgdak1_orVRR-w2TDSjTjbvFFEL3C4uBOIk2lClDSs8t3yS_CK8Ipqc79CtfSGHHDW00uxRsAKaXav70ySHSZ8eW9Fa9TSYINmNm_dLbGd5ezS5r2GZEOYG_0Aewy37Qo79oxn_cvY"></div><span class="font-headline-md text-headline-md text-primary block mb-4">BK Masala Udyog</span>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 BK Masala Udyog. Heritage in every grain.</p>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label-md text-label-md font-semibold text-on-surface mb-2">Quick Links</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">About Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Our Story</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label-md text-label-md font-semibold text-on-surface mb-2">Categories</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Whole Spices</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Powdered Spices</a>
+</div>
+<div class="flex flex-col gap-2">
+<h4 class="font-label-md text-label-md font-semibold text-on-surface mb-2">Connect</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Contact Details</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Facebook</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors cursor-pointer" href="#">Instagram</a>
+</div>
+</div>
+</footer>
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabs = document.querySelectorAll('[data-filter]');
+            const items = document.querySelectorAll('.wishlist-item');
+            const removeBtns = document.querySelectorAll('.remove-btn');
+            const emptyState = document.getElementById('empty-state');
+            const grid = document.getElementById('wishlist-grid');
+
+            // Filtering Logic
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => {
+                    // Update active tab styling
+                    tabs.forEach(t => {
+                        t.classList.remove('text-primary', 'font-bold', 'border-b-2', 'border-primary');
+                        t.classList.add('text-on-surface-variant');
+                    });
+                    tab.classList.add('text-primary', 'font-bold', 'border-b-2', 'border-primary');
+                    tab.classList.remove('text-on-surface-variant');
+
+                    const filterValue = tab.getAttribute('data-filter');
+
+                    let visibleCount = 0;
+                    items.forEach(item => {
+                        // Skip items that are currently animating out
+                        if (item.classList.contains('removing')) return;
+
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'flex';
+                            visibleCount++;
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+
+                    checkEmptyState(visibleCount);
+                });
+            });
+
+            // Remove Item Logic
+            removeBtns.forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    const item = e.target.closest('.wishlist-item');
+                    if (item) {
+                        // Optimistic UI update
+                        item.classList.add('removing');
+                        
+                        // Wait for animation to finish before removing from DOM
+                        setTimeout(() => {
+                            item.remove();
+                            
+                            // Check if current filter has any items left
+                            const activeTab = document.querySelector('[data-filter].text-primary');
+                            const filterValue = activeTab ? activeTab.getAttribute('data-filter') : 'all';
+                            
+                            const remainingItems = document.querySelectorAll('.wishlist-item:not(.removing)');
+                            let visibleCount = 0;
+                            
+                            remainingItems.forEach(ri => {
+                                if (filterValue === 'all' || ri.getAttribute('data-category') === filterValue) {
+                                    visibleCount++;
+                                }
+                            });
+                            
+                            checkEmptyState(visibleCount);
+
+                            // API Call Placeholder
+                            /*
+                            fetch('/api/wishlist/{item_id}', {
+                                method: 'DELETE',
+                                headers: { 'Content-Type': 'application/json' }
+                            }).catch(err => {
+                                console.error('Failed to remove item', err);
+                                // Revert UI if needed
+                            });
+                            */
+                        }, 300);
+                    }
+                });
+            });
+
+            function checkEmptyState(count) {
+                if (count === 0) {
+                    grid.classList.add('hidden');
+                    emptyState.classList.remove('hidden');
+                    emptyState.classList.add('flex');
+                } else {
+                    grid.classList.remove('hidden');
+                    emptyState.classList.add('hidden');
+                    emptyState.classList.remove('flex');
+                }
+            }
+        });
+    </script>
+
+
+</body></html>

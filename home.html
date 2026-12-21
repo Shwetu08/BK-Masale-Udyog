@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en" style=""><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#410000",
+                    "surface-dim": "#e1d8d4",
+                    "surface-container-highest": "#e9e1dc",
+                    "inverse-on-surface": "#f8efea",
+                    "tertiary": "#2e2d25",
+                    "on-background": "#1e1b18",
+                    "on-primary-fixed-variant": "#920703",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#fed65b",
+                    "on-tertiary-container": "#b2afa5",
+                    "on-tertiary-fixed-variant": "#48473e",
+                    "on-secondary-container": "#745c00",
+                    "surface-tint": "#b52619",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#efe6e2",
+                    "secondary-fixed": "#ffe088",
+                    "outline-variant": "#e3beb8",
+                    "secondary": "#735c00",
+                    "on-tertiary-fixed": "#1c1c15",
+                    "on-surface": "#1e1b18",
+                    "on-primary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#fbf2ed",
+                    "surface-container": "#f5ece7",
+                    "primary-container": "#8b0000",
+                    "on-surface-variant": "#5a403c",
+                    "surface-bright": "#fff8f5",
+                    "surface-variant": "#e9e1dc",
+                    "on-primary-container": "#ff907f",
+                    "surface": "#fff8f5",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#ffb4a8",
+                    "primary": "#610000",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "tertiary-fixed-dim": "#cac6bb",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#34302c",
+                    "background": "#fff8f5",
+                    "tertiary-container": "#44433b",
+                    "tertiary-fixed": "#e6e2d7",
+                    "outline": "#8e706b",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#e9c349",
+                    "primary-fixed": "#ffdad4",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary-fixed-variant": "#574500"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "base": "8px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Montserrat"],
+                    "label-sm": ["Montserrat"],
+                    "body-lg": ["Montserrat"],
+                    "headline-lg": ["Playfair Display"],
+                    "label-md": ["Montserrat"],
+                    "headline-xl": ["Playfair Display"],
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"/>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head><body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Header Navigation -->
+<header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-4"><a class="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-opacity" href="home.html">
+<img alt="BK Masala Udyog Logo" class="h-14 w-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q"/>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK Masala Udyog</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure &amp; Authentic Indian Spices</span>
+</div>
+</a></div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md text-primary active-nav transition-all duration-300 cursor-pointer" href="home.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="about us.html">About Us</a>
+<div class="group relative">
+<a class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="product.html">
+                        Products <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</a>
+<div class="absolute top-full left-0 mt-2 w-48 bg-surface-container-lowest shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-surface-variant/30">
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">All Products</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Grounded Spices</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Blended Masalas</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Whole Spices</a>
+</div>
+</div>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="Ingredients.html">Ingredients</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="Customize.html">Customize</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="contact us.html">Contact Us</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 relative cursor-pointer">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+</button>
+<button class="md:hidden text-on-surface-variant cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-12 md:pt-0">
+<div class="grid grid-cols-1 md:grid-cols-2 min-h-[calc(100vh-80px)] fade-in" style="opacity: 1;">
+<div class="flex flex-col justify-center px-margin-mobile md:px-margin-desktop space-y-8 z-10 py-12">
+<div class="fade-in inline-flex items-center gap-2 bg-secondary-container/30 px-4 py-2 rounded-full border border-secondary-container/50 self-start">
+<span class="material-symbols-outlined text-secondary text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md text-on-secondary-container">100% PURE &amp; AUTHENTIC</span>
+</div>
+<h1 class="fade-in font-headline-xl text-headline-xl md:text-[64px] text-primary leading-[1.1] max-w-xl" style="animation-delay: 0.2s">
+                        Bring Authentic Indian Flavours to Every Kitchen
+                    </h1>
+<p class="fade-in font-body-lg text-body-lg text-on-surface-variant max-w-lg" style="animation-delay: 0.4s">
+                        Sourced directly from the heart of Rajasthan's spice farms. We preserve generations of tradition through state-of-the-art hygienic processing, ensuring the vibrance and aroma of true Indian heritage in every pinch.
+                    </p>
+<div class="fade-in flex flex-wrap gap-4 pt-4" style="animation-delay: 0.6s">
+<a class="bg-primary text-white px-10 py-4 rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all duration-300 shadow-md hover:shadow-xl active:scale-95 inline-block cursor-pointer" href="product.html">
+                            SHOP NOW
+                        </a>
+<a class="border-2 border-secondary text-primary px-10 py-4 rounded-lg font-label-md text-label-md hover:bg-secondary-container/10 transition-all duration-300 active:scale-95 inline-block cursor-pointer" href="product.html">
+                            EXPLORE PRODUCTS
+                        </a>
+</div>
+<div class="fade-in grid grid-cols-3 gap-6 pt-12 border-t border-surface-variant/30" style="animation-delay: 0.8s">
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-secondary text-[32px]">workspace_premium</span>
+<span class="font-label-sm text-label-sm font-bold">PREMIUM QUALITY</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-secondary text-[32px]">eco</span>
+<span class="font-label-sm text-label-sm font-bold">FRESH INGREDIENTS</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-secondary text-[32px]">local_shipping</span>
+<span class="font-label-sm text-label-sm font-bold">FAST DELIVERY</span>
+</div>
+</div>
+</div>
+<div class="relative flex items-center justify-center p-8 bg-surface-container-low md:bg-transparent overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+</div>
+<div class="spice-float relative z-10 w-full max-w-2xl">
+<img alt="Authentic Indian Spices Collection" class="w-full h-auto rounded-3xl shadow-2xl border-4 border-white/50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo_ozaN7S0-RPWCmSI8uaJYj-HLMPiCNayFwDEomEn2I7JEqP_B2JC4UFMXll7T8Q07FKpISKMD6PD5T-PyenVVkbmXeMOT0jFuTBfBNf5S3kZSJK3eQnRp5CQqGPQpShNzXynkUP6gU-2qydCfTUxYHHw41ld1fV-O-Hn7krJxsIP3P8P_gcvfH9SPVZRVpeRWJspXzfukA9PYdFqqzx9jsX_fqbPexYqK-5xqcv3X3cg96gBQII4biGtfmJtHePp9RPfe11Eh2E"/>
+<!-- Decorative elements -->
+<div class="absolute -top-10 -right-10 bg-white/80 backdrop-blur p-4 rounded-2xl shadow-lg border border-surface-variant/30 flex items-center gap-3">
+<div class="w-12 h-12 bg-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">hotel_class</span>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">Certified</p>
+<p class="font-headline-md text-[18px] text-primary">A Grade Export</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Products -->
+<section class="py-20 md:py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6 fade-in" style="opacity: 1;">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-primary">Our Popular Products</h2>
+<div class="w-24 h-1 bg-secondary rounded-full"></div>
+</div>
+<button class="text-primary font-label-md flex items-center gap-2 group cursor-pointer hover:opacity-80 transition-opacity" id="view-all-btn">
+<span id="view-all-text">VIEW ALL CATEGORIES</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" id="view-all-icon">arrow_right_alt</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter fade-in" id="products-grid" style="opacity: 1;">
+<!-- Product Card 1 -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Red Chilli Powder" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV-S_dDh5_cb5WlbuHK7bAlNBY4sA1walDWM4svI7n8tKhL2q6TgZYqBca5cOBQXuJRDkDppQHpZInYFXcEe5lTr9c0icqVj00WoD-gcNMwJQ9zxmB5egQmGWScKcFnioNlx02-ipTMZ7PG2gs--2VhDaHiBmnI4Cbh_SA8WWxj04gYQL57tqsmO7nRI_7_ed54Tw7D-jhQ9NksVIWACDIFLUQjpFW49azgp_Uque5Afi4i2MmWOBtRRwzXdnqX1TV7_oBboakzqQ"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<span class="absolute bottom-3 left-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold">BESTSELLER</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(120+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Red Chilli Powder</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹199.00 <span class="text-on-surface-variant/60 line-through text-sm font-normal ml-2">₹249.00</span></p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Red Chilli Powder", "price": "₹199.00", "oldPrice": "₹249.00", "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCV-S_dDh5_cb5WlbuHK7bAlNBY4sA1walDWM4svI7n8tKhL2q6TgZYqBca5cOBQXuJRDkDppQHpZInYFXcEe5lTr9c0icqVj00WoD-gcNMwJQ9zxmB5egQmGWScKcFnioNlx02-ipTMZ7PG2gs--2VhDaHiBmnI4Cbh_SA8WWxj04gYQL57tqsmO7nRI_7_ed54Tw7D-jhQ9NksVIWACDIFLUQjpFW49azgp_Uque5Afi4i2MmWOBtRRwzXdnqX1TV7_oBboakzqQ", "origin": "Rajasthan", "flavor": "Bold &amp; Spicy", "use": "Adds vibrant red color and heat to curries and marinades."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Garam Masala" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_tQzQ0IrZoBXdXpYj9bSzGmNkcnOmxDqy_CDaK5RDx9YDuozG_gqlCqAYFIZLPP-czA-2VGLM8QC4_hZhS394fp2JyGQW-8m_vpvPKrecobMyMUmKR3ZWmeCZNfeojZm4ymnLYRoDkE75Q8-_J3-MMH2k1OWCvZiqIAYadQf6V-mD6B3Vx3j2D1TWDVWh9ub7BGI-Tl5FJMHh2XFK_FpfU2WWUDXZCwmwD84sUmxWJUltnnoQOe7lKIhnPgCkRYoJR-CFeci_MbQ"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(85+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Garam Masala</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹225.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Garam Masala", "price": "₹225.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB_tQzQ0IrZoBXdXpYj9bSzGmNkcnOmxDqy_CDaK5RDx9YDuozG_gqlCqAYFIZLPP-czA-2VGLM8QC4_hZhS394fp2JyGQW-8m_vpvPKrecobMyMUmKR3ZWmeCZNfeojZm4ymnLYRoDkE75Q8-_J3-MMH2k1OWCvZiqIAYadQf6V-mD6B3Vx3j2D1TWDVWh9ub7BGI-Tl5FJMHh2XFK_FpfU2WWUDXZCwmwD84sUmxWJUltnnoQOe7lKIhnPgCkRYoJR-CFeci_MbQ", "origin": "Kerala", "flavor": "Warm &amp; Aromatic", "use": "Sprinkle at the end of cooking to elevate flavor."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Biryani Masala" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCew7w3xSINUF86VeiFNKRzSNmYzGcmsaY4-lKNqv5edwvFoQSluIegN9PmgQGh7IvWzC30ymvaUiANPFUtFvwYg309XnsCD-5Pr3CfAcTe3ktSDrbri0h2KWKzlaR6Mkgefo10ww3nEpsppRGmXT8Erlq96vlGIMBnn0gwjVQPVf4lY7Hy4rR8EtwIFj-WICLVZ2lCtJYpryGfHT6XuHf-QxvqrR2lauwrmY5WwUIgEn47DPZoXKge1gSdpxB-rDVeShPzF2rkWrc"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<span class="absolute bottom-3 left-3 bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-[10px] font-bold">FESTIVE EDIT</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(210+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Biryani Masala</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹249.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Biryani Masala", "price": "₹249.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCew7w3xSINUF86VeiFNKRzSNmYzGcmsaY4-lKNqv5edwvFoQSluIegN9PmgQGh7IvWzC30ymvaUiANPFUtFvwYg309XnsCD-5Pr3CfAcTe3ktSDrbri0h2KWKzlaR6Mkgefo10ww3nEpsppRGmXT8Erlq96vlGIMBnn0gwjVQPVf4lY7Hy4rR8EtwIFj-WICLVZ2lCtJYpryGfHT6XuHf-QxvqrR2lauwrmY5WwUIgEn47DPZoXKge1gSdpxB-rDVeShPzF2rkWrc", "origin": "Hyderabad", "flavor": "Rich &amp; Fragrant", "use": "Perfect blend for authentic biryanis and pulaos."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A macro studio shot of golden turmeric powder in a heap on a white surface, with fresh turmeric roots arranged artistically to the side. The lighting is soft and golden, highlighting the fine texture of the powder. The aesthetic is clean, premium, and professional e-commerce photography with a high-key background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBXwMxYpxqt1PZvwwkJO-XR_VxgG3MYRDpG6GSJF2l6PrfP7GNzkZlOIM2z6geY3Q5L2vJ--LOXBcX4G1dCV2BCdO2JUH4jiupTcqoDq1Nc7-Im4HMlaY6M7izlE4IjLt_NIRP-KqmzMoxoWLk5ZL6Mt3YoI3BXrVQCJD71V0TEdStdE1-o3SumEYh6--wZktS9QvxJ01ZK5UFsjWKyLFz2-M5ksdOzyDNz8vNPMTtTHVa5DGtIHH-IPd2lGv-4CWg4qaw7cPAQYzs')"></div>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(45+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Turmeric Powder</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹145.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Turmeric Powder", "price": "₹145.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBXwMxYpxqt1PZvwwkJO-XR_VxgG3MYRDpG6GSJF2l6PrfP7GNzkZlOIM2z6geY3Q5L2vJ--LOXBcX4G1dCV2BCdO2JUH4jiupTcqoDq1Nc7-Im4HMlaY6M7izlE4IjLt_NIRP-KqmzMoxoWLk5ZL6Mt3YoI3BXrVQCJD71V0TEdStdE1-o3SumEYh6--wZktS9QvxJ01ZK5UFsjWKyLFz2-M5ksdOzyDNz8vNPMTtTHVa5DGtIHH-IPd2lGv-4CWg4qaw7cPAQYzs", "origin": "Salem", "flavor": "Earthy &amp; Mild", "use": "Essential for color and health benefits in everyday cooking."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 5 (Hidden Initially) -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20 hidden extra-product">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Coriander Powder" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLt-yMUeQGBC32pqCI5NwwofrmqKMrm_BDIrDsg8S7xEefWaSlQETD2LR8gdATMFmnufk2EO24wsaC87TXpUn4PsJWDpbpDomAua8hb9cft41-6a6RfryU0l4qCq6p2bYFgzrgNFqqYhRdtxFLAh2wOg8TEYOoIYQy_GNfJN3rIr1ZRTkyIyjWwfA2MluCXWfqB2hDpjVyZ7xmJGAwuN1M7ex_RQByc3AfsNvsg8KfnwgUyjMbTWFmaThQ"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(60+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Coriander Powder</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹165.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Coriander Powder", "price": "₹165.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida/AP1WRLt-yMUeQGBC32pqCI5NwwofrmqKMrm_BDIrDsg8S7xEefWaSlQETD2LR8gdATMFmnufk2EO24wsaC87TXpUn4PsJWDpbpDomAua8hb9cft41-6a6RfryU0l4qCq6p2bYFgzrgNFqqYhRdtxFLAh2wOg8TEYOoIYQy_GNfJN3rIr1ZRTkyIyjWwfA2MluCXWfqB2hDpjVyZ7xmJGAwuN1M7ex_RQByc3AfsNvsg8KfnwgUyjMbTWFmaThQ", "origin": "Gujarat", "flavor": "Citrusy &amp; Sweet", "use": "Thickens gravies and adds a fresh, cooling aroma."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 6 (Hidden Initially) -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20 hidden extra-product">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Cumin Powder" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLu7LDwH5TS4WPwDA1CnFCO6F2yQ9dF7cf-JeNv7WPZptj6lhyrA0pecX5PQ6xU92Wp8nlW2hXoeMR96jmzQF0IjcLgfRH6LH4AdbvnaiPTMiAFYJQsBuzph-kqjhkrrk18JvWw9OfDE5R0o610lZxiDFrfB8PwA03zhBaAGwpVNLrjDdn9nh3EuD5uzD4UHhLQP-BYAAUmYjSTQZ9CnkNjZ0LiwITg4YdbLOUvbwVjkzuiTd5gEJQF4Um0"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(92+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Cumin Powder</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹185.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Cumin Powder", "price": "₹185.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida/AP1WRLu7LDwH5TS4WPwDA1CnFCO6F2yQ9dF7cf-JeNv7WPZptj6lhyrA0pecX5PQ6xU92Wp8nlW2hXoeMR96jmzQF0IjcLgfRH6LH4AdbvnaiPTMiAFYJQsBuzph-kqjhkrrk18JvWw9OfDE5R0o610lZxiDFrfB8PwA03zhBaAGwpVNLrjDdn9nh3EuD5uzD4UHhLQP-BYAAUmYjSTQZ9CnkNjZ0LiwITg4YdbLOUvbwVjkzuiTd5gEJQF4Um0", "origin": "Rajasthan", "flavor": "Earthy &amp; Nutty", "use": "Essential base note for most Indian curries and tadkas."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 7 (Hidden Initially) -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20 hidden extra-product">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Meat Masala" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLuybsNLsHu7qo93Tu5jFHALN9TIbTWjcGXg5DK3duuDM3HDeIlg2DYI4_dAw-h3trr1QEkjVebzvdAe9q6S6TUTz0h2JtjpnQidzFTDoI_oV2fbU2jQUSv-ZoZRAwur3AeDVZHt0cTrOc0NJ6r8dXiX-hMY8_LaP9a4n4PZzvnR-DYbo9miHOX35YYIlx5Kubmmrhur-Tu-bvrFdBhDglFX-OMv2jnG3EZn6VXGdsQ-bcCQFNQyoxZsSA"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(115+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Meat Masala</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹210.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Meat Masala", "price": "₹210.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida/AP1WRLuybsNLsHu7qo93Tu5jFHALN9TIbTWjcGXg5DK3duuDM3HDeIlg2DYI4_dAw-h3trr1QEkjVebzvdAe9q6S6TUTz0h2JtjpnQidzFTDoI_oV2fbU2jQUSv-ZoZRAwur3AeDVZHt0cTrOc0NJ6r8dXiX-hMY8_LaP9a4n4PZzvnR-DYbo9miHOX35YYIlx5Kubmmrhur-Tu-bvrFdBhDglFX-OMv2jnG3EZn6VXGdsQ-bcCQFNQyoxZsSA", "origin": "Lucknow", "flavor": "Robust &amp; Savory", "use": "Perfect blend to tenderize and flavor rich meat dishes."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+<!-- Product Card 8 (Hidden Initially) -->
+<div class="perspective-card bg-surface-container-lowest rounded-xl p-4 border border-surface-variant/20 hidden extra-product">
+<div class="relative aspect-square mb-6 overflow-hidden rounded-lg bg-surface-container-low group">
+<img alt="Royal Biryani Masala" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLsaY8U1t4jcOhs1HFlLeoV7ramXGXdH0v5O_JbVhiXYqTSpTdn6DPUAZy7lOavowzRT00p5i9RTaaiPLgouvwfkOVzb0vD4IPVkhnLUFWB2ro9NUPyv256EduZDaZ-s9FhReNt7t8-OSAtyGLJVCDz64W6j6HPfKvCOi_dckzafKW2Z8qSoTFrjPmWdMpeB1pvm4fWxEZDfDZHxYlCD8FFYZGjd5bOw6H5VJ7auVIzdg4ToPW4Zw8aa4OY"/>
+<div class="absolute top-3 right-3">
+<button class="bg-white/90 backdrop-blur h-10 w-10 rounded-full flex items-center justify-center text-primary shadow-sm hover:bg-primary hover:text-white transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-on-surface-variant text-[12px] font-medium ml-1">(150+)</span>
+</div>
+<h3 class="font-headline-md text-[20px] text-on-surface">Royal Biryani Masala</h3>
+<p class="font-body-md text-primary font-bold text-lg">₹255.00</p>
+<button class="view-details-btn w-full py-3 border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-primary hover:text-white transition-all duration-300 cursor-pointer" data-product='{"title": "Royal Biryani Masala", "price": "₹255.00", "oldPrice": null, "image": "https://lh3.googleusercontent.com/aida/AP1WRLsaY8U1t4jcOhs1HFlLeoV7ramXGXdH0v5O_JbVhiXYqTSpTdn6DPUAZy7lOavowzRT00p5i9RTaaiPLgouvwfkOVzb0vD4IPVkhnLUFWB2ro9NUPyv256EduZDaZ-s9FhReNt7t8-OSAtyGLJVCDz64W6j6HPfKvCOi_dckzafKW2Z8qSoTFrjPmWdMpeB1pvm4fWxEZDfDZHxYlCD8FFYZGjd5bOw6H5VJ7auVIzdg4ToPW4Zw8aa4OY", "origin": "Awadh", "flavor": "Regal &amp; Aromatic", "use": "Crafted for traditional slow-cooked Dum Biryanis."}'>
+                            VIEW DETAILS
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="bg-surface-container-low py-20 md:py-32">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center mb-16 fade-in" style="opacity: 1;">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Why Choose BK Masala Udyog?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Commitment to purity is the foundation of our craft. Every batch is tested for zero adulteration and peak aroma.</p>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter fade-in" style="opacity: 1;">
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-surface-variant/20 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 mx-auto">
+<span class="material-symbols-outlined text-secondary text-[32px]">workspace_premium</span>
+</div>
+<h4 class="font-headline-md text-[20px] mb-3 text-on-surface">Premium Quality</h4>
+<p class="text-on-surface-variant text-sm">We use only Grade-A whole spices, ensuring the highest essential oil content for maximum flavour.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-surface-variant/20 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 mx-auto">
+<span class="material-symbols-outlined text-secondary text-[32px]">potted_plant</span>
+</div>
+<h4 class="font-headline-md text-[20px] mb-3 text-on-surface">Fresh Ingredients</h4>
+<p class="text-on-surface-variant text-sm">Sourced seasonally from trusted farmers, our spices never sit in warehouses for years.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-surface-variant/20 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 mx-auto">
+<span class="material-symbols-outlined text-secondary text-[32px]">sanitizer</span>
+</div>
+<h4 class="font-headline-md text-[20px] mb-3 text-on-surface">Hygienically Packed</h4>
+<p class="text-on-surface-variant text-sm">Our automated plants ensure zero human touch during the grinding and packing process.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-2xl border border-surface-variant/20 shadow-sm hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-secondary-container/20 rounded-full flex items-center justify-center mb-6 mx-auto">
+<span class="material-symbols-outlined text-secondary text-[32px]">payments</span>
+</div>
+<h4 class="font-headline-md text-[20px] mb-3 text-on-surface">Affordable Prices</h4>
+<p class="text-on-surface-variant text-sm">By cutting out middlemen, we bring farm-fresh quality directly to your pantry at fair prices.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-20 md:py-32 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-16 text-center fade-in" style="opacity: 1;">What Our Customers Say</h2>
+<div class="flex space-x-6 overflow-x-auto pb-8 scrollbar-hide snap-x fade-in" style="opacity: 1;">
+<div class="min-w-[320px] md:min-w-[400px] bg-surface-container p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"The aroma of the Garam Masala reminded me of my grandmother's cooking. Truly authentic and full of flavour. The packaging is also very high quality."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center font-bold text-primary">AS</div>
+<div>
+<p class="font-bold text-on-surface">Anjali S.</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer, Mumbai</p>
+</div>
+</div>
+</div>
+<div class="min-w-[320px] md:min-w-[400px] bg-surface-container p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"I've tried many brands for Biryani Masala, but BK Masala Udyog hits differently. The spice balance is perfect, not just heat but real depth of flavor."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center font-bold text-primary">VR</div>
+<div>
+<p class="font-bold text-on-surface">Vikram R.</p>
+<p class="text-xs text-on-surface-variant">Home Chef, Delhi</p>
+</div>
+</div>
+</div>
+<div class="min-w-[320px] md:min-w-[400px] bg-surface-container p-8 rounded-2xl snap-start">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"Fast delivery and amazing customer service. The Turmeric powder has a vibrant color that you just don't see in supermarket brands."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center font-bold text-primary">PK</div>
+<div>
+<p class="font-bold text-on-surface">Priya K.</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer, Jaipur</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Map & Contact Section -->
+<section class="py-20 bg-surface-container">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto fade-in" style="opacity: 1;">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Visit Our Store</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Experience the aroma of freshly ground spices at our flagship location in Saswad.</p>
+</div>
+<div class="relative w-full h-[500px] rounded-2xl overflow-hidden shadow-lg border border-surface-variant/20">
+<iframe allowfullscreen="" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3787.345678901234!2d74.01234567890123!3d18.34567890123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2e99876543211%3A0xabcdef1234567890!2sHingangaon-zanzane%20Saswad%20Road%2C%20Zanzane%2C%20Saswad%2C%20Maharashtra%20415528!5e0!3m2!1sen!2sin!4v1715850000000!5m2!1sen!2sin"></iframe>
+<div class="absolute bottom-8 left-8 right-8 md:right-auto bg-surface p-6 rounded-xl shadow-xl max-w-sm border border-secondary-fixed">
+<h5 class="font-headline-md text-headline-md text-primary mb-2">BK Masala Udyog</h5>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Hingangaon-zanzane Saswad Road, Zanzane, Saswad, Maharashtra 415528, India</p>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline cursor-pointer" href="https://www.google.com/maps/dir//Hingangaon-zanzane+Saswad+Road,+Zanzane,+Saswad,+Maharashtra+415528,+India" target="_blank">
+                        Get Directions <span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="bg-primary text-on-primary rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-2xl fade-in" style="opacity: 1;">
+<div class="md:w-1/2 p-10 md:p-16 flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg mb-6">Bulk &amp; Wholesale Inquiries</h2>
+<p class="font-body-lg text-on-primary/80 mb-8 leading-relaxed">
+                    Elevate your business with the finest authentic Indian spices. We offer bespoke solutions for restaurants, distributors, and artisanal food brands, ensuring unmatched quality and consistency.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="px-8 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-lg hover:opacity-90 transition-all cursor-pointer">Partner With Us</button>
+<button class="px-8 py-3 border border-secondary-container text-secondary-container font-bold rounded-lg hover:bg-secondary-container/10 transition-all cursor-pointer">Download Catalog</button>
+</div>
+</div>
+<div class="md:w-1/2 min-h-[300px] bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDvFebSpS7OKGe6IpuIg0-L_-AYkSlURjWuGUD7wZjqCz79RHcM6LvxUq5CBMKD8hpJqfPP5yEpG04NQi75uGfZxitxcZ800oYupJWYyL7t8i52GEFBk_AXteDNc8hr5gSyop_2qab6PCSgKFUUk6FORdQFMoM6fs2Kwz7id9hJsl6EPp71xTBCm7zy2j1DrUx3_AXmH6m0PZIgYL_YGfWPc0nknHItdwGb8caz6Sfc18-PRgxCtVcM76Rqios1aDwVyaPG_HbDDcE')">
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="bg-[#F8F4E8] py-20 px-margin-mobile">
+<div class="max-w-4xl mx-auto text-center space-y-8 fade-in" style="opacity: 1;">
+<h2 class="font-headline-lg text-headline-lg text-primary">Join the Spice Revolution</h2>
+<p class="font-body-lg text-on-surface-variant">Sign up for our newsletter to get exclusive recipes, spice care tips, and early access to new product launches.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto">
+<input class="flex-1 px-6 py-4 rounded-lg border-2 border-secondary/20 focus:border-primary outline-none text-on-surface bg-white/80" placeholder="Enter your email address" type="email"/>
+<button class="bg-primary-container text-white px-10 py-4 rounded-lg font-label-md hover:bg-on-primary-fixed-variant transition-all shadow-md active:scale-95 cursor-pointer">
+                        SUBSCRIBE
+                    </button>
+</form>
+<p class="text-[12px] text-on-surface-variant/60 uppercase tracking-widest font-bold">No Spam. Just Pure Flavor.</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-surface-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter px-margin-desktop py-20 max-w-container-max mx-auto">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<a class="flex items-center gap-3 cursor-pointer hover:opacity-80 transition-opacity" href="home.html">
+<img alt="Logo" class="h-10 w-10 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q"/>
+<span class="font-headline-md text-headline-md font-bold text-primary">BK Masala Udyog</span>
+</a>
+</div>
+<p class="font-body-md text-on-surface-variant">Crafting traditions since generations. We are committed to bringing the finest, unadulterated spices from the soil of Rajasthan to your dining table.</p>
+<div class="space-y-3"><p class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-widest">Visit us on</p><div class="flex gap-4"><a aria-label="Facebook" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><svg class="w-6 h-6 fill-primary group-hover:fill-on-primary-fixed-variant transition-colors" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a><a aria-label="Instagram" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><svg class="w-6 h-6 fill-primary group-hover:fill-on-primary-fixed-variant transition-colors" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a><a aria-label="Share" class="w-10 h-10 rounded-full bg-white flex items-center justify-center shadow-sm hover:shadow-md transition-all group cursor-pointer" href="#"><span class="material-symbols-outlined text-primary text-[20px]">share</span></a></div></div>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Quick Links</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="about us.html">Our Story</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Wholesale Inquiries</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Shipping Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="#">Refund Policy</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Categories</h5>
+<ul class="space-y-4">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Grounded Masalas</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Whole Spices</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Specialty Blends</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-x-1 inline-block duration-200 cursor-pointer" href="product.html">Organic Range</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h5 class="font-label-md text-label-md text-primary font-bold uppercase tracking-widest">Contact Details</h5>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">call</span>
+                        +91 9975351649</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">mail</span>bk.masaleofficial@gmail.com</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px]">location_on</span> Zanzane Saswad, Maharashtra 415528, India</li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<a class="flex items-center gap-2 hover:text-primary transition-colors cursor-pointer" href="contact us.html"><span class="material-symbols-outlined text-[20px]">contact_support</span>Contact Us Page</a>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-surface-variant/30 py-8">
+<div class="px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 BK Masala Udyog. Handcrafted Traditions.</p>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary cursor-pointer" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary cursor-pointer" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Product Modal -->
+<div class="fixed inset-0 z-[100] hidden items-center justify-center" id="product-modal">
+<div class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity opacity-0 cursor-pointer duration-300" id="modal-overlay"></div>
+<div class="relative bg-surface-container-lowest w-11/12 max-w-4xl rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row transition-all transform scale-95 opacity-0 z-10 max-h-[90vh] duration-300" id="modal-content">
+<button class="absolute top-4 right-4 bg-surface-variant/50 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition-colors z-20 cursor-pointer text-on-surface" id="modal-close">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="md:w-1/2 bg-surface-container-low p-8 flex items-center justify-center relative overflow-hidden">
+<img alt="Product" class="w-full h-auto object-contain max-h-[400px] drop-shadow-xl z-10 relative" id="modal-image" src=""/>
+</div>
+<div class="md:w-1/2 p-8 md:p-12 overflow-y-auto">
+<h3 class="font-headline-lg text-headline-lg text-primary mb-2" id="modal-title"></h3>
+<div class="mb-6 flex items-baseline gap-3" id="modal-price-container">
+<span class="font-body-md text-primary font-bold text-2xl" id="modal-price"></span>
+<span class="text-on-surface-variant/60 line-through text-sm hidden" id="modal-old-price"></span>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="font-label-md text-label-md text-primary uppercase tracking-widest mb-2 border-b border-surface-variant/30 pb-2">Details</h4>
+<ul class="space-y-3 font-body-md text-on-surface-variant mt-4">
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">location_on</span> <strong>Origin:</strong> <span id="modal-origin"></span></li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">local_fire_department</span> <strong>Flavor Profile:</strong> <span id="modal-flavor"></span></li>
+<li class="flex items-start gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">restaurant</span> <strong>How to Use:</strong> <span id="modal-use"></span></li>
+</ul>
+</div>
+<button class="w-full py-4 bg-primary text-white rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all duration-300 shadow-md active:scale-95 cursor-pointer flex items-center justify-center gap-2 mt-8">
+<span class="material-symbols-outlined">shopping_bag</span>
+                    ADD TO BAG
+                </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+        // Simple Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    entry.target.style.opacity = '1';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div, section > h2').forEach(el => {
+            if(!el.classList.contains('extra-product')) {
+                el.style.opacity = '0';
+                observer.observe(el);
+            }
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('h-16');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.add('h-20');
+                header.classList.remove('h-16');
+            }
+        });
+
+        // View All Products Logic
+        const viewAllBtn = document.getElementById('view-all-btn');
+        const viewAllText = document.getElementById('view-all-text');
+        const viewAllIcon = document.getElementById('view-all-icon');
+        const extraProducts = document.querySelectorAll('.extra-product');
+        let isExpanded = false;
+
+        if (viewAllBtn) {
+            viewAllBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                isExpanded = !isExpanded;
+                
+                extraProducts.forEach(product => {
+                    if (isExpanded) {
+                        product.classList.remove('hidden');
+                        // Small timeout to allow display:block to apply before animating opacity
+                        setTimeout(() => {
+                            product.style.opacity = '1';
+                            product.classList.add('fade-in');
+                        }, 50);
+                    } else {
+                        product.classList.add('hidden');
+                        product.style.opacity = '0';
+                        product.classList.remove('fade-in');
+                    }
+                });
+
+                if (isExpanded) {
+                    viewAllText.textContent = 'VIEW LESS';
+                    viewAllIcon.textContent = 'arrow_drop_up';
+                } else {
+                    viewAllText.textContent = 'VIEW ALL CATEGORIES';
+                    viewAllIcon.textContent = 'arrow_right_alt';
+                }
+            });
+        }
+
+        // Modal Logic
+        const modal = document.getElementById('product-modal');
+        const overlay = document.getElementById('modal-overlay');
+        const content = document.getElementById('modal-content');
+        const closeBtn = document.getElementById('modal-close');
+        
+        function attachModalListeners() {
+            const detailBtns = document.querySelectorAll('.view-details-btn');
+            detailBtns.forEach(btn => {
+                // Remove old listener if exists to prevent duplicates
+                const newBtn = btn.cloneNode(true);
+                btn.parentNode.replaceChild(newBtn, btn);
+                
+                newBtn.addEventListener('click', () => {
+                    const data = JSON.parse(newBtn.getAttribute('data-product'));
+                    openModal(data);
+                });
+            });
+        }
+
+        function openModal(data) {
+            document.getElementById('modal-image').src = data.image;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-price').textContent = data.price;
+            
+            const oldPriceEl = document.getElementById('modal-old-price');
+            if (data.oldPrice) {
+                oldPriceEl.textContent = data.oldPrice;
+                oldPriceEl.classList.remove('hidden');
+            } else {
+                oldPriceEl.classList.add('hidden');
+            }
+
+            document.getElementById('modal-origin').textContent = data.origin;
+            document.getElementById('modal-flavor').textContent = data.flavor;
+            document.getElementById('modal-use').textContent = data.use;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Trigger reflow
+            void modal.offsetWidth;
+
+            overlay.classList.remove('opacity-0');
+            overlay.classList.add('opacity-100');
+            
+            content.classList.remove('scale-95', 'opacity-0');
+            content.classList.add('scale-100', 'opacity-100');
+            
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            overlay.classList.remove('opacity-100');
+            overlay.classList.add('opacity-0');
+            
+            content.classList.remove('scale-100', 'opacity-100');
+            content.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        attachModalListeners();
+
+        closeBtn.addEventListener('click', closeModal);
+        overlay.addEventListener('click', closeModal);
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+    </script>
+</body></html>

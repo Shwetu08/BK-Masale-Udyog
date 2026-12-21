@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <title>Login - BK Masala Udyog</title>
+        <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                rel="stylesheet">
+        <script id="tailwind-config">
+                tailwind.config = {
+                        darkMode: "class",
+                        theme: {
+                                extend: {
+                                        "colors": {
+                                                "on-tertiary-fixed": "#1c1c15",
+                                                "on-primary-container": "#ff907f",
+                                                "on-secondary": "#ffffff",
+                                                "on-secondary-fixed-variant": "#574500",
+                                                "secondary-fixed": "#ffe088",
+                                                "surface-dim": "#e1d8d4",
+                                                "on-tertiary-fixed-variant": "#48473e",
+                                                "inverse-surface": "#34302c",
+                                                "primary": "#610000",
+                                                "surface-container-highest": "#e9e1dc",
+                                                "inverse-on-surface": "#f8efea",
+                                                "surface-variant": "#e9e1dc",
+                                                "outline-variant": "#e3beb8",
+                                                "surface-container-high": "#efe6e2",
+                                                "on-secondary-container": "#745c00",
+                                                "surface-container": "#f5ece7",
+                                                "on-surface-variant": "#5a403c",
+                                                "on-background": "#1e1b18",
+                                                "on-primary-fixed": "#410000",
+                                                "surface-tint": "#b52619",
+                                                "on-secondary-fixed": "#241a00",
+                                                "surface-bright": "#fff8f5",
+                                                "on-tertiary-container": "#b2afa5",
+                                                "on-tertiary": "#ffffff",
+                                                "secondary-fixed-dim": "#e9c349",
+                                                "tertiary-fixed": "#e6e2d7",
+                                                "on-error": "#ffffff",
+                                                "tertiary-container": "#44433b",
+                                                "on-error-container": "#93000a",
+                                                "secondary": "#735c00",
+                                                "error-container": "#ffdad6",
+                                                "on-primary": "#ffffff",
+                                                "on-surface": "#1e1b18",
+                                                "on-primary-fixed-variant": "#920703",
+                                                "error": "#ba1a1a",
+                                                "primary-fixed": "#ffdad4",
+                                                "outline": "#8e706b",
+                                                "surface-container-lowest": "#ffffff",
+                                                "tertiary": "#2e2d25",
+                                                "background": "#fff8f5",
+                                                "tertiary-fixed-dim": "#cac6bb",
+                                                "surface": "#fff8f5",
+                                                "secondary-container": "#fed65b",
+                                                "primary-fixed-dim": "#ffb4a8",
+                                                "primary-container": "#8b0000",
+                                                "inverse-primary": "#ffb4a8",
+                                                "surface-container-low": "#fbf2ed"
+                                        },
+                                        "borderRadius": {
+                                                "DEFAULT": "0.25rem",
+                                                "lg": "0.5rem",
+                                                "xl": "0.75rem",
+                                                "full": "9999px"
+                                        },
+                                        "spacing": {
+                                                "margin-mobile": "20px",
+                                                "base": "8px",
+                                                "container-max": "1280px",
+                                                "margin-desktop": "64px",
+                                                "gutter": "24px"
+                                        },
+                                        "fontFamily": {
+                                                "body-md": [
+                                                        "Montserrat"
+                                                ],
+                                                "body-lg": [
+                                                        "Montserrat"
+                                                ],
+                                                "headline-xl": [
+                                                        "Playfair Display"
+                                                ],
+                                                "headline-lg": [
+                                                        "Playfair Display"
+                                                ],
+                                                "label-md": [
+                                                        "Montserrat"
+                                                ],
+                                                "headline-md": [
+                                                        "Playfair Display"
+                                                ],
+                                                "label-sm": [
+                                                        "Montserrat"
+                                                ],
+                                                "headline-lg-mobile": [
+                                                        "Playfair Display"
+                                                ]
+                                        },
+                                        "fontSize": {
+                                                "body-md": [
+                                                        "16px",
+                                                        {
+                                                                "lineHeight": "1.5",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "body-lg": [
+                                                        "18px",
+                                                        {
+                                                                "lineHeight": "1.6",
+                                                                "fontWeight": "400"
+                                                        }
+                                                ],
+                                                "headline-xl": [
+                                                        "48px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "letterSpacing": "-0.02em",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ],
+                                                "headline-lg": [
+                                                        "36px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ],
+                                                "label-md": [
+                                                        "14px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "letterSpacing": "0.05em",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "headline-md": [
+                                                        "24px",
+                                                        {
+                                                                "lineHeight": "1.3",
+                                                                "fontWeight": "600"
+                                                        }
+                                                ],
+                                                "label-sm": [
+                                                        "12px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "fontWeight": "500"
+                                                        }
+                                                ],
+                                                "headline-lg-mobile": [
+                                                        "28px",
+                                                        {
+                                                                "lineHeight": "1.2",
+                                                                "fontWeight": "700"
+                                                        }
+                                                ]
+                                        }
+                                },
+                        },
+                }
+        </script>
+        <style>
+                .spice-shadow {
+                        box-shadow: 0 4px 20px rgba(139, 0, 0, 0.05);
+                }
+
+                .input-focus-ring:focus {
+                        outline: none;
+                        border-color: #D4AF37;
+                        box-shadow: 0 0 0 1px #D4AF37;
+                }
+        </style>
+
+        <script src="js/api.js"></script>
+        <script src="js/auth.js"></script>
+        <script src="js/products.js"></script>
+        <script src="js/ingredients.js"></script>
+        <script src="js/blends.js"></script>
+        <script src="js/cart.js"></script>
+        <script src="js/wishlist.js"></script>
+        <script src="js/orders.js"></script>
+        <script src="js/profile.js"></script>
+        <script src="js/wholesale.js"></script>
+        <script src="js/main.js"></script>
+</head>
+
+<body
+        class="bg-background text-on-background min-h-screen font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+        <!-- Split Layout Container -->
+        <div class="flex min-h-screen bg-surface w-full pt-20">
+                <!-- Left Column: Image Area (Hidden on mobile) -->
+                <div
+                        class="hidden lg:flex lg:w-1/2 relative overflow-hidden bg-surface-container-low flex-col justify-between">
+                        <div class="absolute inset-0 z-0">
+                                <img alt="BK Masala Udyog Premium Spices"
+                                        class="object-cover w-full h-full opacity-90 transition-transform duration-[2000ms] hover:scale-105"
+                                        src="https://lh3.googleusercontent.com/aida/AP1WRLuRLimpMHbuS75NCx1vlHrovKTtQj5HnnBd21QpJtLSJIgQRqJ9nOij--TQDf6qQzgYEb5MdOcKvdExbxFXhuuvlgwFh02tEf31kq0vsEYXALp2HDqxUPERT9oilpQNUu25Zdxe9k0iiL3g5rPcclM9px1m6oIhfjocLxPgQengN9P7KTT-gpJJc5RFD0MS-N7prpk6t2-1GnOqdyOyT8SJBVCEUGFA4NDUx-fmCAX8m00a78DxvntW8jY">
+                                <!-- Soft warm gradient overlay to integrate with brand colors -->
+                                <div
+                                        class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/20">
+                                </div>
+                                <div class="absolute inset-0 bg-primary/5 mix-blend-multiply"></div>
+                        </div>
+                        <div class="relative z-10 p-16 h-full flex flex-col justify-end">
+                                <div
+                                        class="max-w-md bg-surface/80 backdrop-blur-md p-8 rounded-xl spice-shadow border border-outline-variant/30">
+                                        <h2 class="font-headline-lg text-headline-lg text-primary mb-4 font-bold">
+                                                Heritage in Every Pinch.</h2>
+                                        <p class="font-body-md text-body-md text-on-surface-variant">Sourced directly
+                                                from ancestral farms, our spices are ground using traditional methods to
+                                                preserve essential oils and authentic aromas.</p>
+                                </div>
+                        </div>
+                </div>
+                <!-- Right Column: Login Card Area -->
+                <div
+                        class="w-full lg:w-1/2 flex items-center justify-center p-6 sm:p-12 xl:p-24 relative overflow-hidden bg-background">
+                        <!-- Subtle floating spice accents for background texture -->
+                        <div
+                                class="absolute -top-20 -right-20 w-64 h-64 bg-primary-fixed-dim/20 rounded-full blur-3xl mix-blend-multiply pointer-events-none">
+                        </div>
+                        <div
+                                class="absolute -bottom-20 -left-20 w-80 h-80 bg-secondary-fixed/20 rounded-full blur-3xl mix-blend-multiply pointer-events-none">
+                        </div>
+                        <div class="w-full max-w-[480px] relative z-10">
+                                <!-- Brand Header -->
+                                <div class="text-center mb-10">
+                                        <a class="inline-block mb-6 group" href="#">
+                                                <div class="flex items-center justify-center gap-4">
+                                                        <img alt="BK Masala Udyog Logo"
+                                                                class="h-14 w-14 object-contain group-hover:scale-110 transition-transform duration-300"
+                                                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+                                                        <div class="flex flex-col text-left">
+                                                                <span
+                                                                        class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK
+                                                                        Masala Udyog</span>
+                                                                <span
+                                                                        class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure
+                                                                        &amp; Authentic Indian Spices</span>
+                                                        </div>
+                                                </div>
+                                        </a>
+
+                                        <h2
+                                                class="font-headline-md text-headline-md font-semibold text-on-background mb-3">
+                                                Welcome Back</h2>
+                                        <p class="font-body-md text-body-md text-on-surface-variant">Sign in to manage
+                                                your orders, saved blends, and account preferences.</p>
+                                </div>
+                                <!-- Login Form -->
+                                <div class="bg-surface rounded-2xl spice-shadow p-8 border border-outline-variant/20">
+                                        <form id="loginForm" action="#" class="space-y-6" method="POST">
+                                                <!-- Email Input -->
+                                                <div>
+                                                        <label class="block font-label-md text-label-md text-on-surface mb-2"
+                                                                for="email">Email Address or Mobile</label>
+                                                        <div class="relative">
+                                                                <div
+                                                                        class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                                                        <span
+                                                                                class="material-symbols-outlined text-outline">mail</span>
+                                                                </div>
+                                                                <input class="block w-full pl-10 pr-3 py-3 border border-outline-variant rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline focus:ring-0 focus:border-secondary transition-colors input-focus-ring font-body-md"
+                                                                        id="email" name="email"
+                                                                        placeholder="you@example.com" required=""
+                                                                        type="email">
+                                                        </div>
+                                                </div>
+                                                <!-- Password Input -->
+                                                <div>
+                                                        <div class="flex items-center justify-between mb-2">
+                                                                <label class="block font-label-md text-label-md text-on-surface"
+                                                                        for="password">Password</label>
+                                                                <a class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors font-medium"
+                                                                        href="#">Forgot Password?</a>
+                                                        </div>
+                                                        <div class="relative">
+                                                                <div
+                                                                        class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                                                        <span
+                                                                                class="material-symbols-outlined text-outline">lock</span>
+                                                                </div>
+                                                                <input class="block w-full pl-10 pr-10 py-3 border border-outline-variant rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-outline focus:ring-0 focus:border-secondary transition-colors input-focus-ring font-body-md"
+                                                                        id="password" name="password"
+                                                                        placeholder="••••••••" required=""
+                                                                        type="password">
+                                                                <button aria-label="Toggle password visibility"
+                                                                        class="absolute inset-y-0 right-0 pr-3 flex items-center text-outline hover:text-on-surface focus:outline-none transition-colors"
+                                                                        type="button">
+                                                                        <span
+                                                                                class="material-symbols-outlined">visibility_off</span>
+                                                                </button>
+                                                        </div>
+                                                </div>
+                                                <!-- Remember Me -->
+                                                <div class="flex items-center">
+                                                        <input class="h-4 w-4 text-primary bg-surface-container-lowest border-outline-variant rounded focus:ring-primary focus:ring-offset-background cursor-pointer"
+                                                                id="remember-me" name="remember-me" type="checkbox">
+                                                        <label class="ml-2 block font-body-md text-label-md text-on-surface-variant cursor-pointer"
+                                                                for="remember-me">
+                                                                Remember me
+                                                        </label>
+                                                </div>
+                                                <!-- Actions -->
+                                                <div class="space-y-4 pt-2">
+                                                        <button id="loginBtn" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm font-label-md text-label-md text-on-primary bg-primary-container hover:bg-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-container transition-all duration-200 active:scale-[0.98]"
+                                                                type="submit">
+                                                                <span id="loginBtnText">Login</span>
+                                                                <span class="material-symbols-outlined animate-spin hidden ml-2" id="loginSpinner">progress_activity</span>
+                                                        </button>
+                                                        <div class="relative">
+                                                                <div class="absolute inset-0 flex items-center">
+                                                                        <div
+                                                                                class="w-full border-t border-outline-variant/40">
+                                                                        </div>
+                                                                </div>
+                                                                <div class="relative flex justify-center text-sm">
+                                                                        <span
+                                                                                class="px-2 bg-surface text-on-surface-variant font-label-sm text-label-sm">Or
+                                                                                continue with</span>
+                                                                </div>
+                                                        </div>
+                                                        <button class="w-full flex items-center justify-center py-3 px-4 border border-outline-variant rounded-lg shadow-sm bg-surface-container-lowest font-label-md text-label-md text-on-surface hover:bg-surface-container-low focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary/20 transition-all duration-200 active:scale-[0.98]"
+                                                                type="button">
+                                                                <img alt="Google logo" class="h-5 w-5 mr-2"
+                                                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkbacXzhlzJAJ8QUJmmOCKaJWcUhrgHVr9wOwq1ZPX12Y259wppVijnfcGC5upUJ9-lw-45Mb4IUVQtaC5xfLe_AnpFGBMTOsvY-trHBU7LenSSiWWYolp_GMdKA0I25yPZjT9q-CsJFuoyQsqObYvoO6St1bqSXmUMGrs7GnFGflA7zdPesB_TYiKfocBE75cEV3P4cjS4xMO3-bhzqDHm-_qY-1bncVn5jUNZXihYTrWwFL7jJu9">
+                                                                Google
+                                                        </button>
+                                                </div>
+                                        </form>
+                                        <div id="loginError" class="hidden mt-4 p-3 bg-error-container text-on-error-container rounded-lg text-sm"></div>
+                                </div>
+                                <!-- Footer Link -->
+                                <p class="mt-8 text-center font-body-md text-body-md text-on-surface-variant">
+                                        Don't have an account?
+                                        <a class="font-label-md text-label-md font-semibold text-primary hover:text-primary-container underline underline-offset-4 transition-colors"
+                                                href="#">Create an account</a>
+                                </p>
+                        </div>
+                </div>
+        </div>
+        <!-- Decorative Top Accent Line -->
+        <div
+                class="fixed top-0 left-0 w-full h-1 bg-gradient-to-r from-secondary-container via-primary-container to-secondary-container z-50">
+        </div>
+        <nav class="fixed top-1 left-0 w-full bg-surface/80 backdrop-blur-md z-50 border-b border-outline-variant/30">
+                <div
+                        class="max-w-container-max mx-auto px-margin-mobile lg:px-margin-desktop h-20 flex items-center justify-between">
+                        <!-- Logo Section -->
+                        <a href="#" class="flex items-center gap-3 group">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q"
+                                        alt="BK Masala Udyog Logo"
+                                        class="h-12 w-12 object-contain group-hover:scale-105 transition-transform duration-300">
+                                <div class="flex flex-col">
+                                        <span
+                                                class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK
+                                                Masala Udyog</span>
+                                        <span
+                                                class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure
+                                                &amp; Authentic Indian Spices</span>
+                                </div>
+                        </a>
+
+                        <!-- Navigation Links -->
+                        <div class="hidden lg:flex items-center gap-8">
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">Home</a>
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">About
+                                        Us</a>
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">Products</a>
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">Ingredients</a>
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">Customize</a>
+                                <a href="#"
+                                        class="font-label-md text-label-md text-on-surface hover:text-primary transition-colors">Contact
+                                        Us</a>
+                        </div>
+
+                        <!-- Action Icons -->
+                        <div class="flex items-center gap-6">
+                                <button class="text-on-surface hover:text-primary transition-colors">
+                                        <span class="material-symbols-outlined">search</span>
+                                </button>
+                                <button
+                                        class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95">
+                                        <span class="material-symbols-outlined">person</span>
+                                </button>
+                                <button class="text-on-surface hover:text-primary transition-colors relative">
+                                        <span class="material-symbols-outlined">shopping_cart</span>
+                                        <span
+                                                class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                                </button>
+                        </div>
+                </div>
+        </nav>
+
+
+
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    if (window.bkAuth && window.bkAuth.isLoggedIn()) {
+        window.location.href = 'profile.html';
+        return;
+    }
+
+    const form = document.getElementById('loginForm');
+    if (!form) return;
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const emailInput = document.getElementById('email');
+        const passwordInput = document.getElementById('password');
+        
+        const errorEl = document.getElementById('loginError');
+        const btn = document.getElementById('loginBtn');
+        const btnText = document.getElementById('loginBtnText');
+        const spinner = document.getElementById('loginSpinner');
+
+        errorEl.classList.add('hidden');
+        btn.disabled = true;
+        btnText.textContent = 'Logging in...';
+        spinner.classList.remove('hidden');
+
+        try {
+            const result = await window.bkAuth.login(emailInput.value, passwordInput.value);
+            
+            if (result.success) {
+                window.location.href = 'profile.html';
+            } else {
+                errorEl.textContent = result.message || 'Login failed. Please try again.';
+                errorEl.classList.remove('hidden');
+                btn.disabled = false;
+                btnText.textContent = 'Login';
+                spinner.classList.add('hidden');
+            }
+        } catch(err) {
+            errorEl.textContent = 'Something went wrong. Please check your connection and try again.';
+            errorEl.classList.remove('hidden');
+            btn.disabled = false;
+            btnText.textContent = 'Login';
+            spinner.classList.add('hidden');
+        }
+    });
+});
+</script>
+</body>
+
+</html>

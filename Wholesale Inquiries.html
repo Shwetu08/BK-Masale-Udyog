@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Wholesale Inquiries - BK Masala Udyog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-tint": "#b52619",
+                      "primary-fixed": "#ffdad4",
+                      "outline": "#8e706b",
+                      "on-tertiary-fixed": "#1c1c15",
+                      "outline-variant": "#e3beb8",
+                      "on-secondary": "#ffffff",
+                      "inverse-surface": "#34302c",
+                      "tertiary": "#2e2d25",
+                      "on-surface-variant": "#5a403c",
+                      "surface-variant": "#e9e1dc",
+                      "on-secondary-fixed-variant": "#574500",
+                      "surface": "#fff8f5",
+                      "secondary-container": "#fed65b",
+                      "surface-container-highest": "#e9e1dc",
+                      "primary-container": "#8b0000",
+                      "on-error-container": "#93000a",
+                      "on-surface": "#1e1b18",
+                      "on-primary-container": "#ff907f",
+                      "on-tertiary-fixed-variant": "#48473e",
+                      "on-primary-fixed-variant": "#920703",
+                      "on-primary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "surface-bright": "#fff8f5",
+                      "surface-container-high": "#efe6e2",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-dim": "#e1d8d4",
+                      "error": "#ba1a1a",
+                      "secondary": "#735c00",
+                      "tertiary-container": "#44433b",
+                      "secondary-fixed": "#ffe088",
+                      "primary-fixed-dim": "#ffb4a8",
+                      "background": "#fff8f5",
+                      "inverse-primary": "#ffb4a8",
+                      "surface-container": "#f5ece7",
+                      "on-primary-fixed": "#410000",
+                      "inverse-on-surface": "#f8efea",
+                      "surface-container-lowest": "#ffffff",
+                      "primary": "#610000",
+                      "on-tertiary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e6e2d7",
+                      "on-secondary-container": "#745c00",
+                      "on-secondary-fixed": "#241a00",
+                      "on-tertiary-container": "#b2afa5",
+                      "surface-container-low": "#fbf2ed",
+                      "tertiary-fixed-dim": "#cac6bb",
+                      "on-background": "#1e1b18"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "margin-desktop": "64px",
+                      "base": "8px",
+                      "container-max": "1280px",
+                      "margin-mobile": "20px"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "headline-xl": [
+                              "Playfair Display"
+                      ],
+                      "body-lg": [
+                              "Montserrat"
+                      ],
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-md": [
+                              "Montserrat"
+                      ],
+                      "label-sm": [
+                              "Montserrat"
+                      ],
+                      "body-md": [
+                              "Montserrat"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .spice-shadow {
+            box-shadow: 0 10px 25px -5px rgba(139, 0, 0, 0.05), 0 8px 10px -6px rgba(139, 0, 0, 0.01);
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+<a href="#" class="flex items-center gap-4 hover:opacity-90 transition-opacity">
+<img src="https://lh3.googleusercontent.com/aida/AP1WRLuafmiFm_Yv1Lekl_GVx-DMKPIoZmQLYY2H6LMwqVsUj2Pvt037PzsK3htCMqrdWERxy1HX4ybWAP0_NGKPwl_bUaITAklPHWsFma0zj_e525YzWHlD7RF5GxkygF_pFWwCONr98Ot_CR7FfaA7K6yEtKfaXp8t3x62uUplaShTHdxncQ91Se34Nreft6BvxajfqAXUYID6DDxpykOkAozDjKawEfj6_Vpu-kSSjhZIawqZGCTkweqCghs" class="h-14 w-14 object-contain" alt="BK Masala Udyog Logo">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK Masala Udyog</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure &amp; Authentic Indian Spices</span>
+</div>
+</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Home</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">About Us</a>
+<div class="group relative">
+<button class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">
+                        Products <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<div class="absolute top-full left-0 mt-2 w-48 bg-surface-container-lowest shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-surface-variant/30">
+<a href="#" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">All Products</a>
+<a href="#" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Grounded Spices</a>
+<a href="#" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Blended Masalas</a>
+<a href="#" class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low">Whole Spices</a>
+</div>
+</div>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Ingredients</a>
+<a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300">Customize</a>
+<a href="#" class="font-label-md text-label-md text-primary border-b-2 border-primary pb-1">Contact Us</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+</button>
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative py-24 md:py-32 overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20 object-center" data-alt="A highly detailed, cinematic overhead shot of vibrant Indian spices like turmeric, red chili powder, and star anise artfully arranged on an ancient wooden table. Warm, inviting natural light spills across the scene, highlighting the rich textures and deep reds, golds, and earth tones characteristic of the Neo-Traditionalist spice brand aesthetic. The mood is authentic, premium, and evocative of culinary heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAenOrf_fC3Ja3ghS9XqYidX8LqGBSp0Jx5pnQO172ss5QcHkUbOQeJD-Vvx7foNIybWwSdr9gat3FqNH2C2VE669EJ39HNe_3BZ_g2APzpzlaInzdpVu8kEE9O3U98rlk7z3h9LVCja3XLgWDmNBMrKstoigc0l7ap1ebhbAjMhe6RLkHAI5gPxA8EWdIm8RzB3Ufkru7cxonZxx8CoIK9ESjzaiRJm5N3K3Fou6DSgaWGpkXgHsQ2">
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-primary mb-6">Partner in Culinary Excellence</h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto text-on-surface-variant mb-10">
+                    Elevate your offerings with BK Masala Udyog's premium, heritage-sourced spices. We provide bespoke bulk solutions for restaurants, distributors, and culinary enterprises committed to uncompromising quality.
+                </p>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-on-primary-fixed-variant transition-colors shadow-sm" href="#inquiry-form">
+                    Request Wholesale Pricing
+                </a>
+</div>
+</section>
+<!-- Benefits Section (Bento Grid) -->
+<section class="py-20 bg-background">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Why Partner With Us</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Our commitment to purity and tradition ensures your business delivers the authentic flavors your customers expect.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg spice-shadow border border-outline-variant">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h3 class="font-headline-md text-[20px] font-semibold text-primary mb-3">Uncompromising Quality</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Every batch undergoes rigorous quality control, ensuring consistent flavor profiles, vivid colors, and aromatic intensity essential for high-end culinary use.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg spice-shadow border border-outline-variant">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+</div>
+<h3 class="font-headline-md text-[20px] font-semibold text-primary mb-3">Farm-to-Table Sourcing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We maintain direct relationships with heritage farmers across India, ensuring sustainable practices and the freshest harvests directly to your kitchen.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-lg spice-shadow border border-outline-variant">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<h3 class="font-headline-md text-[20px] font-semibold text-primary mb-3">Tailored Partnerships</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Benefit from competitive wholesale pricing, flexible volume requirements, and dedicated account management designed to scale with your business needs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section class="py-24 bg-surface-container-low relative" id="inquiry-form">
+<div class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="bg-surface-container-lowest rounded-xl spice-shadow border border-outline-variant overflow-hidden">
+<div class="bg-primary p-8 md:p-12 text-center">
+<h2 class="font-headline-md text-headline-md text-on-primary mb-2">Wholesale Inquiry Form</h2>
+<p class="font-body-md text-body-md text-primary-fixed-dim">Complete the details below, and our commercial team will contact you within 24 hours.</p>
+</div>
+<form class="p-8 md:p-12 space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Business Name -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="companyName">Business Name *</label>
+<input class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="companyName" placeholder="e.g., Heritage Dining Co." type="text">
+</div>
+<!-- Contact Person -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contactPerson">Contact Person *</label>
+<input class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="contactPerson" placeholder="Full Name" type="text">
+</div>
+<!-- Email -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email Address *</label>
+<input class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="email" placeholder="contact@business.com" type="email">
+</div>
+<!-- Phone -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="phone">Phone Number</label>
+<input class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="phone" placeholder="+1 (555) 000-0000" type="tel">
+</div>
+</div>
+<hr class="border-outline-variant">
+<div class="space-y-6">
+<h3 class="font-headline-md text-[20px] font-semibold text-primary">Order Requirements</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Business Type -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="businessType">Business Type</label>
+<select class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="businessType">
+<option>Restaurant / Cafe</option>
+<option>Distributor</option>
+<option>Retailer</option>
+<option>Manufacturer</option>
+<option>Other</option>
+</select>
+</div>
+<!-- Estimated Volume -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="volume">Estimated Monthly Volume</label>
+<select class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="volume">
+<option>Less than 50 kg</option>
+<option>50 kg - 200 kg</option>
+<option>200 kg - 500 kg</option>
+<option>500 kg+</option>
+</select>
+</div>
+</div>
+<!-- Spice Interests -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-3">Products of Interest</label>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<label class="flex items-center space-x-3 group cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox">
+<span class="font-body-md text-sm text-on-surface-variant group-hover:text-primary transition-colors">Whole Spices</span>
+</label>
+<label class="flex items-center space-x-3 group cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox">
+<span class="font-body-md text-sm text-on-surface-variant group-hover:text-primary transition-colors">Grounded Spices</span>
+</label>
+<label class="flex items-center space-x-3 group cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox">
+<span class="font-body-md text-sm text-on-surface-variant group-hover:text-primary transition-colors">Blended Masalas</span>
+</label>
+<label class="flex items-center space-x-3 group cursor-pointer">
+<input class="form-checkbox h-5 w-5 text-primary border-outline-variant rounded focus:ring-primary" type="checkbox">
+<span class="font-body-md text-sm text-on-surface-variant group-hover:text-primary transition-colors">Custom Blends</span>
+</label>
+</div>
+</div>
+<!-- Additional Notes -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="notes">Additional Details</label>
+<textarea class="w-full bg-surface border-outline-variant rounded-DEFAULT focus:border-secondary-fixed focus:ring-1 focus:ring-secondary-fixed text-on-surface py-3 px-4 font-body-md text-body-md transition-colors" id="notes" placeholder="Tell us more about your specific needs..." rows="4"></textarea>
+</div>
+</div>
+<div class="pt-6">
+<button class="w-full py-4 bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-on-primary-fixed-variant transition-colors shadow-sm" type="submit">
+                                Submit Inquiry
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-inverse-surface w-full mt-auto border-t border-outline-variant dark:border-outline transition-opacity opacity-90 hover:opacity-100">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-desktop py-12">
+<!-- Brand -->
+<div class="col-span-1 md:col-span-1 flex flex-col space-y-4">
+<span class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim">BK Masala Udyog</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">© 2024 BK Masala Udyog. Crafted for Culinary Excellence.</p>
+</div>
+<!-- Links Spacer -->
+<div class="hidden md:block col-span-1"></div>
+<!-- Links -->
+<div class="col-span-1 md:col-span-2 flex flex-wrap gap-x-8 gap-y-4 md:justify-end items-center">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline decoration-primary dark:decoration-primary-fixed underline-offset-4" href="Policies & Information Hub.html">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline decoration-primary dark:decoration-primary-fixed underline-offset-4" href="Policies & Information Hub.html">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed hover:underline decoration-primary dark:decoration-primary-fixed underline-offset-4" href="Policies & Information Hub.html">Shipping Info</a>
+<a class="font-body-md text-body-md text-primary dark:text-secondary-fixed hover:underline decoration-primary dark:decoration-primary-fixed underline-offset-4" href="Wholesale Inquiries.html">Wholesale</a>
+</div>
+</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const form = document.querySelector('form#inquiry-form, form, #wholesaleForm');
+    if (!form) return;
+
+    const submitBtn = form.querySelector('[type="submit"]');
+    if (submitBtn) submitBtn.id = 'wholesaleSubmitBtn';
+
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('wholesaleSubmitBtn');
+        const origText = btn ? btn.textContent : '';
+        if (btn) { btn.disabled = true; btn.textContent = 'Submitting...'; }
+
+        try {
+            // Gather form data
+            const formData = {};
+            form.querySelectorAll('input, textarea, select').forEach(input => {
+                if (input.name || input.id) {
+                    formData[input.name || input.id] = input.value;
+                }
+            });
+
+            const result = await window.bkWholesale.submitInquiry(formData);
+            if (result.success) {
+                form.innerHTML = `
+                    <div class="text-center py-12">
+                        <span class="material-symbols-outlined text-6xl text-secondary mb-4 block">check_circle</span>
+                        <h3 class="font-headline-md text-primary text-2xl mb-2">Inquiry Submitted!</h3>
+                        <p class="text-on-surface-variant">Thank you for your interest. Our wholesale team will contact you within 24-48 hours.</p>
+                        <a href="home.html" class="mt-6 inline-block px-6 py-3 bg-primary text-white rounded hover:bg-primary-container">Back to Home</a>
+                    </div>
+                `;
+            }
+        } catch(err) {
+            if (btn) { btn.disabled = false; btn.textContent = origText; }
+            alert('Something went wrong. Please try again.');
+        }
+    });
+});
+</script>
+</body></html>

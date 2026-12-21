@@ -1,0 +1,1095 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Customize Your Masala | BK Masala Udyog</title>
+<meta content="Design your own custom masala blend with BK Masala Udyog. Choose from premium ingredients, set your spice level, and get it handcrafted." name="description">
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Scripts -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fff8f5",
+                        "surface-container-low": "#fbf2ed",
+                        "secondary-fixed": "#ffe088",
+                        "outline": "#8e706b",
+                        "primary": "#610000",
+                        "secondary": "#735c00",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e9e1dc",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#8b0000",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-primary-container": "#ff907f",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "inverse-primary": "#ffb4a8",
+                        "on-tertiary-fixed-variant": "#48473e",
+                        "primary-fixed": "#ffdad4",
+                        "error": "#ba1a1a",
+                        "background": "#fff8f5",
+                        "surface-tint": "#b52619",
+                        "tertiary-container": "#44433b",
+                        "on-surface": "#1e1b18",
+                        "surface-dim": "#e1d8d4",
+                        "surface": "#fff8f5",
+                        "on-tertiary-container": "#b2afa5",
+                        "surface-container-highest": "#e9e1dc",
+                        "tertiary-fixed-dim": "#cac6bb",
+                        "on-tertiary": "#ffffff",
+                        "inverse-surface": "#34302c",
+                        "on-secondary-container": "#745c00",
+                        "secondary-container": "#fed65b",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#410000",
+                        "outline-variant": "#e3beb8",
+                        "on-background": "#1e1b18",
+                        "on-surface-variant": "#5a403c",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-error-container": "#93000a",
+                        "surface-container": "#f5ece7",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#efe6e2",
+                        "tertiary": "#2e2d25",
+                        "tertiary-fixed": "#e6e2d7",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-secondary-fixed": "#241a00",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#f8efea",
+                        "on-tertiary-fixed": "#1c1c15",
+                        "brand-maroon": "#800000",
+                        "brand-orange": "#FF6A00",
+                        "brand-gold": "#D4AF37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "xxl": "1.25rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-xl": ["Playfair Display"],
+                        "label-sm": ["Montserrat"],
+                        "body-lg": ["Montserrat"],
+                        "label-md": ["Montserrat"],
+                        "headline-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .spice-glow {
+            box-shadow: 0px 4px 20px rgba(139, 0, 0, 0.05);
+        }
+        .form-card {
+            background: white;
+            border-radius: 1.25rem;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(227, 190, 184, 0.3);
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #D4AF37 !important;
+            ring: 0 !important;
+            box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.1) !important;
+        }
+        .custom-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #800000;
+            cursor: pointer;
+            border-radius: 50%;
+            border: 3px solid #D4AF37;
+        }
+        .checkbox-card:has(input:checked) {
+            border-color: #800000;
+            background-color: #FFF8F5;
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .fade-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Step styles */
+        .step-content {
+            display: none;
+        }
+        .step-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Hide scrollbar for ingredient slider */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+        .ingredient-slider-item {
+            scroll-snap-align: start;
+        }
+    </style>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/ingredients.js"></script>
+    <script src="js/blends.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/wholesale.js"></script>
+    <script src="js/main.js"></script>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-brand-maroon/20 selection:text-brand-maroon">
+<!-- TopNavBar -->
+<header class="bg-surface/95 dark:bg-surface-container-highest/95 docked full-width top-0 sticky z-50 shadow-[0px_2px_15px_rgba(139,0,0,0.05)] h-20 transition-all duration-300 backdrop-blur-md" id="top-nav">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-4 cursor-pointer hover:opacity-80 transition-opacity" href="home.html">
+<img alt="BK Masala Udyog Logo" class="h-14 w-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7OtMdvGx-PDSNKbh8FQ5ZD0ZCR56s_4hGkoAILKjWcnW0glPf3oe4izFmhZj7IZK1Nz6RrwkJFHha1syZpP7yp6VcZ-agmYTo6bM-lmYWUzeVRvpGEcKQK-1JGeKxvzDIwb_bke6YMSIk3dHHoLwc46Zok0FgeALrH_w-Pd6ru9RR3ZZHVysMIkHl0v0hI8sIFzbOXoVr5H7A5t5X0gf-mpB8RR0zoYyxA8ZUTOzGoy1-sW_F1HrMLvSCKMExRz-NykC9T_1P8Q">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md font-bold text-primary leading-tight">BK Masala Udyog</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant italic tracking-wide">Pure &amp; Authentic Indian Spices</span>
+</div>
+</a>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="home.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="about us.html">About Us</a>
+<div class="group relative">
+<a class="flex items-center gap-1 font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="product.html">
+                        Products <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</a>
+<div class="absolute top-full left-0 mt-2 w-48 bg-surface-container-lowest shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 border border-surface-variant/30">
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">All Products</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Grounded Spices</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Blended Masalas</a>
+<a class="block px-4 py-3 font-label-md text-on-surface hover:bg-surface-container-low cursor-pointer" href="product.html">Whole Spices</a>
+</div>
+</div>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="Ingredients.html">Ingredients</a>
+<a class="font-label-md text-label-md text-primary font-bold transition-all duration-300 cursor-pointer" href="home.html">Customize</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300 cursor-pointer" href="contact us.html">Contact Us</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 cursor-pointer">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all duration-300 active:scale-95 relative cursor-pointer">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+</button>
+<button class="md:hidden text-on-surface-variant cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Hero Banner -->
+<header class="relative h-[300px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCz7ZjZaMPpLvW9sNUXSrxlHM_72qth5fWKaTmtze1eB1CVx8RdS6iCzF2s0qBEf9AUfUzCnVojVq-63g_xa1crtYXaykssOvyBiHQ259kivv0O94QKak9aG33ktd42Uk1jR_semDoA9v7DGpEeFaMDi38gPNShMX4u4h2M58wYXT7tRCC2rZ5zG-ZVfVEN0FYJ3JLmE8pugRtnr5Mx_ZRt4Z58CJSZe_REl66QvPDLvjgjCMozEWosQW-4zAUkVxnv3LkYl1jwFLg')"></div>
+<div class="relative z-20 text-center px-4 max-w-3xl">
+<h1 class="font-headline-xl text-headline-xl text-white mb-4">Create Your Own Masala</h1>
+<p class="font-body-lg text-body-lg text-white/90">Experience the art of custom blending.</p>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-12">
+<!-- Progress Indicator -->
+<div class="mb-12">
+<div class="flex justify-between items-center relative z-10">
+<div class="absolute left-0 top-1/2 -translate-y-1/2 w-full h-1 bg-surface-variant -z-10 rounded-full">
+<div class="h-full bg-brand-maroon transition-all duration-500 rounded-full" id="progress-bar" style="width: 25%;"></div>
+</div>
+<!-- Step 1 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer" onclick="goToStep(1)">
+<div class="w-10 h-10 rounded-full bg-brand-maroon text-white flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm" id="step-dot-1">1</div>
+<span class="font-label-sm font-semibold text-on-surface whitespace-nowrap hidden sm:block">Your Info</span>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer" onclick="goToStep(2)">
+<div class="w-10 h-10 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm" id="step-dot-2">2</div>
+<span class="font-label-sm font-semibold text-on-surface-variant whitespace-nowrap hidden sm:block">Select Base</span>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer" onclick="goToStep(3)">
+<div class="w-10 h-10 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm" id="step-dot-3">3</div>
+<span class="font-label-sm font-semibold text-on-surface-variant whitespace-nowrap hidden sm:block">Ingredients</span>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer" onclick="goToStep(4)">
+<div class="w-10 h-10 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm" id="step-dot-4">4</div>
+<span class="font-label-sm font-semibold text-on-surface-variant whitespace-nowrap hidden sm:block">Refine &amp; Finish</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row gap-12">
+<!-- Left Column: Form Wizard -->
+<div class="lg:w-[70%] relative">
+<!-- Step 1: Customer Info -->
+<section class="step-content form-card spice-glow active" id="step-1">
+<div class="flex items-center gap-3 mb-8">
+<h2 class="font-headline-md text-headline-md text-brand-maroon">Step 1: Your Information</h2>
+</div>
+<form id="step-1-form" onsubmit="event.preventDefault(); if(this.checkValidity()) navigateStep(1); else this.reportValidity();" class="grid grid-cols-1 md:grid-cols-2 gap-6"><div class="space-y-2"><label class="font-label-md text-label-md text-on-surface-variant">Full Name</label><input class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" placeholder="John Doe" type="text" required=""></div><div class="space-y-2"><label class="font-label-md text-label-md text-on-surface-variant">Phone Number</label><input class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" placeholder="+91 98765 43210" type="tel" required=""></div><div class="space-y-2"><label class="font-label-md text-label-md text-on-surface-variant">Email Address</label><input class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" placeholder="john@example.com" type="email" required=""></div><div class="space-y-2"><label class="font-label-md text-label-md text-on-surface-variant">City</label><input class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" placeholder="Mumbai" type="text" required=""></div><div class="md:col-span-2 space-y-2"><label class="font-label-md text-label-md text-on-surface-variant">Shipping Address</label><textarea class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" placeholder="Apartment, Street, Landmark..." rows="3" required=""></textarea></div><button type="submit" id="hidden-submit" class="hidden"></button></form>
+</section>
+<!-- Step 2: Masala Type -->
+<section class="step-content form-card spice-glow" id="step-2">
+<div class="flex items-center gap-3 mb-8">
+<h2 class="font-headline-md text-headline-md text-brand-maroon">Step 2: Select Base Masala</h2>
+</div>
+<div class="flex overflow-x-auto gap-4 pb-4 scroll-smooth no-scrollbar snap-x">
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input checked="" class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Garam Masala')" type="radio" value="Garam Masala">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Garam Masala" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsg4K5nQ3xJcpf2Uqdp_aiYxsQcy3h4lvUgRl1ImCsCCMYo1YbhCK1_P2K0ufrmZSEWLzbuz1bt4ZQGc6nL3n0eZUIslvK9I9oYRTlSLPtS917e0-63ER-zB_KbQEsFLB32r_4R-Rxs_NFGZ6HHWE7tg_NiaShH-HYB0-Waxua058mwp-RhENC5E3y46xTO30JkY-5qnDAWia0icFWuMsOXe4f3nqTbelgClKfjzwx7z15G6YnTIdstWYA">
+</div>
+<span class="font-label-sm text-[11px] block">Garam Masala</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Biryani Masala')" type="radio" value="Biryani Masala">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Biryani Masala" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtw4yZz1I0icDuGSjEhiiPkQ3XZ14gwpljWRcQdT4BxWDWAlKjnVfj1RGXeUO3WvU113gbnURDC1UXy9e3-jMOJJfQVdRAOmSrRYzfnA_J5AL83B3YRpC33iMZCARueftraUaVA5xM48Jailou8gdhhAHL61PfBCp2Wsnz3TjH3QyR5melkBE2qOfqr_rIvN0LQj4nAUI_ZaAznCt7XWzRzHTeD7dlyk2rFbTWDhlaOUaTkMJ_ggJ_SZqo">
+</div>
+<span class="font-label-sm text-[11px] block">Biryani Masala</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Meat Masala')" type="radio" value="Meat Masala">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Meat Masala" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsaCcT5rAhaqtRjG1asuaQjFKd26GhJvW3zdI93N0_7h8YujezN27sf0sjW-fBAyoY_n5fzaT2t4BSC6ljjjbPOc0V2xYx-sgEKpShSF1x8dcoqPu1AYWguqGOVhWf5k1R80vhua2V-sMQN4WT4jrWV862iy2knjb3kWwf5gYC-8sWhiIKWq_eSGx0ZTQKnHR08fJ_TieVqPnH-uzdX_nX3kE1WsviF14pmWrNeJ6FVRXh2co1wXmq1RA">
+</div>
+<span class="font-label-sm text-[11px] block">Meat Masala</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Chicken Masala')" type="radio" value="Chicken Masala">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Chicken Masala" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLu9KDdvEpLQlCu93mXhntDV8IzOY16IBCHs0JzGoW14AA_jWCdQKbqoZlv5gha3sL-G2YL_oyRV-wQKf4axzCMf3Yt6uQyhFlx96hU4z2qqfvE-l-sB1-YRVO857tPCQRJr6AVhjWDHqBZsoXaLj4iB1EIZxqckm84DT_K1_WYS6rvSPeYuzYthhJzeCIF7ir58ZA2pl2pZIGhIQoVT9jYSWVFR3zUGczTLDlZP6jkI9lAxFG4ENvgaKcI">
+</div>
+<span class="font-label-sm text-[11px] block">Chicken Masala</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Red Chilli')" type="radio" value="Red Chilli">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Red Chilli" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLubfmNBZAoBtEVHDqo-TUgP0_Cg0zzzSAKZv_PUjYH1WDMLyGH6urGgoH2QP22drW_V2rQJeB-YFVg4B2VKQooreYMI-4NnGz7yV9MARQfXgOVb94dHVB286THwfQMjFPfsn4ZSaPXtwBkVYV-L6yCtbG4BKcyg1IA6vUM-NHx9YZDyKDyRj4n5MxVjkleVg0nsRh0fGNqlNx8_sm6rxOzhA5FX6NnvlAkRzBtTUqgz_c3u7E9WNxMFLoI">
+</div>
+<span class="font-label-sm text-[11px] block">Red Chilli</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Turmeric')" type="radio" value="Turmeric">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Turmeric" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuLK2jCuEepVcwhoAYbHjoPYTMpVMjWQuCyNE-HaLTKcilPtsd8RXqCM9DBcO-Jig-N-EUCjoyu0zFRYuN_MICP4ib8mrCH4xVIvimRJFqGX-DCzBR5OKe4Z5bjp1RELga-4cYzC7qLkSbNLfFNRVjdPJD15_nT1bqw5loMrFukJYqmQ-Pq4Va9H_YHEF3fY4q0k6NlrfKTSxI-Rm5TOYlXceuhYyMd23VdfQhlKIkEXDhqWQclzO7Osw">
+</div>
+<span class="font-label-sm text-[11px] block">Turmeric</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Coriander')" type="radio" value="Coriander">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Coriander" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvp71gyc45jjsreq3tfrkn6htyWpPfJaga6YGMp8lPDFvkUMGoRvVYpkoYtPlt4_7zn4nLk6BaWAZchVWdyYU-K71P0WRQBD-CUUGfxn8LyVQb7b0RB2jOYBe0KHGHfKhQbYKXr25CuF5Tegxikmh0azmK3yB-_OV1edaQRtHaz92Iu1cf1hQ9LAtCVuHwOoeUe-IsY8yFHS1Cif6Y7I9g9E3tcFok9d7-_CUw43dkCvVYFsIDwCr0huYk">
+</div>
+<span class="font-label-sm text-[11px] block">Coriander</span>
+</div>
+</label>
+<label class="relative group cursor-pointer flex-shrink-0 w-32 snap-start">
+<input class="peer sr-only" name="masala_type" onchange="updateSummary('base', 'Cumin')" type="radio" value="Cumin">
+<div class="p-4 border-2 border-transparent rounded-xxl text-center peer-checked:border-brand-maroon peer-checked:bg-brand-maroon/5 group-hover:bg-surface-container-low transition-all">
+<div class="w-16 h-16 mx-auto mb-3 rounded-full overflow-hidden shadow-inner bg-surface-variant">
+<img alt="Cumin" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsg4K5nQ3xJcpf2Uqdp_aiYxsQcy3h4lvUgRl1ImCsCCMYo1YbhCK1_P2K0ufrmZSEWLzbuz1bt4ZQGc6nL3n0eZUIslvK9I9oYRTlSLPtS917e0-63ER-zB_KbQEsFLB32r_4R-Rxs_NFGZ6HHWE7tg_NiaShH-HYB0-Waxua058mwp-RhENC5E3y46xTO30JkY-5qnDAWia0icFWuMsOXe4f3nqTbelgClKfjzwx7z15G6YnTIdstWYA">
+</div>
+<span class="font-label-sm text-[11px] block">Cumin</span>
+</div>
+</label>
+</div>
+</section>
+<!-- Step 3: Ingredients Slider -->
+<section class="step-content form-card spice-glow" id="step-3">
+<div class="flex items-center gap-3 mb-8">
+<h2 class="font-headline-md text-headline-md text-brand-maroon">Step 3: Choose Your Ingredients</h2>
+</div>
+<div class="relative group">
+<div class="flex overflow-x-auto gap-6 pb-6 scroll-smooth no-scrollbar snap-x snap-mandatory" id="ingredients-slider">
+<!-- Turmeric -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Turmeric')" type="checkbox" value="Turmeric">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Turmeric" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLttTCjgYjvyG9yjJaNR2vrodH2wt3U3Mn6hcPEgb4Fj9Dgrn6xT803nVuB_RSOtNNPrvxcckAyP6yigX-rixz7zoxLNrMd6Uafk1qzmufrtQsYZkuOoDTF3YzLk0V4tMew_7H2TcHzb09ibaF2djjjEmcYlTtYx8pPcm4CLGnJjy-WRVKf40Np_tlqFmOpOy5swjmK_PIVkdSuhPV4_C3d3OX5OmwD9NqJjQPYJ_fw9oUJQOAqLAbEbZaM">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Turmeric</span>
+</div>
+</div>
+</label>
+<!-- Red Chilli -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Red Chilli')" type="checkbox" value="Red Chilli">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Red Chilli" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLto5fElvm4P3MgyQbHFKr3mBbeI8jK_nuxHR2Nn62Up2vLcNQkb5jcKEXaZMQYYRqaWrKIS4qWBSTD5IGE4RSOA_bc9ozdXQrC6eIeGaNmVTYvbxZrhR6pLuoEMeaZ3sLblYX8_-_votxcw51nS0Rs85sOd9oRinTbulkqLaHkjXI0Q38lXwJFE7ru4IhNC0S7mrXZ2tpuZBSGHXlESglaYUef1lNgxIEAWq4MkUPgBP7BAJNqeUSnnkyU">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Red Chilli</span>
+</div>
+</div>
+</label>
+<!-- Coriander Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Coriander Seeds')" type="checkbox" value="Coriander Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Coriander Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvBcHtOafwBG7LLLw8PhofW7kSs3P6a2uRuzB-tTakKxlaethLnysJZgbrQ7Fn83t8fGahXZY9qgVXCjufRLvGQHOEW2D0TrcYE4HFmPRtS1GIiuvl0rXiug80Vn-CzOum_SwDiqpdwa7wwojv-ZDUDs3pd3IUEyiv6KCnzcAiFqx_zYvj8EPCTdfK0aXczwG5UWBXuaRqICdXSm8tZL8WebZsHGIOOjWWFBd6Ek-cecp2idRTUoZ3y7Fs">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Coriander Seeds</span>
+</div>
+</div>
+</label>
+<!-- Cumin Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Cumin Seeds')" type="checkbox" value="Cumin Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Cumin Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLu4m2BUTVa54JErX_b9IoQvXMwBYLAsd6uCJWQ4EcQH2hgxeeg8nIaabEWpEifPpTwJ0e6kipwJJ8BK5D9vqxwQeCFgxcd7ghjRGKYIDJVF5KZ0eiKf96yH7pyeS_A9qlCdzCus-HIkKJwgKVDgZjm4shurSoRYvLY61DCkExkTAHqgKRbVeGaEbP_HboX6bIDIdn6aPf_I84rIM1t1SrbhGGvHYLMb_Z3v4BMYzptRuFuWPtuqK4RU_l0">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Cumin Seeds</span>
+</div>
+</div>
+</label>
+<!-- Black Pepper -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Black Pepper')" type="checkbox" value="Black Pepper">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Black Pepper" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLsvLlCGKaY9ZnHj2uS_1fkePZlnNfnaLYwmyE1LXGywCW4mTct9JNHbUESatPaJJ_dCQzijHg-aS3lCmo5AagBlUSOUXdN6WiG880UU-OoOSCoC401PJspzaY9T8URsYSlZ9W64w0PfgoNC8mxxY0qms1uewfBWfP_Xi2aUlQUvplNrYNMwTALtErnHBt747CbMLY8mhmurPVe3ndAkx9XsyrT-Ee1I1CM5s_YZhukec8G7SInLDgCtRQ">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Black Pepper</span>
+</div>
+</div>
+</label>
+<!-- Cloves -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Cloves')" type="checkbox" value="Cloves">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Cloves" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLsLSES4n0Y_33Uihv0YS6-dxmzIsZGkHmN1iFiWU1Gf5Vr0PxC4yH4ML5ZeOcCdgl7j15GybMzP4UvISTdne83pPRalEmFT_e2H7U--0PgwX658yguo4X8ZpkK-J-_aSBuaRub1jqZMfdlpFzhPUiK-h6nLb3GwE4C2z288SmqsdkXcgbAmX3eWGaEehK_0SVeMTLdeR5F5G-dPbms45vBOjNRFRMIC5-SV7U6C30gSUpZ0kN674Cp5i2k">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Cloves</span>
+</div>
+</div>
+</label>
+<!-- Cinnamon -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Cinnamon')" type="checkbox" value="Cinnamon">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Cinnamon" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLuy4lMd6mO3btIEdBKTX-p9UK47ocf7RqxU0z9Dy_O_DNAQMc6B-AUl7gOmna3yunMLKTdaxybvXSWMcCkpnGd0RBjVNU_6QZjBXgAaI4WV1g-wfb3g31CxNel1GnpESTb-Px4qA9EfcWuBXSS3INVfFSVdiUr2WXWJRdqiYhlsnO-ydsay3Ai-fFk6rnTwn8HxPJyda0tgZsP8zjFdiheeDFh190UZG8SrLEy6yhKXDRpW3E7FhpPfrg">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Cinnamon</span>
+</div>
+</div>
+</label>
+<!-- Cardamom -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Cardamom')" type="checkbox" value="Cardamom">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Cardamom" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLulNfEQ90aXbC-jXxVTI4OpdJAt6FkGZbyPWBiezI6RugTf_nlPbOIVTewAW45gB5iM14x2zrLuAOZg43jcKEG7_r7iN10j1YSXHivUwdQ4i8L3GQLG_khJgrt0VLoiry99emSvD9OFQ7b3Jw1K1-b7W5JMy9Io2PW1surP5L2Jti262OIStxDw_CDt8wFze5kLdAgkFjxCkk9tpO5Lz0W8797lssSGENjTdU4OVrA8JPXLOKj65Irkv7s">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Cardamom</span>
+</div>
+</div>
+</label>
+<!-- Bay Leaf -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Bay Leaf')" type="checkbox" value="Bay Leaf">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Bay Leaf" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLt-3N2m8u9np9pWumUEJJNm5zJQuosEGaz6Lsz0nOJR1vylcALFc5m_s1NTcE4BPGB120ZLPbLr2vpyf6Q2oMjYCzfuCLMIZcn5P6iY71wg3OwTgs-GjGILoSgUhSU7R6o9qoPLRX1bTMEeHHKnoKchmWJMwbEnzRzulArIiTjAVZeHsfBPBsm7naambqPMFXoFK6vK4XQeZvMedmlX_lw_cLx3NNO2UHEmRF6zHZtgw4DsI_tcC61eCnU">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Bay Leaf</span>
+</div>
+</div>
+</label>
+<!-- Nutmeg -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Nutmeg')" type="checkbox" value="Nutmeg">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Nutmeg" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLudGFdB59Dh_bVyRx1qen8FAmK72E3vsQA5YuChzp88YRSBgYw76IH92ULkeA3FMa9sz6BirQqe6AgTJIZf4L9js9slWmcE5G3qN7yVYR1zd2zwQtiuZRlne5LzZaltFNkzVs00d4OVFHEq2O8P0x50y0te6AWUW1MvdI03R2WbyQCesWnmEQqlWVgaGuebOngR33Gn8TLNDyLhhv4U0Qiwm59EvjWY0dsxFMWrQfDjwdrCke_Kdeg7RQ">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Nutmeg</span>
+</div>
+</div>
+</label>
+<!-- Mace -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Mace')" type="checkbox" value="Mace">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Mace" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLviL1Q3hxC8P8hs-7APVOWvsyPgY14J-wjfkDBZbj7AiyF3GsA08e8IHroXHl6jC_K-Uc9RldEKYFvtVyi8ptM5YmW76f9AQGK4iv8DH-CGy9ju_6bd_qs0qhIl03zKbt7RjVDi01Z5RlsrPm0KPoyVOOrHCZ5z10-xns34kam1gbdWajgtMZBGkdGOB3o42NTdvHC87LdpdxHmvn-fnfYyWG5s4-m9XiQxf2DQnrIzBDdu9sG1ow0xN70">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Mace</span>
+</div>
+</div>
+</label>
+<!-- Star Anise -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Star Anise')" type="checkbox" value="Star Anise">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Star Anise" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvSl6dWDXXUTUpXxmx4ByjoNxuea460-ArjlG7A0WWxAeFMjKu0eStF8NDYO7iVt8mTZmCdt8REP7H3x-a9ofCsXi0IQRCnMONG0vGW40KgrGFc2gQhq9MBuQ0hoIe7YmzN5od4NESykNEXxA7_dpdKH9CXcn45DPtEpaii9H2UaAR26Iv2B71LvZgicmINzvmY6b4j1I7l5SIsxQTE2ejGgsxGFJ-rdKIUM-Vz-CtzzrYtnj6TuZ_XXQ">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Star Anise</span>
+</div>
+</div>
+</label>
+<!-- Asafoetida -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Asafoetida')" type="checkbox" value="Asafoetida">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Asafoetida" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvpF_jHWup0T9J83FQzF9642QHZuZiz92sLUzrapSythkimasCtyO_oogNDuynv8mb4f2irGPSE1p7oy30xFwTgtKyLonxsFHjZNyS3MINouPFINUFKEi1eGyGOFNpyARWjZhhrxIoZeJSbdPFZsZMRGG4XyoKOImeN2G7BU1ZRon5uHxkXqM2Zv_AkAPz_nWw4zau4IhTbPFMHVfFKvgdQB2SVz0ve5AfhCSniZdRLM7DN2_RBbLZXcg">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Asafoetida</span>
+</div>
+</div>
+</label>
+<!-- Mustard Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Mustard Seeds')" type="checkbox" value="Mustard Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Mustard Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLtATSTtKD5dVpSXd3vZt6FrnyyVCci8ZeuzYzzZsTjbkxIS6OeXukPMoRL3iGEfyWXXRnSfbUD4yz6lTV0b7M8yYlK7j2AaoUwbKToTueKKa74wXjhIJGv1PWLe5u-5_ry4L6Xua0Ffsq3EEJ4xl-BQUZoYP82t4nhpcHOCiy1EBGjiQglE90UaM-NI_eU2cUx2_AmjsPG7yH5HoztMIvkpC0Ri08GTw1NPnrXmvIt0fZffEgrSIi4vp98">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Mustard Seeds</span>
+</div>
+</div>
+</label>
+<!-- Fenugreek Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Fenugreek Seeds')" type="checkbox" value="Fenugreek Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Fenugreek Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLv-hC5DleMV5GDHvq57bWhrafiauKRVTKaJxoHwEx1j4GJfdFEBpH7YmYsPQhptn3XvSgTXsT0x-5HtF56t91nK46EpbemQj8TIOwfsRH1K1MTRxVmPZNx36d4p5z6ZNQG7elDPe2divK_4Z1ucnrCcfuN7Ts9yk-hkgXF-APTz-__9WVZ8hxkMrhxbi4AfvvR9QjgoQAaR-F4jb4C5G48xG9of-JHqO1ogfYetSiMBu0-OQqruRj3zcv4">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Fenugreek Seeds</span>
+</div>
+</div>
+</label>
+<!-- Fennel Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Fennel Seeds')" type="checkbox" value="Fennel Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Fennel Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvD7S9m_in31wr6JyT9InFTVnnoG-HBKPgqCyrZFYKbETw62Q_ZjwdGU4m76_5wSoCQ5YdDmAokVCiDl0KIkPFbdcq0QnSuueHqu3clJ5PkUAsYOHgd2SRR4z85uT4_G7uOpO6q7jCZMkwK-C1nb-e6uaaYWaaDVZXTuFeuYsb7jbxKl1fSlpLmc-iqw20trvyGsUqGssuCJJi1FLW-AMX2WZoLYAUhp7OOUFoNCdunUdCthFjl3Zj99aM">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Fennel Seeds</span>
+</div>
+</div>
+</label>
+<!-- Dry Ginger -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Dry Ginger')" type="checkbox" value="Dry Ginger">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Dry Ginger" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLv6ALWLkIUqvp1n2pjDXgJFUw6NbvDBMOYwOuF9yIfrqt-gs3jmH7F7scLyxSwK8KPm2SbCQ78Jndc3Pytx3g35MeK2tMtBq9X3qjuTbUTsbq7TpSq5gCXWaHqLfxYi40W-xirPTh38TGbEvJgtCIRuXY7Bc0DyB9ButLMAyakao8T5eUINY2f8RZX_k56foO5s9D8Jt7xJfjinrE5QFm1N01Pix7bL2Q_10d0daDixqhktbIUYRqCJAA">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Dry Ginger</span>
+</div>
+</div>
+</label>
+<!-- Carom Seeds -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Carom Seeds')" type="checkbox" value="Carom Seeds">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Carom Seeds" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLvzQ5l8FhSPdKuJVGcPUm0QhP6ouE04om33FWE413SJ9fUHMbNRjdm7VctQBFkfUpZZKsscnMdrRgnALlPQwImSuU42IfPma812-6l_S8Y5gQQBGz-uKYichYMHrWS69hxfxxWU42JiWsf-U5_x1h3IlbrtJQ0saDyofDoGlsU2KNyULOfC7KQFlYpDO4U0VmGj-60TYdSIomzcxOUzMSGrF9CqvqDE4J77v0o6zeHIDqFTS4vMbpl9zw">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Carom Seeds</span>
+</div>
+</div>
+</label>
+<!-- Black Salt -->
+<label class="ingredient-slider-item relative cursor-pointer flex-shrink-0 w-48 snap-start group/card">
+<input class="peer sr-only" name="ingredient" onchange="toggleIngredient('Black Salt')" type="checkbox" value="Black Salt">
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border-2 border-transparent peer-checked:border-brand-maroon peer-checked:shadow-lg transition-all duration-300">
+<div class="h-32 w-full overflow-hidden relative">
+<div class="absolute inset-0 bg-black/10 group-hover/card:bg-transparent transition-colors z-10"></div>
+<img alt="Black Salt" class="w-full h-full object-cover group-hover/card:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLu-e8VqUe-Sj0dFdZgFw8XAJ4Mdo9rAquwH2-UPAizXbEaaCHUzCRusjo3KXc7vdumac39ULrl7Z4wra1wxFyk06p7T_4zB065dRap4fJov3puWCi-6bSWqh0OHptnzWAFtHthORX_WjScdKD7PKJLWaK5UXzb4NnJTZTgfSLe4qZuFoL-nvDZCO3bfGPit3hFPIeZmO-Jt-Dm-IFEQl8tdE4dunjACeV1CwHJoG3ZyUL87y20DMqsoaA">
+<div class="absolute top-2 right-2 z-20 w-6 h-6 rounded-full bg-white flex items-center justify-center opacity-0 peer-checked:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-[16px] text-brand-maroon">check</span>
+</div>
+</div>
+<div class="p-4 text-center">
+<span class="font-label-md text-on-surface peer-checked:text-brand-maroon transition-colors block font-semibold">Black Salt</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+</section>
+<!-- Step 4: Refine & Finish -->
+<section class="step-content form-card spice-glow" id="step-4">
+<div class="flex items-center gap-3 mb-8">
+<h2 class="font-headline-md text-headline-md text-brand-maroon">Step 4: Refine &amp; Finish</h2>
+</div>
+<div class="mb-10">
+<div class="flex justify-between items-center mb-6">
+<label class="font-label-md text-label-md text-on-surface-variant">Spice Level</label>
+<span class="bg-brand-maroon text-white px-3 py-1 rounded-full text-xs font-bold" id="spice-label">Medium</span>
+</div>
+<input class="custom-slider w-full h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer" id="spice-slider" max="4" min="0" step="1" type="range" value="2">
+<div class="flex justify-between mt-2 text-[10px] font-bold text-on-surface-variant/60 uppercase tracking-widest">
+<span class="">Mild</span>
+<span class="">Medium</span>
+<span class="">Hot</span>
+<span class="">Extra Hot</span>
+<span class="">Insane</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 pt-8 border-t border-surface-variant/50">
+<div class="space-y-3">
+<h3 class="font-label-md text-label-md text-brand-maroon mb-2">Dietary Preferences</h3>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-brand-gold text-brand-maroon" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">Low Salt</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-brand-gold text-brand-maroon" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">No Garlic &amp; Onion</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-brand-gold text-brand-maroon" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">Organic Only</span>
+</label>
+</div>
+<div class="space-y-3">
+<h3 class="font-label-md text-label-md text-brand-maroon mb-2">Texture &amp; Aroma</h3>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="border-brand-gold text-brand-maroon" name="texture" type="radio">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">Fine Powder</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="border-brand-gold text-brand-maroon" name="texture" type="radio">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">Coarse/Textured</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="rounded border-brand-gold text-brand-maroon" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-brand-maroon transition-colors">Extra Aroma (Roasted)</span>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8 border-t border-surface-variant/50">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Select Weight</label>
+<select class="w-full px-4 py-3 rounded-xl border border-surface-container-highest bg-surface-container-low transition-all" id="weight-select">
+<option value="250">250g</option>
+<option selected="" value="500">500g</option>
+<option value="1000">1kg</option>
+<option value="2000">2kg</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Total Quantity (Units)</label>
+<div class="flex items-center gap-4 bg-surface-container-low rounded-xl px-4 py-2 border border-surface-container-highest">
+<button class="w-8 h-8 rounded-full border border-brand-maroon text-brand-maroon flex items-center justify-center hover:bg-brand-maroon hover:text-white transition-all" onclick="updateQty(-1)">-</button>
+<span class="font-bold text-brand-maroon min-w-[20px] text-center" id="qty-count">1</span>
+<button class="w-8 h-8 rounded-full border border-brand-maroon text-brand-maroon flex items-center justify-center hover:bg-brand-maroon hover:text-white transition-all" onclick="updateQty(1)">+</button>
+</div>
+</div>
+<div class="md:col-span-2">
+<label class="flex items-center gap-4 p-4 border border-brand-gold/20 rounded-xl bg-brand-gold/5 cursor-pointer group">
+<input class="w-6 h-6 rounded border-brand-gold text-brand-maroon" onchange="toggleGift()" type="checkbox">
+<div class="flex-1">
+<p class="font-label-md text-label-md text-brand-maroon">Gift Packaging (+₹50)</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Premium wooden box with personalized note.</p>
+</div>
+<span class="material-symbols-outlined text-brand-gold">card_giftcard</span>
+</label>
+</div>
+</div>
+</section>
+<!-- Navigation Buttons -->
+<div class="flex justify-between items-center mt-8">
+<button class="px-6 py-3 rounded-xl font-label-md border-2 border-surface-variant text-on-surface-variant hover:bg-surface-variant/50 transition-all invisible" id="btn-prev" onclick="navigateStep(-1)">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                            Previous
+                        </div>
+</button>
+<button class="px-8 py-3 rounded-xl font-label-md bg-brand-maroon text-white hover:bg-primary transition-all shadow-md active:scale-95 cursor-pointer" id="btn-next" onclick="if(state.currentStep === 1) { const form = document.getElementById('step-1-form'); if(form.checkValidity()) { navigateStep(1); } else { form.reportValidity(); } } else { navigateStep(1); }">
+<div class="flex items-center gap-2">
+                            Next Step
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Right Column: Sticky Summary -->
+<div class="lg:w-[30%]">
+<div class="sticky top-28">
+<div class="form-card spice-glow !p-6 border-brand-maroon/10">
+<h3 class="font-headline-md text-headline-md text-brand-maroon mb-6 border-b border-surface-variant pb-4 flex items-center gap-2">
+<span class="material-symbols-outlined">receipt_long</span>
+                            Order Summary
+                        </h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-start">
+<span class="text-sm text-on-surface-variant">Base Masala</span>
+<span class="text-sm font-bold text-brand-maroon" id="summary-base">Garam Masala</span>
+</div>
+<div class="space-y-1">
+<span class="text-sm text-on-surface-variant">Selected Ingredients</span>
+<div class="flex flex-wrap gap-1 mt-1 text-[11px] font-semibold" id="summary-ingredients">
+<span class="text-brand-maroon/60 italic">None selected yet</span>
+</div>
+</div>
+<div class="flex justify-between">
+<span class="text-sm text-on-surface-variant">Weight</span>
+<span class="text-sm font-bold text-brand-maroon" id="summary-weight">500g</span>
+</div>
+<div class="flex justify-between">
+<span class="text-sm text-on-surface-variant">Spice Level</span>
+<span class="text-sm font-bold text-brand-orange" id="summary-spice">Medium</span>
+</div>
+<div class="flex justify-between pt-4 border-t border-surface-variant/50">
+<span class="text-sm text-on-surface-variant">Estimated Subtotal</span>
+<span class="text-sm font-bold text-on-surface">₹<span class="" id="price-subtotal">450</span></span>
+</div>
+<div class="flex justify-between">
+<span class="text-sm text-on-surface-variant">Delivery Charges</span>
+<span class="text-sm font-bold text-green-700">FREE</span>
+</div>
+</div>
+<div class="bg-brand-maroon text-white p-4 rounded-xl mb-6">
+<div class="flex justify-between items-center">
+<span class="font-label-md">Total Amount</span>
+<span class="font-headline-md">₹<span class="" id="price-total">450</span></span>
+</div>
+</div>
+<div class="space-y-3">
+<button class="w-full bg-brand-maroon text-white py-4 rounded-xl font-label-md hover:bg-primary transition-all shadow-md active:scale-95 opacity-50 cursor-not-allowed" id="btn-checkout">
+                                Proceed to Checkout
+                            </button>
+<button id="saveCustomizationBtn" class="w-full border-2 border-brand-maroon text-brand-maroon py-3 rounded-xl font-label-md hover:bg-brand-maroon/5 transition-all">
+                                <span id="saveCustomizationText">Save Customization</span>
+                                <span class="material-symbols-outlined animate-spin hidden ml-2 text-[18px]" id="saveCustomizationSpinner">progress_activity</span>
+                            </button>
+                            <div id="saveCustomizationMsg" class="hidden text-sm mt-2 p-2 rounded text-center"></div>
+</div>
+<p class="text-[11px] text-center mt-6 text-on-surface-variant opacity-60">
+                            *Handcrafted blends may take 2-3 extra days for processing to ensure maximum freshness.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-surface-variant/30">
+<!-- Content matches hompage -->
+</footer>
+<script>
+        // State
+        const state = {
+            base: 'Garam Masala',
+            ingredients: [],
+            spice: 'Medium',
+            weight: 500,
+            qty: 1,
+            gift: false,
+            basePrice: 450,
+            currentStep: 1,
+            totalSteps: 4
+        };
+
+        // DOM elements
+        const spiceSlider = document.getElementById('spice-slider');
+        const spiceLabel = document.getElementById('spice-label');
+        const qtyCount = document.getElementById('qty-count');
+        const weightSelect = document.getElementById('weight-select');
+        const btnPrev = document.getElementById('btn-prev');
+        const btnNext = document.getElementById('btn-next');
+        const btnCheckout = document.getElementById('btn-checkout');
+        const progressBar = document.getElementById('progress-bar');
+
+        // Logic
+        const spiceLevels = ['Mild', 'Medium', 'Hot', 'Extra Hot', 'Insane'];
+
+        spiceSlider.addEventListener('input', (e) => {
+            const val = e.target.value;
+            state.spice = spiceLevels[val];
+            spiceLabel.innerText = state.spice;
+            updateUI();
+        });
+
+        weightSelect.addEventListener('change', (e) => {
+            state.weight = parseInt(e.target.value);
+            updateUI();
+        });
+
+        function updateQty(delta) {
+            state.qty = Math.max(1, state.qty + delta);
+            qtyCount.innerText = state.qty;
+            updateUI();
+        }
+
+        function toggleIngredient(name) {
+            const index = state.ingredients.indexOf(name);
+            if (index > -1) {
+                state.ingredients.splice(index, 1);
+            } else {
+                state.ingredients.push(name);
+            }
+            updateUI();
+        }
+
+        function toggleGift() {
+            state.gift = !state.gift;
+            updateUI();
+        }
+
+        function updateSummary(key, val) {
+            state[key] = val;
+            updateUI();
+        }
+
+        function calculatePrice() {
+            let base = state.weight === 250 ? 250 : state.weight === 500 ? 450 : state.weight === 1000 ? 800 : 1500;
+            let extras = (state.ingredients.length * 15);
+            let giftPrice = state.gift ? 50 : 0;
+            return (base + extras + giftPrice) * state.qty;
+        }
+
+        function updateUI() {
+            document.getElementById('summary-base').innerText = state.base;
+            document.getElementById('summary-weight').innerText = state.weight + 'g';
+            document.getElementById('summary-spice').innerText = state.spice;
+            
+            const ingContainer = document.getElementById('summary-ingredients');
+            if (state.ingredients.length === 0) {
+                ingContainer.innerHTML = '<span class="text-brand-maroon/60 italic">None selected yet</span>';
+            } else {
+                ingContainer.innerHTML = state.ingredients.map(ing => 
+                    `<span class="bg-brand-gold/10 text-brand-maroon px-2 py-0.5 rounded-full border border-brand-gold/30">${ing}</span>`
+                ).join('');
+            }
+
+            const total = calculatePrice();
+            document.getElementById('price-subtotal').innerText = total;
+            document.getElementById('price-total').innerText = total;
+        }
+
+        // Wizard Logic
+        function updateWizardUI() {
+            // Update sections
+            document.querySelectorAll('.step-content').forEach((el, index) => {
+                if (index + 1 === state.currentStep) {
+                    el.classList.add('active');
+                } else {
+                    el.classList.remove('active');
+                }
+            });
+
+            // Update Progress Bar
+            const progress = (state.currentStep / state.totalSteps) * 100;
+            progressBar.style.width = `${progress}%`;
+
+            // Update step dots
+            for (let i = 1; i <= state.totalSteps; i++) {
+                const dot = document.getElementById(`step-dot-${i}`);
+                if (i < state.currentStep) {
+                    dot.className = "w-10 h-10 rounded-full bg-brand-maroon text-white flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm";
+                    dot.innerHTML = `<span class="material-symbols-outlined text-[20px]">check</span>`;
+                } else if (i === state.currentStep) {
+                    dot.className = "w-10 h-10 rounded-full bg-brand-maroon text-white flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm";
+                    dot.innerHTML = i;
+                } else {
+                    dot.className = "w-10 h-10 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-bold border-4 border-background transition-colors duration-300 shadow-sm";
+                    dot.innerHTML = i;
+                }
+            }
+
+            // Update buttons
+            if (state.currentStep === 1) {
+                btnPrev.classList.add('invisible');
+            } else {
+                btnPrev.classList.remove('invisible');
+            }
+
+            if (state.currentStep === state.totalSteps) {
+                btnNext.classList.add('hidden');
+                btnCheckout.classList.remove('opacity-50', 'cursor-not-allowed');
+            } else {
+                btnNext.classList.remove('hidden');
+                btnCheckout.classList.add('opacity-50', 'cursor-not-allowed');
+            }
+            
+            // Scroll to top of form smoothly
+            window.scrollTo({
+                top: document.querySelector('.max-w-container-max').offsetTop - 100,
+                behavior: 'smooth'
+            });
+        }
+
+        function navigateStep(direction) {
+            const newStep = state.currentStep + direction;
+            if (newStep >= 1 && newStep <= state.totalSteps) {
+                state.currentStep = newStep;
+                updateWizardUI();
+            }
+        }
+
+        function goToStep(step) {
+            if (step >= 1 && step <= state.totalSteps) {
+                state.currentStep = step;
+                updateWizardUI();
+            }
+        }
+
+        // Initialize UI
+        updateWizardUI();
+
+        // Sticky Nav logic
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('top-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('py-2', 'h-16');
+                nav.classList.add('h-20');
+            }
+        });
+
+        // Save Customization logic
+        const saveBtn = document.getElementById('saveCustomizationBtn');
+        if (saveBtn) {
+            saveBtn.addEventListener('click', async () => {
+                const msgEl = document.getElementById('saveCustomizationMsg');
+                const btnText = document.getElementById('saveCustomizationText');
+                const spinner = document.getElementById('saveCustomizationSpinner');
+
+                msgEl.classList.add('hidden');
+                saveBtn.disabled = true;
+                btnText.textContent = 'Saving...';
+                spinner.classList.remove('hidden');
+
+                // Update bkBlends state to match the UI state before saving
+                if (window.bkBlends) {
+                    window.bkBlends.setTotalWeight(state.weight);
+                    // Reset and add selected ingredients from UI
+                    window.bkBlends.draftBlend.ingredients = [];
+                    const count = state.ingredients.length;
+                    const equalShare = count > 0 ? Math.floor(100 / count) : 0;
+                    
+                    const allIngs = window.bkApi ? window.bkApi.storage.get('ingredients') : [];
+                    state.ingredients.forEach((ingName) => {
+                        const realIngredient = allIngs && allIngs.find ? allIngs.find(i => i.name === ingName) : null;
+                        window.bkBlends.draftBlend.ingredients.push({
+                            id: realIngredient ? realIngredient.id : 1,
+                            name: ingName,
+                            percentage: equalShare,
+                            pricePer100g: realIngredient ? realIngredient.pricePer100g : 100
+                        });
+                    });
+                    
+                    const result = await window.bkBlends.saveToServer();
+                    
+                    if (result && result.success) {
+                        msgEl.textContent = 'Custom blend saved to your profile!';
+                        msgEl.className = 'text-sm mt-2 p-2 rounded text-center bg-green-100 text-green-800';
+                    } else {
+                        msgEl.textContent = (result && result.message) ? result.message : 'Failed to save. Please try again.';
+                        msgEl.className = 'text-sm mt-2 p-2 rounded text-center bg-red-100 text-red-800';
+                    }
+                } else {
+                    msgEl.textContent = 'System error. Please try again later.';
+                    msgEl.className = 'text-sm mt-2 p-2 rounded text-center bg-red-100 text-red-800';
+                }
+                
+                msgEl.classList.remove('hidden');
+                saveBtn.disabled = false;
+                btnText.textContent = 'Save Customization';
+                spinner.classList.add('hidden');
+            });
+        }
+
+        // Proceed to Checkout logic
+        const checkoutBtn = document.getElementById('btn-checkout');
+        if (checkoutBtn) {
+            checkoutBtn.addEventListener('click', () => {
+                if (checkoutBtn.classList.contains('cursor-not-allowed')) return;
+                
+                if (window.bkCart) {
+                    window.bkCart.addItem({
+                        id: 'custom_' + Date.now(),
+                        name: 'Custom ' + state.base,
+                        price: parseInt(document.getElementById('price-total').textContent),
+                        quantity: state.qty,
+                        image: 'https://lh3.googleusercontent.com/aida/AP1WRLsg4K5nQ3xJcpf2Uqdp_aiYxsQcy3h4lvUgRl1ImCsCCMYo1YbhCK1_P2K0ufrmZSEWLzbuz1bt4ZQGc6nL3n0eZUIslvK9I9oYRTlSLPtS917e0-63ER-zB_KbQEsFLB32r_4R-Rxs_NFGZ6HHWE7tg_NiaShH-HYB0-Waxua058mwp-RhENC5E3y46xTO30JkY-5qnDAWia0icFWuMsOXe4f3nqTbelgClKfjzwx7z15G6YnTIdstWYA', // Placeholder for custom blend
+                        type: 'blend',
+                        details: {
+                            weight: state.weight,
+                            spice: state.spice,
+                            gift: state.gift,
+                            ingredients: state.ingredients
+                        }
+                    });
+                    window.location.href = 'Cart.html';
+                }
+            });
+        }
+    </script>
+
+
+</body></html>
